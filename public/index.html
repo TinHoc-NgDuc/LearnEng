@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VocabMaster A1–B2 | Học Từ Vựng Tiếng Anh</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+  <script>
+    (function () {
+      try {
+        var savedTheme = localStorage.getItem('vocab_theme');
+        if (savedTheme === 'dark' || savedTheme === 'light') {
+          document.documentElement.setAttribute('data-theme', savedTheme);
+        } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Header -->
+    <header class="topbar">
+      <div class="topbar-inner">
+        <div class="brand" role="button" tabindex="0" id="brand-home" title="Về Tổng quan">
+          <span class="brand-logo" aria-hidden="true">VM</span>
+          <div class="brand-text">
+            <span class="brand-title">VocabMaster</span>
+            <span class="brand-subtitle">A1–B2 English Studio</span>
+          </div>
+        </div>
+
+        <div class="topbar-controls">
+          <!-- Global Level Filter -->
+          <div class="control-group" aria-label="Lọc cấp độ CEFR">
+            <span class="control-label">Level</span>
+            <div class="segmented-control" id="level-filter" role="group">
+              <button type="button" class="seg-btn active" data-level="ALL">ALL</button>
+              <button type="button" class="seg-btn" data-level="A1">A1</button>
+              <button type="button" class="seg-btn" data-level="A2">A2</button>
+              <button type="button" class="seg-btn" data-level="B1">B1</button>
+              <button type="button" class="seg-btn" data-level="B2">B2</button>
+            </div>
+          </div>
+
+          <!-- Accent Selector -->
+          <div class="control-group" aria-label="Giọng đọc">
+            <span class="control-label">Giọng</span>
+            <div class="segmented-control" id="accent-selector" role="group">
+              <button type="button" class="seg-btn active" data-accent="en-US" title="Anh - Mỹ (US)">🇺🇸 US</button>
+              <button type="button" class="seg-btn" data-accent="en-GB" title="Anh - Anh (UK)">🇬🇧 UK</button>
+            </div>
+          </div>
+
+          <!-- Dark/Light Theme Toggle -->
+          <button
+            type="button"
+            id="theme-toggle"
+            class="icon-btn theme-btn"
+            aria-label="Chuyển giao diện Sáng/Tối"
+            title="Chuyển giao diện Sáng/Tối"
+          >
+            <span class="theme-icon-sun" aria-hidden="true">☀️</span>
+            <span class="theme-icon-moon" aria-hidden="true">🌙</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Navigation Tabs -->
+      <nav class="nav-tabs-bar" aria-label="Chức năng học tập">
+        <div class="nav-tabs" id="nav-tabs" role="tablist">
+          <button type="button" class="nav-tab active" data-tab="dashboard" role="tab" aria-selected="true">
+            <span class="tab-icon" aria-hidden="true">📊</span>
+            <span class="tab-label">Tổng quan &amp; Tra từ</span>
+          </button>
+          <button type="button" class="nav-tab" data-tab="ipa" role="tab" aria-selected="false">
+            <span class="tab-icon" aria-hidden="true">🎧</span>
+            <span class="tab-label">Luyện IPA</span>
+          </button>
+          <button type="button" class="nav-tab" data-tab="puzzle" role="tab" aria-selected="false">
+            <span class="tab-icon" aria-hidden="true">🧩</span>
+            <span class="tab-label">Word Puzzle</span>
+          </button>
+          <button type="button" class="nav-tab" data-tab="memory" role="tab" aria-selected="false">
+            <span class="tab-icon" aria-hidden="true">🃏</span>
+            <span class="tab-label">Flashcard &amp; Ghép cặp</span>
+          </button>
+          <button type="button" class="nav-tab" data-tab="arcade" role="tab" aria-selected="false">
+            <span class="tab-icon" aria-hidden="true">⚡</span>
+            <span class="tab-label">Phản xạ &amp; Tốc độ</span>
+          </button>
+          <button type="button" class="nav-tab" data-tab="quiz" role="tab" aria-selected="false">
+            <span class="tab-icon" aria-hidden="true">🏆</span>
+            <span class="tab-label">Quiz &amp; Đấu trường 1v1</span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Main Workspace -->
+    <main class="main-content">
+      <!-- Dashboard View -->
+      <section id="dashboard-view" class="dashboard-view">
+        <!-- KPI Summary -->
+        <div class="kpi-grid" id="dashboard-kpis">
+          <div class="kpi-card">
+            <span class="kpi-label">Tổng từ vựng</span>
+            <strong class="kpi-value" id="kpi-total">—</strong>
+            <span class="kpi-sub">A1–B2 CEFR</span>
+          </div>
+          <div class="kpi-card kpi-mastered">
+            <span class="kpi-label">Đã thuộc</span>
+            <strong class="kpi-value" id="kpi-mastered">—</strong>
+            <span class="kpi-sub" id="kpi-mastered-pct">0% hoàn thành</span>
+          </div>
+          <div class="kpi-card kpi-learning">
+            <span class="kpi-label">Đang học</span>
+            <strong class="kpi-value" id="kpi-learning">—</strong>
+            <span class="kpi-sub">Đang ôn luyện</span>
+          </div>
+          <div class="kpi-card kpi-new">
+            <span class="kpi-label">Từ mới</span>
+            <strong class="kpi-value" id="kpi-new">—</strong>
+            <span class="kpi-sub">Chưa luyện tập</span>
+          </div>
+        </div>
+
+        <!-- Dashboard Middle Grid: Level Progress + High Scores / Recent -->
+        <div class="dashboard-panels">
+          <article class="panel card">
+            <div class="panel-header">
+              <h2>Tiến độ theo cấp độ</h2>
+              <div class="legend-inline">
+                <span class="legend-item"><i class="dot dot-mastered"></i>Đã thuộc</span>
+                <span class="legend-item"><i class="dot dot-learning"></i>Đang học</span>
+                <span class="legend-item"><i class="dot dot-new"></i>Mới</span>
+              </div>
+            </div>
+            <div id="level-progress-list" class="level-progress-list">
+              <div class="skeleton-line"></div>
+              <div class="skeleton-line"></div>
+              <div class="skeleton-line"></div>
+              <div class="skeleton-line"></div>
+            </div>
+          </article>
+
+          <article class="panel card">
+            <div class="panel-header">
+              <h2>Kỷ lục &amp; Lịch sử gần đây</h2>
+            </div>
+            <div id="high-scores-grid" class="high-scores-grid"></div>
+            <h3 class="sub-heading">Lượt chơi gần nhất</h3>
+            <div id="recent-history-list" class="recent-history-list">
+              <p class="muted-text">Chưa có dữ liệu lượt chơi.</p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Word Dictionary & Search -->
+        <article class="panel card dictionary-panel">
+          <div class="panel-header dictionary-header">
+            <div>
+              <h2>Kho từ vựng &amp; Tra từ</h2>
+              <p class="muted-text" id="word-count-summary">Đang tải danh sách từ...</p>
+            </div>
+            <div class="dictionary-filters">
+              <div class="search-box">
+                <span class="search-icon" aria-hidden="true">🔍</span>
+                <input
+                  type="search"
+                  id="word-search-input"
+                  placeholder="Tìm từ tiếng Anh, nghĩa Việt, IPA..."
+                  autocomplete="off"
+                />
+              </div>
+              <select id="word-status-filter" class="select-input" aria-label="Lọc theo trạng thái">
+                <option value="">Tất cả trạng thái</option>
+                <option value="new">Từ mới (New)</option>
+                <option value="learning">Đang học (Learning)</option>
+                <option value="mastered">Đã thuộc (Mastered)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="table-responsive">
+            <table class="vocab-table" id="vocab-table">
+              <thead>
+                <tr>
+                  <th>Từ vựng</th>
+                  <th>Level</th>
+                  <th>Loại</th>
+                  <th>Phiên âm IPA</th>
+                  <th>Nghĩa tiếng Việt</th>
+                  <th>Ví dụ</th>
+                  <th>Trạng thái</th>
+                  <th class="text-center">Nghe</th>
+                </tr>
+              </thead>
+              <tbody id="vocab-table-body">
+                <tr>
+                  <td colspan="8" class="text-center muted-text">Đang tải dữ liệu...</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="table-footer" id="table-pagination" hidden>
+            <button type="button" class="btn btn-secondary btn-sm" id="load-more-words">
+              Xem thêm từ vựng
+            </button>
+          </div>
+        </article>
+      </section>
+
+      <!-- Active Game/Learning Module Container -->
+      <div id="module-container" class="module-container" hidden></div>
+    </main>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <!-- Scripts in required order -->
+  <script src="js/api.js"></script>
+  <script src="js/speech.js"></script>
+  <script src="js/ipa-module.js"></script>
+  <script src="js/puzzle-module.js"></script>
+  <script src="js/memory-module.js"></script>
+  <script src="js/arcade-module.js"></script>
+  <script src="js/quiz-module.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

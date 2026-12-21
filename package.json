@@ -1,0 +1,14 @@
+{
+  "name": "vocab-a1-b2",
+  "version": "1.0.0",
+  "description": "English Vocabulary Learning & Game Platform (A1-B2)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.0.0",
+    "express": "^4.21.0"
+  }
+}

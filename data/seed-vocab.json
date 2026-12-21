@@ -1,0 +1,5322 @@
+[
+    {
+        "raw_entry":  "a",
+        "clean_word":  "a",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/ə/",
+        "pos":  "det",
+        "meaning":  "một (mạo từ không xác định)",
+        "example":  "I have a new book."
+    },
+    {
+        "raw_entry":  "an",
+        "clean_word":  "an",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/ən/",
+        "pos":  "det",
+        "meaning":  "một (trước nguyên âm)",
+        "example":  "She ate an apple for lunch."
+    },
+    {
+        "raw_entry":  "anyone",
+        "clean_word":  "anyone",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/ˈeniwʌn/",
+        "pos":  "pron",
+        "meaning":  "bất kỳ ai",
+        "example":  "Does anyone know the answer?"
+    },
+    {
+        "raw_entry":  "anything",
+        "clean_word":  "anything",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/ˈeniθɪŋ/",
+        "pos":  "pron",
+        "meaning":  "bất kỳ thứ gì",
+        "example":  "You can ask me anything."
+    },
+    {
+        "raw_entry":  "about",
+        "clean_word":  "about",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/əˈbaʊt/",
+        "pos":  "prep",
+        "meaning":  "về, khoảng",
+        "example":  "Tell me about your family."
+    },
+    {
+        "raw_entry":  "above",
+        "clean_word":  "above",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/əˈbʌv/",
+        "pos":  "prep",
+        "meaning":  "ở trên, phía trên",
+        "example":  "The clock is above the door."
+    },
+    {
+        "raw_entry":  "ago",
+        "clean_word":  "ago",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/əˈɡəʊ/",
+        "pos":  "adv",
+        "meaning":  "cách đây, trước đây",
+        "example":  "He left two hours ago."
+    },
+    {
+        "raw_entry":  "apartment",
+        "clean_word":  "apartment",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/əˈpɑːtmənt/",
+        "pos":  "n",
+        "meaning":  "căn hộ",
+        "example":  "They live in a small apartment."
+    },
+    {
+        "raw_entry":  "agree",
+        "clean_word":  "agree",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/əˈɡriː/",
+        "pos":  "v",
+        "meaning":  "đồng ý",
+        "example":  "I agree with your idea."
+    },
+    {
+        "raw_entry":  "August",
+        "clean_word":  "August",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/ˈɔːɡəst/",
+        "pos":  "n",
+        "meaning":  "tháng Tám",
+        "example":  "My birthday is in August."
+    },
+    {
+        "raw_entry":  "aunt",
+        "clean_word":  "aunt",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/ɑːnt/",
+        "pos":  "n",
+        "meaning":  "cô, dì, bác gái",
+        "example":  "My aunt lives in Hanoi."
+    },
+    {
+        "raw_entry":  "air",
+        "clean_word":  "air",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/eə(r)/",
+        "pos":  "n",
+        "meaning":  "không khí",
+        "example":  "Let us go outside for fresh air."
+    },
+    {
+        "raw_entry":  "apple",
+        "clean_word":  "apple",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/ˈæpl/",
+        "pos":  "n",
+        "meaning":  "quả táo",
+        "example":  "I eat an apple every morning."
+    },
+    {
+        "raw_entry":  "autumn",
+        "clean_word":  "autumn",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/ˈɔːtəm/",
+        "pos":  "n",
+        "meaning":  "mùa thu",
+        "example":  "Leaves fall from trees in autumn."
+    },
+    {
+        "raw_entry":  "airport",
+        "clean_word":  "airport",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/ˈeəpɔːt/",
+        "pos":  "n",
+        "meaning":  "sân bay",
+        "example":  "We arrived at the airport early."
+    },
+    {
+        "raw_entry":  "away",
+        "clean_word":  "away",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/əˈweɪ/",
+        "pos":  "adv",
+        "meaning":  "rời xa, đi xa",
+        "example":  "She walked away slowly."
+    },
+    {
+        "raw_entry":  "all",
+        "clean_word":  "all",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/ɔːl/",
+        "pos":  "det",
+        "meaning":  "tất cả",
+        "example":  "All students must wear uniforms."
+    },
+    {
+        "raw_entry":  "baby",
+        "clean_word":  "baby",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/ˈbeɪbi/",
+        "pos":  "n",
+        "meaning":  "em bé",
+        "example":  "The baby is sleeping peacefully."
+    },
+    {
+        "raw_entry":  "April",
+        "clean_word":  "April",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/ˈeɪprəl/",
+        "pos":  "n",
+        "meaning":  "tháng Tư",
+        "example":  "Spring rain often falls in April."
+    },
+    {
+        "raw_entry":  "back",
+        "clean_word":  "back",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/bæk/",
+        "pos":  "adv",
+        "meaning":  "trở lại, phía sau",
+        "example":  "Please come back before dinner."
+    },
+    {
+        "raw_entry":  "across",
+        "clean_word":  "across",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/əˈkrɒs/",
+        "pos":  "prep",
+        "meaning":  "băng qua, ngang qua",
+        "example":  "He swam across the river."
+    },
+    {
+        "raw_entry":  "action",
+        "clean_word":  "action",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/ˈækʃn/",
+        "pos":  "n",
+        "meaning":  "hành động",
+        "example":  "We need to take action now."
+    },
+    {
+        "raw_entry":  "area",
+        "clean_word":  "area",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/ˈeəriə/",
+        "pos":  "n",
+        "meaning":  "khu vực, diện tích",
+        "example":  "This is a quiet residential area."
+    },
+    {
+        "raw_entry":  "bad",
+        "clean_word":  "bad",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/bæd/",
+        "pos":  "adj",
+        "meaning":  "tệ, xấu",
+        "example":  "Smoking is bad for your health."
+    },
+    {
+        "raw_entry":  "activity",
+        "clean_word":  "activity",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/ækˈtɪvəti/",
+        "pos":  "n",
+        "meaning":  "hoạt động",
+        "example":  "Swimming is my favorite activity."
+    },
+    {
+        "raw_entry":  "actor",
+        "clean_word":  "actor",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/ˈæktə(r)/",
+        "pos":  "n",
+        "meaning":  "nam diễn viên",
+        "example":  "He is a famous movie actor."
+    },
+    {
+        "raw_entry":  "also",
+        "clean_word":  "also",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/ˈɔːlsəʊ/",
+        "pos":  "adv",
+        "meaning":  "cũng",
+        "example":  "She speaks English and also French."
+    },
+    {
+        "raw_entry":  "bag",
+        "clean_word":  "bag",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/bæɡ/",
+        "pos":  "n",
+        "meaning":  "cái túi, cặp sách",
+        "example":  "Put your books in your bag."
+    },
+    {
+        "raw_entry":  "actress",
+        "clean_word":  "actress",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/ˈæktrəs/",
+        "pos":  "n",
+        "meaning":  "nữ diễn viên",
+        "example":  "The actress won an award."
+    },
+    {
+        "raw_entry":  "arm",
+        "clean_word":  "arm",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/ɑːm/",
+        "pos":  "n",
+        "meaning":  "cánh tay",
+        "example":  "He broke his left arm yesterday."
+    },
+    {
+        "raw_entry":  "ball",
+        "clean_word":  "ball",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/bɔːl/",
+        "pos":  "n",
+        "meaning":  "quả bóng",
+        "example":  "Kick the ball into the net."
+    },
+    {
+        "raw_entry":  "always",
+        "clean_word":  "always",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/ˈɔːlweɪz/",
+        "pos":  "adv",
+        "meaning":  "luôn luôn",
+        "example":  "She always arrives on time."
+    },
+    {
+        "raw_entry":  "around",
+        "clean_word":  "around",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/əˈraʊnd/",
+        "pos":  "prep",
+        "meaning":  "xung quanh, khoảng",
+        "example":  "There are many trees around the house."
+    },
+    {
+        "raw_entry":  "banana",
+        "clean_word":  "banana",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/bəˈnɑːnə/",
+        "pos":  "n",
+        "meaning":  "quả chuối",
+        "example":  "Monkeys love eating a banana."
+    },
+    {
+        "raw_entry":  "add",
+        "clean_word":  "add",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/æd/",
+        "pos":  "v",
+        "meaning":  "thêm vào, cộng",
+        "example":  "Add a little sugar to the tea."
+    },
+    {
+        "raw_entry":  "amazing",
+        "clean_word":  "amazing",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/əˈmeɪzɪŋ/",
+        "pos":  "adj",
+        "meaning":  "tuyệt vời, đáng kinh ngạc",
+        "example":  "The view from the top is amazing."
+    },
+    {
+        "raw_entry":  "band",
+        "clean_word":  "band",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/bænd/",
+        "pos":  "n",
+        "meaning":  "ban nhạc",
+        "example":  "He plays guitar in a rock band."
+    },
+    {
+        "raw_entry":  "bank (money)",
+        "clean_word":  "bank",
+        "sense_note":  "money",
+        "level":  "A1",
+        "ipa":  "/bæŋk/",
+        "pos":  "n",
+        "meaning":  "ngân hàng",
+        "example":  "I need to go to the bank today."
+    },
+    {
+        "raw_entry":  "address",
+        "clean_word":  "address",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/əˈdres/",
+        "pos":  "n",
+        "meaning":  "địa chỉ",
+        "example":  "Write your home address here."
+    },
+    {
+        "raw_entry":  "bar",
+        "clean_word":  "bar",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/bɑː(r)/",
+        "pos":  "n",
+        "meaning":  "quán bar, thanh",
+        "example":  "We met at a coffee bar."
+    },
+    {
+        "raw_entry":  "arrive",
+        "clean_word":  "arrive",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/əˈraɪv/",
+        "pos":  "v",
+        "meaning":  "đến nơi",
+        "example":  "The train will arrive at six."
+    },
+    {
+        "raw_entry":  "an indefinite article",
+        "clean_word":  "an",
+        "sense_note":  "indefinite article",
+        "level":  "A1",
+        "ipa":  "/ən/",
+        "pos":  "det",
+        "meaning":  "một (mạo từ không xác định)",
+        "example":  "He is an honest person."
+    },
+    {
+        "raw_entry":  "art",
+        "clean_word":  "art",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/ɑːt/",
+        "pos":  "n",
+        "meaning":  "nghệ thuật, mỹ thuật",
+        "example":  "She teaches art at a high school."
+    },
+    {
+        "raw_entry":  "article",
+        "clean_word":  "article",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/ˈɑːtɪkl/",
+        "pos":  "n",
+        "meaning":  "bài báo, mạo từ",
+        "example":  "I read an interesting article today."
+    },
+    {
+        "raw_entry":  "adult",
+        "clean_word":  "adult",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/ˈædʌlt/",
+        "pos":  "n",
+        "meaning":  "người lớn, trưởng thành",
+        "example":  "Tickets are ten dollars per adult."
+    },
+    {
+        "raw_entry":  "artist",
+        "clean_word":  "artist",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/ˈɑːtɪst/",
+        "pos":  "n",
+        "meaning":  "họa sĩ, nghệ sĩ",
+        "example":  "My sister wants to be an artist."
+    },
+    {
+        "raw_entry":  "and",
+        "clean_word":  "and",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/ænd/",
+        "pos":  "conj",
+        "meaning":  "và",
+        "example":  "I like coffee and tea."
+    },
+    {
+        "raw_entry":  "as",
+        "clean_word":  "as",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/æz/",
+        "pos":  "prep",
+        "meaning":  "như là, khi",
+        "example":  "He works as a teacher."
+    },
+    {
+        "raw_entry":  "angry",
+        "clean_word":  "angry",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/ˈæŋɡri/",
+        "pos":  "adj",
+        "meaning":  "tức giận",
+        "example":  "Don\u0027t be angry with me."
+    },
+    {
+        "raw_entry":  "ask",
+        "clean_word":  "ask",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/ɑːsk/",
+        "pos":  "v",
+        "meaning":  "hỏi, yêu cầu",
+        "example":  "Can I ask you a question?"
+    },
+    {
+        "raw_entry":  "bath",
+        "clean_word":  "bath",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/bɑːθ/",
+        "pos":  "n",
+        "meaning":  "bồn tắm, việc tắm",
+        "example":  "I take a warm bath at night."
+    },
+    {
+        "raw_entry":  "animal",
+        "clean_word":  "animal",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/ˈænɪml/",
+        "pos":  "n",
+        "meaning":  "động vật",
+        "example":  "A lion is a wild animal."
+    },
+    {
+        "raw_entry":  "bathroom",
+        "clean_word":  "bathroom",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/ˈbɑːθruːm/",
+        "pos":  "n",
+        "meaning":  "phòng tắm",
+        "example":  "The bathroom is down the hall."
+    },
+    {
+        "raw_entry":  "advice",
+        "clean_word":  "advice",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/ədˈvaɪs/",
+        "pos":  "n",
+        "meaning":  "lời khuyên",
+        "example":  "Thank you for your good advice."
+    },
+    {
+        "raw_entry":  "auxiliary",
+        "clean_word":  "auxiliary",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/ɔːɡˈzɪliəri/",
+        "pos":  "adj",
+        "meaning":  "phụ trợ, trợ động từ",
+        "example":  "Do is an auxiliary verb in English."
+    },
+    {
+        "raw_entry":  "beach",
+        "clean_word":  "beach",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/biːtʃ/",
+        "pos":  "n",
+        "meaning":  "bãi biển",
+        "example":  "We walked along the sandy beach."
+    },
+    {
+        "raw_entry":  "afraid",
+        "clean_word":  "afraid",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/əˈfreɪd/",
+        "pos":  "adj",
+        "meaning":  "sợ hãi",
+        "example":  "She is afraid of spiders."
+    },
+    {
+        "raw_entry":  "after",
+        "clean_word":  "after",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/ˈɑːftə(r)/",
+        "pos":  "prep",
+        "meaning":  "sau khi",
+        "example":  "We will meet after class."
+    },
+    {
+        "raw_entry":  "another",
+        "clean_word":  "another",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/əˈnʌðə(r)/",
+        "pos":  "det",
+        "meaning":  "một cái khác",
+        "example":  "Would you like another cup of tea?"
+    },
+    {
+        "raw_entry":  "beautiful",
+        "clean_word":  "beautiful",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/ˈbjuːtɪfl/",
+        "pos":  "adj",
+        "meaning":  "xinh đẹp",
+        "example":  "What a beautiful garden!"
+    },
+    {
+        "raw_entry":  "afternoon",
+        "clean_word":  "afternoon",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/ˌɑːftəˈnuːn/",
+        "pos":  "n",
+        "meaning":  "buổi chiều",
+        "example":  "I have a meeting this afternoon."
+    },
+    {
+        "raw_entry":  "answer",
+        "clean_word":  "answer",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/ˈɑːnsə(r)/",
+        "pos":  "n",
+        "meaning":  "câu trả lời, trả lời",
+        "example":  "Please write your answer below."
+    },
+    {
+        "raw_entry":  "at",
+        "clean_word":  "at",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/æt/",
+        "pos":  "prep",
+        "meaning":  "ở tại, vào lúc",
+        "example":  "I wake up at seven o\u0027clock."
+    },
+    {
+        "raw_entry":  "because",
+        "clean_word":  "because",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/bɪˈkɒz/",
+        "pos":  "conj",
+        "meaning":  "bởi vì",
+        "example":  "I stayed home because it rained."
+    },
+    {
+        "raw_entry":  "again",
+        "clean_word":  "again",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/əˈɡen/",
+        "pos":  "adv",
+        "meaning":  "lại, một lần nữa",
+        "example":  "Please say that again."
+    },
+    {
+        "raw_entry":  "any",
+        "clean_word":  "any",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/ˈeni/",
+        "pos":  "det",
+        "meaning":  "bất kỳ, một ít",
+        "example":  "Do you have any questions?"
+    },
+    {
+        "raw_entry":  "because of",
+        "clean_word":  "because of",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/bɪˈkɒz əv/",
+        "pos":  "phrase",
+        "meaning":  "bởi vì, do",
+        "example":  "The flight was delayed because of fog."
+    },
+    {
+        "raw_entry":  "become",
+        "clean_word":  "become",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/bɪˈkʌm/",
+        "pos":  "v",
+        "meaning":  "trở thành",
+        "example":  "He wants to become a doctor."
+    },
+    {
+        "raw_entry":  "age",
+        "clean_word":  "age",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/eɪdʒ/",
+        "pos":  "n",
+        "meaning":  "tuổi tác",
+        "example":  "What is your age?"
+    },
+    {
+        "raw_entry":  "bed",
+        "clean_word":  "bed",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/bed/",
+        "pos":  "n",
+        "meaning":  "cái giường",
+        "example":  "I go to bed at ten."
+    },
+    {
+        "raw_entry":  "bedroom",
+        "clean_word":  "bedroom",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/ˈbedruːm/",
+        "pos":  "n",
+        "meaning":  "phòng ngủ",
+        "example":  "My bedroom has a big window."
+    },
+    {
+        "raw_entry":  "boy",
+        "clean_word":  "boy",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/bɔɪ/",
+        "pos":  "n",
+        "meaning":  "cậu bé, con trai",
+        "example":  "The young boy is playing outside."
+    },
+    {
+        "raw_entry":  "career",
+        "clean_word":  "career",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/kəˈrɪə(r)/",
+        "pos":  "n",
+        "meaning":  "sự nghiệp",
+        "example":  "She has a successful career in law."
+    },
+    {
+        "raw_entry":  "boyfriend",
+        "clean_word":  "boyfriend",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/ˈbɔɪfrend/",
+        "pos":  "n",
+        "meaning":  "bạn trai",
+        "example":  "Her boyfriend is very kind."
+    },
+    {
+        "raw_entry":  "classroom",
+        "clean_word":  "classroom",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/ˈklɑːsruːm/",
+        "pos":  "n",
+        "meaning":  "lớp học",
+        "example":  "The students are in the classroom."
+    },
+    {
+        "raw_entry":  "beer",
+        "clean_word":  "beer",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/bɪə(r)/",
+        "pos":  "n",
+        "meaning":  "bia",
+        "example":  "He ordered a glass of cold beer."
+    },
+    {
+        "raw_entry":  "before",
+        "clean_word":  "before",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/bɪˈfɔː(r)/",
+        "pos":  "prep",
+        "meaning":  "trước khi",
+        "example":  "Wash your hands before dinner."
+    },
+    {
+        "raw_entry":  "clean",
+        "clean_word":  "clean",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/kliːn/",
+        "pos":  "adj",
+        "meaning":  "sạch sẽ, lau chùi",
+        "example":  "Keep your room clean and tidy."
+    },
+    {
+        "raw_entry":  "carrot",
+        "clean_word":  "carrot",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/ˈkærət/",
+        "pos":  "n",
+        "meaning":  "củ cà rốt",
+        "example":  "Rabbits like to eat a fresh carrot."
+    },
+    {
+        "raw_entry":  "begin",
+        "clean_word":  "begin",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/bɪˈɡɪn/",
+        "pos":  "v",
+        "meaning":  "bắt đầu",
+        "example":  "The movie will begin at eight."
+    },
+    {
+        "raw_entry":  "bread",
+        "clean_word":  "bread",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/bred/",
+        "pos":  "n",
+        "meaning":  "bánh mì",
+        "example":  "I eat bread and butter for breakfast."
+    },
+    {
+        "raw_entry":  "carry",
+        "clean_word":  "carry",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/ˈkæri/",
+        "pos":  "v",
+        "meaning":  "mang, vác",
+        "example":  "Can you help me carry this box?"
+    },
+    {
+        "raw_entry":  "beginning",
+        "clean_word":  "beginning",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/bɪˈɡɪnɪŋ/",
+        "pos":  "n",
+        "meaning":  "phần đầu, sự bắt đầu",
+        "example":  "Read the story from the beginning."
+    },
+    {
+        "raw_entry":  "break",
+        "clean_word":  "break",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/breɪk/",
+        "pos":  "v",
+        "meaning":  "làm vỡ, nghỉ giải lao",
+        "example":  "Be careful not to break the glass."
+    },
+    {
+        "raw_entry":  "breakfast",
+        "clean_word":  "breakfast",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/ˈbrekfəst/",
+        "pos":  "n",
+        "meaning":  "bữa sáng",
+        "example":  "I have eggs for breakfast."
+    },
+    {
+        "raw_entry":  "behind",
+        "clean_word":  "behind",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/bɪˈhaɪnd/",
+        "pos":  "prep",
+        "meaning":  "ở phía sau",
+        "example":  "The cat is hiding behind the sofa."
+    },
+    {
+        "raw_entry":  "climb",
+        "clean_word":  "climb",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/klaɪm/",
+        "pos":  "v",
+        "meaning":  "leo trèo",
+        "example":  "We plan to climb the mountain."
+    },
+    {
+        "raw_entry":  "cat",
+        "clean_word":  "cat",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/kæt/",
+        "pos":  "n",
+        "meaning":  "con mèo",
+        "example":  "The black cat is sleeping on the bed."
+    },
+    {
+        "raw_entry":  "clock",
+        "clean_word":  "clock",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/klɒk/",
+        "pos":  "n",
+        "meaning":  "đồng hồ",
+        "example":  "Look at the clock on the wall."
+    },
+    {
+        "raw_entry":  "believe",
+        "clean_word":  "believe",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/bɪˈliːv/",
+        "pos":  "v",
+        "meaning":  "tin tưởng",
+        "example":  "I believe everything you say."
+    },
+    {
+        "raw_entry":  "close1",
+        "clean_word":  "close",
+        "sense_note":  "v. đóng",
+        "level":  "A1",
+        "ipa":  "/kləʊz/",
+        "pos":  "v",
+        "meaning":  "đóng, khép lại",
+        "example":  "Please close the window."
+    },
+    {
+        "raw_entry":  "below",
+        "clean_word":  "below",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/bɪˈləʊ/",
+        "pos":  "prep",
+        "meaning":  "ở bên dưới",
+        "example":  "Sign your name below the line."
+    },
+    {
+        "raw_entry":  "bring",
+        "clean_word":  "bring",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/brɪŋ/",
+        "pos":  "v",
+        "meaning":  "mang đến",
+        "example":  "Please bring your umbrella today."
+    },
+    {
+        "raw_entry":  "clothes",
+        "clean_word":  "clothes",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/kləʊðz/",
+        "pos":  "n",
+        "meaning":  "quần áo",
+        "example":  "She bought new clothes for the trip."
+    },
+    {
+        "raw_entry":  "best",
+        "clean_word":  "best",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/best/",
+        "pos":  "adj",
+        "meaning":  "tốt nhất",
+        "example":  "He is my best friend."
+    },
+    {
+        "raw_entry":  "cent",
+        "clean_word":  "cent",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/sent/",
+        "pos":  "n",
+        "meaning":  "xu (tiền tệ)",
+        "example":  "This candy costs fifty cents."
+    },
+    {
+        "raw_entry":  "club",
+        "clean_word":  "club",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/klʌb/",
+        "pos":  "n",
+        "meaning":  "câu lạc bộ",
+        "example":  "I joined the school chess club."
+    },
+    {
+        "raw_entry":  "brother",
+        "clean_word":  "brother",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/ˈbrʌðə(r)/",
+        "pos":  "n",
+        "meaning":  "anh/em trai",
+        "example":  "My older brother works in a bank."
+    },
+    {
+        "raw_entry":  "better",
+        "clean_word":  "better",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/ˈbetə(r)/",
+        "pos":  "adj",
+        "meaning":  "tốt hơn",
+        "example":  "I feel much better today."
+    },
+    {
+        "raw_entry":  "brown",
+        "clean_word":  "brown",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/braʊn/",
+        "pos":  "adj",
+        "meaning":  "màu nâu",
+        "example":  "She has long brown hair."
+    },
+    {
+        "raw_entry":  "centre",
+        "clean_word":  "centre",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/ˈsentə(r)/",
+        "pos":  "n",
+        "meaning":  "trung tâm",
+        "example":  "The hotel is in the city centre."
+    },
+    {
+        "raw_entry":  "between",
+        "clean_word":  "between",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/bɪˈtwiːn/",
+        "pos":  "prep",
+        "meaning":  "ở giữa (hai vật)",
+        "example":  "Sit between your mom and dad."
+    },
+    {
+        "raw_entry":  "century",
+        "clean_word":  "century",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/ˈsentʃəri/",
+        "pos":  "n",
+        "meaning":  "thế kỷ",
+        "example":  "We live in the twenty-first century."
+    },
+    {
+        "raw_entry":  "bicycle",
+        "clean_word":  "bicycle",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/ˈbaɪsɪkl/",
+        "pos":  "n",
+        "meaning":  "xe đạp",
+        "example":  "I ride my bicycle to school."
+    },
+    {
+        "raw_entry":  "coat",
+        "clean_word":  "coat",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/kəʊt/",
+        "pos":  "n",
+        "meaning":  "áo khoác",
+        "example":  "Put on your coat, it is cold."
+    },
+    {
+        "raw_entry":  "big",
+        "clean_word":  "big",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/bɪɡ/",
+        "pos":  "adj",
+        "meaning":  "to, lớn",
+        "example":  "They live in a big house."
+    },
+    {
+        "raw_entry":  "build",
+        "clean_word":  "build",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/bɪld/",
+        "pos":  "v",
+        "meaning":  "xây dựng",
+        "example":  "They will build a new bridge here."
+    },
+    {
+        "raw_entry":  "bike",
+        "clean_word":  "bike",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/baɪk/",
+        "pos":  "n",
+        "meaning":  "xe đạp",
+        "example":  "He goes to work by bike."
+    },
+    {
+        "raw_entry":  "building",
+        "clean_word":  "building",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/ˈbɪldɪŋ/",
+        "pos":  "n",
+        "meaning":  "tòa nhà",
+        "example":  "That tall building is an office."
+    },
+    {
+        "raw_entry":  "coffee",
+        "clean_word":  "coffee",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/ˈkɒfi/",
+        "pos":  "n",
+        "meaning":  "cà phê",
+        "example":  "I drink a cup of coffee every morning."
+    },
+    {
+        "raw_entry":  "bill",
+        "clean_word":  "bill",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/bɪl/",
+        "pos":  "n",
+        "meaning":  "hóa đơn",
+        "example":  "Can we have the bill, please?"
+    },
+    {
+        "raw_entry":  "chair",
+        "clean_word":  "chair",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/tʃeə(r)/",
+        "pos":  "n",
+        "meaning":  "cái ghế",
+        "example":  "Please have a seat on this chair."
+    },
+    {
+        "raw_entry":  "cold",
+        "clean_word":  "cold",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/kəʊld/",
+        "pos":  "adj",
+        "meaning":  "lạnh lẽo",
+        "example":  "The weather is very cold today."
+    },
+    {
+        "raw_entry":  "bird",
+        "clean_word":  "bird",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/bɜːd/",
+        "pos":  "n",
+        "meaning":  "con chim",
+        "example":  "A little bird is singing outside."
+    },
+    {
+        "raw_entry":  "bus",
+        "clean_word":  "bus",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/bʌs/",
+        "pos":  "n",
+        "meaning":  "xe buýt",
+        "example":  "I take the bus to the office."
+    },
+    {
+        "raw_entry":  "change",
+        "clean_word":  "change",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/tʃeɪndʒ/",
+        "pos":  "v",
+        "meaning":  "thay đổi",
+        "example":  "You need to change your password."
+    },
+    {
+        "raw_entry":  "birthday",
+        "clean_word":  "birthday",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/ˈbɜːθdeɪ/",
+        "pos":  "n",
+        "meaning":  "sinh nhật",
+        "example":  "Happy birthday to you!"
+    },
+    {
+        "raw_entry":  "business",
+        "clean_word":  "business",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/ˈbɪznəs/",
+        "pos":  "n",
+        "meaning":  "kinh doanh, việc làm ăn",
+        "example":  "He runs a small family business."
+    },
+    {
+        "raw_entry":  "college",
+        "clean_word":  "college",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/ˈkɒlɪdʒ/",
+        "pos":  "n",
+        "meaning":  "trường cao đẳng, đại học",
+        "example":  "She goes to a local college."
+    },
+    {
+        "raw_entry":  "colour",
+        "clean_word":  "colour",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/ˈkʌlə(r)/",
+        "pos":  "n",
+        "meaning":  "màu sắc",
+        "example":  "What is your favorite colour?"
+    },
+    {
+        "raw_entry":  "busy",
+        "clean_word":  "busy",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/ˈbɪzi/",
+        "pos":  "adj",
+        "meaning":  "bận rộn",
+        "example":  "I am very busy this week."
+    },
+    {
+        "raw_entry":  "but",
+        "clean_word":  "but",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/bʌt/",
+        "pos":  "conj",
+        "meaning":  "nhưng",
+        "example":  "I tried hard, but I failed."
+    },
+    {
+        "raw_entry":  "butter",
+        "clean_word":  "butter",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/ˈbʌtə(r)/",
+        "pos":  "n",
+        "meaning":  "bơ",
+        "example":  "Spread some butter on the toast."
+    },
+    {
+        "raw_entry":  "black",
+        "clean_word":  "black",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/blæk/",
+        "pos":  "adj",
+        "meaning":  "màu đen",
+        "example":  "He is wearing a black jacket."
+    },
+    {
+        "raw_entry":  "chart",
+        "clean_word":  "chart",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/tʃɑːt/",
+        "pos":  "n",
+        "meaning":  "biểu đồ",
+        "example":  "Look at the sales chart on page two."
+    },
+    {
+        "raw_entry":  "buy",
+        "clean_word":  "buy",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/baɪ/",
+        "pos":  "v",
+        "meaning":  "mua",
+        "example":  "I want to buy a new phone."
+    },
+    {
+        "raw_entry":  "come",
+        "clean_word":  "come",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/kʌm/",
+        "pos":  "v",
+        "meaning":  "đến, tới",
+        "example":  "Come here and look at this."
+    },
+    {
+        "raw_entry":  "by",
+        "clean_word":  "by",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/baɪ/",
+        "pos":  "prep",
+        "meaning":  "bởi, bằng",
+        "example":  "We traveled to Da Nang by train."
+    },
+    {
+        "raw_entry":  "cheap",
+        "clean_word":  "cheap",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/tʃiːp/",
+        "pos":  "adj",
+        "meaning":  "rẻ",
+        "example":  "These shoes are nice and cheap."
+    },
+    {
+        "raw_entry":  "bye exclam.",
+        "clean_word":  "bye",
+        "sense_note":  "exclam.",
+        "level":  "A1",
+        "ipa":  "/baɪ/",
+        "pos":  "exclam",
+        "meaning":  "tạm biệt",
+        "example":  "Bye, see you tomorrow!"
+    },
+    {
+        "raw_entry":  "blog",
+        "clean_word":  "blog",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/blɒɡ/",
+        "pos":  "n",
+        "meaning":  "nhật ký trực tuyến (blog)",
+        "example":  "She writes a daily travel blog."
+    },
+    {
+        "raw_entry":  "check",
+        "clean_word":  "check",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/tʃek/",
+        "pos":  "v",
+        "meaning":  "kiểm tra",
+        "example":  "Check your email for the ticket."
+    },
+    {
+        "raw_entry":  "blonde",
+        "clean_word":  "blonde",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/blɒnd/",
+        "pos":  "adj",
+        "meaning":  "tóc vàng hoe",
+        "example":  "She has short blonde hair."
+    },
+    {
+        "raw_entry":  "cafe",
+        "clean_word":  "cafe",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/ˈkæfeɪ/",
+        "pos":  "n",
+        "meaning":  "quán cà phê",
+        "example":  "Let\u0027s meet at the corner cafe."
+    },
+    {
+        "raw_entry":  "cake",
+        "clean_word":  "cake",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/keɪk/",
+        "pos":  "n",
+        "meaning":  "bánh ngọt",
+        "example":  "Mom baked a chocolate cake."
+    },
+    {
+        "raw_entry":  "cheese",
+        "clean_word":  "cheese",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/tʃiːz/",
+        "pos":  "n",
+        "meaning":  "phô mai",
+        "example":  "I like extra cheese on my pizza."
+    },
+    {
+        "raw_entry":  "blue",
+        "clean_word":  "blue",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/bluː/",
+        "pos":  "adj",
+        "meaning":  "màu xanh dương",
+        "example":  "The sky is clear and blue."
+    },
+    {
+        "raw_entry":  "call",
+        "clean_word":  "call",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/kɔːl/",
+        "pos":  "v",
+        "meaning":  "gọi điện, gọi tên",
+        "example":  "I will call you tonight."
+    },
+    {
+        "raw_entry":  "boat",
+        "clean_word":  "boat",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/bəʊt/",
+        "pos":  "n",
+        "meaning":  "con thuyền",
+        "example":  "We crossed the lake by boat."
+    },
+    {
+        "raw_entry":  "camera",
+        "clean_word":  "camera",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/ˈkæmrə/",
+        "pos":  "n",
+        "meaning":  "máy ảnh",
+        "example":  "He bought a new digital camera."
+    },
+    {
+        "raw_entry":  "body",
+        "clean_word":  "body",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/ˈbɒdi/",
+        "pos":  "n",
+        "meaning":  "cơ thể",
+        "example":  "Exercise keeps your body strong."
+    },
+    {
+        "raw_entry":  "chicken",
+        "clean_word":  "chicken",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/ˈtʃɪkɪn/",
+        "pos":  "n",
+        "meaning":  "con gà, thịt gà",
+        "example":  "We had roast chicken for dinner."
+    },
+    {
+        "raw_entry":  "common",
+        "clean_word":  "common",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/ˈkɒmən/",
+        "pos":  "adj",
+        "meaning":  "phổ biến, chung",
+        "example":  "That is a very common mistake."
+    },
+    {
+        "raw_entry":  "child",
+        "clean_word":  "child",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/tʃaɪld/",
+        "pos":  "n",
+        "meaning":  "đứa trẻ",
+        "example":  "Every child needs love and care."
+    },
+    {
+        "raw_entry":  "can1 modal",
+        "clean_word":  "can",
+        "sense_note":  "modal",
+        "level":  "A1",
+        "ipa":  "/kæn/",
+        "pos":  "modal",
+        "meaning":  "có thể",
+        "example":  "I can swim very fast."
+    },
+    {
+        "raw_entry":  "book",
+        "clean_word":  "book",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/bʊk/",
+        "pos":  "n",
+        "meaning":  "quyển sách",
+        "example":  "This is a very interesting book."
+    },
+    {
+        "raw_entry":  "chocolate",
+        "clean_word":  "chocolate",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/ˈtʃɒklət/",
+        "pos":  "n",
+        "meaning":  "sô cô la",
+        "example":  "Kids love sweet chocolate."
+    },
+    {
+        "raw_entry":  "boot",
+        "clean_word":  "boot",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/buːt/",
+        "pos":  "n",
+        "meaning":  "ủng, giày bốt",
+        "example":  "He wore a leather boot in winter."
+    },
+    {
+        "raw_entry":  "company",
+        "clean_word":  "company",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/ˈkʌmpəni/",
+        "pos":  "n",
+        "meaning":  "công ty",
+        "example":  "She works for a software company."
+    },
+    {
+        "raw_entry":  "choose",
+        "clean_word":  "choose",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/tʃuːz/",
+        "pos":  "v",
+        "meaning":  "lựa chọn",
+        "example":  "You can choose any colour you like."
+    },
+    {
+        "raw_entry":  "compare",
+        "clean_word":  "compare",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/kəmˈpeə(r)/",
+        "pos":  "v",
+        "meaning":  "so sánh",
+        "example":  "Compare the two prices before buying."
+    },
+    {
+        "raw_entry":  "bored",
+        "clean_word":  "bored",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/bɔːd/",
+        "pos":  "adj",
+        "meaning":  "chán nản",
+        "example":  "I feel bored at home."
+    },
+    {
+        "raw_entry":  "boring",
+        "clean_word":  "boring",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/ˈbɔːrɪŋ/",
+        "pos":  "adj",
+        "meaning":  "nhàm chán",
+        "example":  "The lecture was quite boring."
+    },
+    {
+        "raw_entry":  "cannot",
+        "clean_word":  "cannot",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/ˈkænɒt/",
+        "pos":  "modal",
+        "meaning":  "không thể",
+        "example":  "I cannot attend the meeting today."
+    },
+    {
+        "raw_entry":  "born",
+        "clean_word":  "born",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/bɔːn/",
+        "pos":  "v",
+        "meaning":  "được sinh ra",
+        "example":  "He was born in 1995."
+    },
+    {
+        "raw_entry":  "cinema",
+        "clean_word":  "cinema",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/ˈsɪnəmə/",
+        "pos":  "n",
+        "meaning":  "rạp chiếu phim",
+        "example":  "Let\u0027s go to the cinema tonight."
+    },
+    {
+        "raw_entry":  "both",
+        "clean_word":  "both",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/bəʊθ/",
+        "pos":  "det",
+        "meaning":  "cả hai",
+        "example":  "Both of my parents are teachers."
+    },
+    {
+        "raw_entry":  "capital",
+        "clean_word":  "capital",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/ˈkæpɪtl/",
+        "pos":  "n",
+        "meaning":  "thủ đô, chữ hoa",
+        "example":  "Hanoi is the capital of Vietnam."
+    },
+    {
+        "raw_entry":  "bottle",
+        "clean_word":  "bottle",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/ˈbɒtl/",
+        "pos":  "n",
+        "meaning":  "cái chai",
+        "example":  "Drink a bottle of water."
+    },
+    {
+        "raw_entry":  "city",
+        "clean_word":  "city",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/ˈsɪti/",
+        "pos":  "n",
+        "meaning":  "thành phố",
+        "example":  "Ho Chi Minh is a busy city."
+    },
+    {
+        "raw_entry":  "complete",
+        "clean_word":  "complete",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/kəmˈpliːt/",
+        "pos":  "v",
+        "meaning":  "hoàn thành, đầy đủ",
+        "example":  "Please complete this form."
+    },
+    {
+        "raw_entry":  "car",
+        "clean_word":  "car",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/kɑː(r)/",
+        "pos":  "n",
+        "meaning":  "xe hơi, ô tô",
+        "example":  "He drives a red car."
+    },
+    {
+        "raw_entry":  "card",
+        "clean_word":  "card",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/kɑːd/",
+        "pos":  "n",
+        "meaning":  "thẻ, thiệp",
+        "example":  "Can I pay by credit card?"
+    },
+    {
+        "raw_entry":  "box",
+        "clean_word":  "box",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/bɒks/",
+        "pos":  "n",
+        "meaning":  "cái hộp",
+        "example":  "Put the toys inside the box."
+    },
+    {
+        "raw_entry":  "class",
+        "clean_word":  "class",
+        "sense_note":  "",
+        "level":  "A1",
+        "ipa":  "/klɑːs/",
+        "pos":  "n",
+        "meaning":  "lớp học",
+        "example":  "Our English class starts at nine."
+    },
+    {
+        "raw_entry":  "attack",
+        "clean_word":  "attack",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/əˈtæk/",
+        "pos":  "v",
+        "meaning":  "tấn công",
+        "example":  "The army decided to attack at dawn."
+    },
+    {
+        "raw_entry":  "ability",
+        "clean_word":  "ability",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/əˈbɪləti/",
+        "pos":  "n",
+        "meaning":  "khả năng, năng lực",
+        "example":  "She has the ability to learn fast."
+    },
+    {
+        "raw_entry":  "anyway",
+        "clean_word":  "anyway",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/ˈeniweɪ/",
+        "pos":  "adv",
+        "meaning":  "dù sao đi nữa",
+        "example":  "It was raining, but we went anyway."
+    },
+    {
+        "raw_entry":  "attend",
+        "clean_word":  "attend",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/əˈtend/",
+        "pos":  "v",
+        "meaning":  "tham dự",
+        "example":  "Did you attend the meeting yesterday?"
+    },
+    {
+        "raw_entry":  "able",
+        "clean_word":  "able",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/ˈeɪbl/",
+        "pos":  "adj",
+        "meaning":  "có thể, có khả năng",
+        "example":  "Will you be able to come tomorrow?"
+    },
+    {
+        "raw_entry":  "anywhere",
+        "clean_word":  "anywhere",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/ˈeniweə(r)/",
+        "pos":  "adv",
+        "meaning":  "bất cứ nơi nào",
+        "example":  "Sit anywhere you like."
+    },
+    {
+        "raw_entry":  "attention",
+        "clean_word":  "attention",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/əˈtenʃn/",
+        "pos":  "n",
+        "meaning":  "sự chú ý",
+        "example":  "Pay attention to the teacher."
+    },
+    {
+        "raw_entry":  "abroad",
+        "clean_word":  "abroad",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/əˈbrɔːd/",
+        "pos":  "adv",
+        "meaning":  "ở nước ngoài",
+        "example":  "She plans to study abroad next year."
+    },
+    {
+        "raw_entry":  "app",
+        "clean_word":  "app",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/æp/",
+        "pos":  "n",
+        "meaning":  "ứng dụng",
+        "example":  "Download this app on your phone."
+    },
+    {
+        "raw_entry":  "attractive",
+        "clean_word":  "attractive",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/əˈtræktɪv/",
+        "pos":  "adj",
+        "meaning":  "hấp dẫn, thu hút",
+        "example":  "The offer is very attractive."
+    },
+    {
+        "raw_entry":  "ah exclam.",
+        "clean_word":  "ah",
+        "sense_note":  "exclam.",
+        "level":  "A2",
+        "ipa":  "/ɑː/",
+        "pos":  "exclam",
+        "meaning":  "à, ồ (thán từ)",
+        "example":  "Ah, now I understand what you mean."
+    },
+    {
+        "raw_entry":  "audience",
+        "clean_word":  "audience",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/ˈɔːdiəns/",
+        "pos":  "n",
+        "meaning":  "khán giả",
+        "example":  "The audience clapped loudly."
+    },
+    {
+        "raw_entry":  "audio",
+        "clean_word":  "audio",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/ˈɔːdiəʊ/",
+        "pos":  "n",
+        "meaning":  "âm thanh",
+        "example":  "Check the audio settings on your laptop."
+    },
+    {
+        "raw_entry":  "accept",
+        "clean_word":  "accept",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/əkˈsept/",
+        "pos":  "v",
+        "meaning":  "chấp nhận",
+        "example":  "I happily accept your invitation."
+    },
+    {
+        "raw_entry":  "appear",
+        "clean_word":  "appear",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/əˈpɪə(r)/",
+        "pos":  "v",
+        "meaning":  "xuất hiện, có vẻ",
+        "example":  "Stars appear in the night sky."
+    },
+    {
+        "raw_entry":  "appearance",
+        "clean_word":  "appearance",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/əˈpɪərəns/",
+        "pos":  "n",
+        "meaning":  "ngoại hình, sự xuất hiện",
+        "example":  "Don\u0027t judge people by appearance."
+    },
+    {
+        "raw_entry":  "author",
+        "clean_word":  "author",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/ˈɔːθə(r)/",
+        "pos":  "n",
+        "meaning":  "tác giả",
+        "example":  "Who is the author of this novel?"
+    },
+    {
+        "raw_entry":  "accident",
+        "clean_word":  "accident",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/ˈæksɪdənt/",
+        "pos":  "n",
+        "meaning":  "tai nạn",
+        "example":  "He was hurt in a car accident."
+    },
+    {
+        "raw_entry":  "airline",
+        "clean_word":  "airline",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/ˈeəlaɪn/",
+        "pos":  "n",
+        "meaning":  "hãng hàng không",
+        "example":  "Which airline are you flying with?"
+    },
+    {
+        "raw_entry":  "apply",
+        "clean_word":  "apply",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/əˈplaɪ/",
+        "pos":  "v",
+        "meaning":  "nộp đơn, áp dụng",
+        "example":  "I want to apply for this job."
+    },
+    {
+        "raw_entry":  "available",
+        "clean_word":  "available",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/əˈveɪləbl/",
+        "pos":  "adj",
+        "meaning":  "có sẵn, rảnh",
+        "example":  "Is this seat available?"
+    },
+    {
+        "raw_entry":  "according to",
+        "clean_word":  "according to",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/əˈkɔːdɪŋ tuː/",
+        "pos":  "phrase",
+        "meaning":  "theo như",
+        "example":  "According to the news, it will rain."
+    },
+    {
+        "raw_entry":  "average",
+        "clean_word":  "average",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/ˈævərɪdʒ/",
+        "pos":  "adj",
+        "meaning":  "trung bình",
+        "example":  "His test score is above average."
+    },
+    {
+        "raw_entry":  "avoid",
+        "clean_word":  "avoid",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/əˈvɔɪd/",
+        "pos":  "v",
+        "meaning":  "tránh né",
+        "example":  "Try to avoid eating too much sugar."
+    },
+    {
+        "raw_entry":  "award",
+        "clean_word":  "award",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/əˈwɔːd/",
+        "pos":  "n",
+        "meaning":  "giải thưởng",
+        "example":  "She won the best student award."
+    },
+    {
+        "raw_entry":  "achieve",
+        "clean_word":  "achieve",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/əˈtʃiːv/",
+        "pos":  "v",
+        "meaning":  "đạt được",
+        "example":  "Work hard to achieve your goals."
+    },
+    {
+        "raw_entry":  "alive",
+        "clean_word":  "alive",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/əˈlaɪv/",
+        "pos":  "adj",
+        "meaning":  "còn sống",
+        "example":  "The injured bird is still alive."
+    },
+    {
+        "raw_entry":  "awful",
+        "clean_word":  "awful",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/ˈɔːfl/",
+        "pos":  "adj",
+        "meaning":  "tồi tệ, kinh khủng",
+        "example":  "The weather was awful yesterday."
+    },
+    {
+        "raw_entry":  "allow",
+        "clean_word":  "allow",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/əˈlaʊ/",
+        "pos":  "v",
+        "meaning":  "cho phép",
+        "example":  "Pets are not allowed in this hotel."
+    },
+    {
+        "raw_entry":  "architect",
+        "clean_word":  "architect",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/ˈɑːkɪtekt/",
+        "pos":  "n",
+        "meaning":  "kiến trúc sư",
+        "example":  "An architect designed this museum."
+    },
+    {
+        "raw_entry":  "background",
+        "clean_word":  "background",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/ˈbækɡraʊnd/",
+        "pos":  "n",
+        "meaning":  "nền tảng, bối cảnh",
+        "example":  "She has a strong background in math."
+    },
+    {
+        "raw_entry":  "act",
+        "clean_word":  "act",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/ækt/",
+        "pos":  "v",
+        "meaning":  "hành động, diễn xuất",
+        "example":  "We must act quickly to help them."
+    },
+    {
+        "raw_entry":  "almost",
+        "clean_word":  "almost",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/ˈɔːlməʊst/",
+        "pos":  "adv",
+        "meaning":  "hầu như, suýt",
+        "example":  "Dinner is almost ready."
+    },
+    {
+        "raw_entry":  "architecture",
+        "clean_word":  "architecture",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/ˈɑːkɪtektʃə(r)/",
+        "pos":  "n",
+        "meaning":  "kiến trúc",
+        "example":  "I love the old architecture of Paris."
+    },
+    {
+        "raw_entry":  "alone",
+        "clean_word":  "alone",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/əˈləʊn/",
+        "pos":  "adv",
+        "meaning":  "một mình",
+        "example":  "He lives alone in a small flat."
+    },
+    {
+        "raw_entry":  "active",
+        "clean_word":  "active",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/ˈæktɪv/",
+        "pos":  "adj",
+        "meaning":  "năng động, tích cực",
+        "example":  "My grandfather is still very active."
+    },
+    {
+        "raw_entry":  "along",
+        "clean_word":  "along",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/əˈlɒŋ/",
+        "pos":  "prep",
+        "meaning":  "dọc theo",
+        "example":  "We walked along the beach."
+    },
+    {
+        "raw_entry":  "argue",
+        "clean_word":  "argue",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/ˈɑːɡjuː/",
+        "pos":  "v",
+        "meaning":  "tranh cãi",
+        "example":  "They often argue about money."
+    },
+    {
+        "raw_entry":  "already",
+        "clean_word":  "already",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/ɔːlˈredi/",
+        "pos":  "adv",
+        "meaning":  "đã, rồi",
+        "example":  "I have already finished my homework."
+    },
+    {
+        "raw_entry":  "argument",
+        "clean_word":  "argument",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/ˈɑːɡjumənt/",
+        "pos":  "n",
+        "meaning":  "cuộc tranh luận",
+        "example":  "They had an argument over the plan."
+    },
+    {
+        "raw_entry":  "badly",
+        "clean_word":  "badly",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/ˈbædli/",
+        "pos":  "adv",
+        "meaning":  "tồi tệ, nghiêm trọng",
+        "example":  "He was badly hurt in the match."
+    },
+    {
+        "raw_entry":  "alternative",
+        "clean_word":  "alternative",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/ɔːlˈtɜːnətɪv/",
+        "pos":  "n",
+        "meaning":  "sự thay thế",
+        "example":  "Is there an alternative to this plan?"
+    },
+    {
+        "raw_entry":  "actually",
+        "clean_word":  "actually",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/ˈæktʃuəli/",
+        "pos":  "adv",
+        "meaning":  "thực ra, thực sự",
+        "example":  "I actually enjoyed the movie."
+    },
+    {
+        "raw_entry":  "although",
+        "clean_word":  "although",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/ɔːlˈðəʊ/",
+        "pos":  "conj",
+        "meaning":  "mặc dù",
+        "example":  "Although it was cold, he went out."
+    },
+    {
+        "raw_entry":  "army",
+        "clean_word":  "army",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/ˈɑːmi/",
+        "pos":  "n",
+        "meaning":  "quân đội",
+        "example":  "He joined the army at twenty."
+    },
+    {
+        "raw_entry":  "arrange",
+        "clean_word":  "arrange",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/əˈreɪndʒ/",
+        "pos":  "v",
+        "meaning":  "sắp xếp",
+        "example":  "Let me arrange a meeting for us."
+    },
+    {
+        "raw_entry":  "arrangement",
+        "clean_word":  "arrangement",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/əˈreɪndʒmənt/",
+        "pos":  "n",
+        "meaning":  "sự sắp xếp",
+        "example":  "We made an arrangement to meet."
+    },
+    {
+        "raw_entry":  "among",
+        "clean_word":  "among",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/əˈmʌŋ/",
+        "pos":  "prep",
+        "meaning":  "trong số, giữa",
+        "example":  "She is popular among her classmates."
+    },
+    {
+        "raw_entry":  "amount",
+        "clean_word":  "amount",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/əˈmaʊnt/",
+        "pos":  "n",
+        "meaning":  "số lượng",
+        "example":  "A large amount of money was spent."
+    },
+    {
+        "raw_entry":  "baseball",
+        "clean_word":  "baseball",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/ˈbeɪsbɔːl/",
+        "pos":  "n",
+        "meaning":  "bóng chày",
+        "example":  "He plays baseball every weekend."
+    },
+    {
+        "raw_entry":  "based",
+        "clean_word":  "based",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/beɪst/",
+        "pos":  "adj",
+        "meaning":  "dựa trên, có trụ sở",
+        "example":  "The film is based on a true story."
+    },
+    {
+        "raw_entry":  "ancient",
+        "clean_word":  "ancient",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/ˈeɪnʃənt/",
+        "pos":  "adj",
+        "meaning":  "cổ đại",
+        "example":  "We visited ancient temples in Egypt."
+    },
+    {
+        "raw_entry":  "advantage",
+        "clean_word":  "advantage",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/ədˈvɑːntɪdʒ/",
+        "pos":  "n",
+        "meaning":  "lợi thế, ưu điểm",
+        "example":  "Speaking English is a big advantage."
+    },
+    {
+        "raw_entry":  "basketball",
+        "clean_word":  "basketball",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/ˈbɑːskɪtbɔːl/",
+        "pos":  "n",
+        "meaning":  "bóng rổ",
+        "example":  "They play basketball after school."
+    },
+    {
+        "raw_entry":  "adventure",
+        "clean_word":  "adventure",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/ədˈventʃə(r)/",
+        "pos":  "n",
+        "meaning":  "cuộc phiêu lưu",
+        "example":  "The trip was an exciting adventure."
+    },
+    {
+        "raw_entry":  "advertise",
+        "clean_word":  "advertise",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/ˈædvətaɪz/",
+        "pos":  "v",
+        "meaning":  "quảng cáo",
+        "example":  "Companies advertise on television."
+    },
+    {
+        "raw_entry":  "asleep",
+        "clean_word":  "asleep",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/əˈsliːp/",
+        "pos":  "adj",
+        "meaning":  "đang ngủ",
+        "example":  "The baby fell asleep quickly."
+    },
+    {
+        "raw_entry":  "advertisement",
+        "clean_word":  "advertisement",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/ədˈvɜːtɪsmənt/",
+        "pos":  "n",
+        "meaning":  "mẫu quảng cáo",
+        "example":  "I saw an advertisement for the job."
+    },
+    {
+        "raw_entry":  "ankle",
+        "clean_word":  "ankle",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/ˈæŋkl/",
+        "pos":  "n",
+        "meaning":  "mắt cá chân",
+        "example":  "She twisted her ankle while running."
+    },
+    {
+        "raw_entry":  "advertising",
+        "clean_word":  "advertising",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/ˈædvətaɪzɪŋ/",
+        "pos":  "n",
+        "meaning":  "ngành quảng cáo",
+        "example":  "He works in the advertising industry."
+    },
+    {
+        "raw_entry":  "bean",
+        "clean_word":  "bean",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/biːn/",
+        "pos":  "n",
+        "meaning":  "hạt đậu",
+        "example":  "Coffee comes from a roasted bean."
+    },
+    {
+        "raw_entry":  "affect",
+        "clean_word":  "affect",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/əˈfekt/",
+        "pos":  "v",
+        "meaning":  "ảnh hưởng đến",
+        "example":  "Lack of sleep can affect your mood."
+    },
+    {
+        "raw_entry":  "assistant",
+        "clean_word":  "assistant",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/əˈsɪstənt/",
+        "pos":  "n",
+        "meaning":  "trợ lý",
+        "example":  "She works as a shop assistant."
+    },
+    {
+        "raw_entry":  "bear (animal)",
+        "clean_word":  "bear",
+        "sense_note":  "animal",
+        "level":  "A2",
+        "ipa":  "/beə(r)/",
+        "pos":  "n",
+        "meaning":  "con gấu",
+        "example":  "We saw a brown bear in the forest."
+    },
+    {
+        "raw_entry":  "athlete",
+        "clean_word":  "athlete",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/ˈæθliːt/",
+        "pos":  "n",
+        "meaning":  "vận động viên",
+        "example":  "He is a professional athlete."
+    },
+    {
+        "raw_entry":  "against",
+        "clean_word":  "against",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/əˈɡenst/",
+        "pos":  "prep",
+        "meaning":  "chống lại, dựa vào",
+        "example":  "We are playing against a strong team."
+    },
+    {
+        "raw_entry":  "anybody",
+        "clean_word":  "anybody",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/ˈenibɒdi/",
+        "pos":  "pron",
+        "meaning":  "bất kỳ ai",
+        "example":  "Is anybody home?"
+    },
+    {
+        "raw_entry":  "any more",
+        "clean_word":  "any more",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/ˌeni ˈmɔː(r)/",
+        "pos":  "phrase",
+        "meaning":  "nữa, thêm nữa",
+        "example":  "I don\u0027t live there any more."
+    },
+    {
+        "raw_entry":  "careful",
+        "clean_word":  "careful",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/ˈkeəfl/",
+        "pos":  "adj",
+        "meaning":  "cẩn thận",
+        "example":  "Be careful when crossing the street."
+    },
+    {
+        "raw_entry":  "classical",
+        "clean_word":  "classical",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/ˈklæsɪkl/",
+        "pos":  "adj",
+        "meaning":  "cổ điển",
+        "example":  "She loves listening to classical music."
+    },
+    {
+        "raw_entry":  "beef",
+        "clean_word":  "beef",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/biːf/",
+        "pos":  "n",
+        "meaning":  "thịt bò",
+        "example":  "We had beef noodles for lunch."
+    },
+    {
+        "raw_entry":  "brain",
+        "clean_word":  "brain",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/breɪn/",
+        "pos":  "n",
+        "meaning":  "não bộ",
+        "example":  "The human brain is very complex."
+    },
+    {
+        "raw_entry":  "carefully",
+        "clean_word":  "carefully",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/ˈkeəfəli/",
+        "pos":  "adv",
+        "meaning":  "một cách cẩn thận",
+        "example":  "Read the instructions carefully."
+    },
+    {
+        "raw_entry":  "carpet",
+        "clean_word":  "carpet",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/ˈkɑːpɪt/",
+        "pos":  "n",
+        "meaning":  "tấm thảm",
+        "example":  "There is a red carpet in the room."
+    },
+    {
+        "raw_entry":  "clear",
+        "clean_word":  "clear",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/klɪə(r)/",
+        "pos":  "adj",
+        "meaning":  "rõ ràng, trong trẻo",
+        "example":  "Your explanation is very clear."
+    },
+    {
+        "raw_entry":  "clearly",
+        "clean_word":  "clearly",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/ˈklɪəli/",
+        "pos":  "adv",
+        "meaning":  "một cách rõ ràng",
+        "example":  "Please speak clearly."
+    },
+    {
+        "raw_entry":  "cartoon",
+        "clean_word":  "cartoon",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/kɑːˈtuːn/",
+        "pos":  "n",
+        "meaning":  "phim hoạt hình",
+        "example":  "Children love watching a cartoon."
+    },
+    {
+        "raw_entry":  "clever",
+        "clean_word":  "clever",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/ˈklevə(r)/",
+        "pos":  "adj",
+        "meaning":  "thông minh, lanh lợi",
+        "example":  "That was a clever solution."
+    },
+    {
+        "raw_entry":  "behave",
+        "clean_word":  "behave",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/bɪˈheɪv/",
+        "pos":  "v",
+        "meaning":  "cư xử",
+        "example":  "The children know how to behave well."
+    },
+    {
+        "raw_entry":  "case",
+        "clean_word":  "case",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/keɪs/",
+        "pos":  "n",
+        "meaning":  "trường hợp, vụ việc",
+        "example":  "In that case, let\u0027s wait."
+    },
+    {
+        "raw_entry":  "behaviour",
+        "clean_word":  "behaviour",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/bɪˈheɪvjə(r)/",
+        "pos":  "n",
+        "meaning":  "hành vi, cách cư xử",
+        "example":  "His behaviour at school is great."
+    },
+    {
+        "raw_entry":  "cash",
+        "clean_word":  "cash",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/kæʃ/",
+        "pos":  "n",
+        "meaning":  "tiền mặt",
+        "example":  "Do you want to pay by card or cash?"
+    },
+    {
+        "raw_entry":  "climate",
+        "clean_word":  "climate",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/ˈklaɪmət/",
+        "pos":  "n",
+        "meaning":  "khí hậu",
+        "example":  "Vietnam has a tropical climate."
+    },
+    {
+        "raw_entry":  "castle",
+        "clean_word":  "castle",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/ˈkɑːsl/",
+        "pos":  "n",
+        "meaning":  "lâu đài",
+        "example":  "The king lived in a stone castle."
+    },
+    {
+        "raw_entry":  "catch",
+        "clean_word":  "catch",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/kætʃ/",
+        "pos":  "v",
+        "meaning":  "bắt lấy, đuổi kịp",
+        "example":  "Run fast to catch the bus."
+    },
+    {
+        "raw_entry":  "bridge",
+        "clean_word":  "bridge",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/brɪdʒ/",
+        "pos":  "n",
+        "meaning":  "cây cầu",
+        "example":  "We drove across the old bridge."
+    },
+    {
+        "raw_entry":  "close2",
+        "clean_word":  "close",
+        "sense_note":  "adj. gần",
+        "level":  "A2",
+        "ipa":  "/kləʊs/",
+        "pos":  "adj",
+        "meaning":  "gần, thân thiết",
+        "example":  "My house is close to the school."
+    },
+    {
+        "raw_entry":  "belong",
+        "clean_word":  "belong",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/bɪˈlɒŋ/",
+        "pos":  "v",
+        "meaning":  "thuộc về",
+        "example":  "Does this bag belong to you?"
+    },
+    {
+        "raw_entry":  "cause",
+        "clean_word":  "cause",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/kɔːz/",
+        "pos":  "v",
+        "meaning":  "gây ra, nguyên nhân",
+        "example":  "Heavy rain can cause floods."
+    },
+    {
+        "raw_entry":  "closed",
+        "clean_word":  "closed",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/kləʊzd/",
+        "pos":  "adj",
+        "meaning":  "đã đóng cửa",
+        "example":  "The shop is closed on Sundays."
+    },
+    {
+        "raw_entry":  "bright",
+        "clean_word":  "bright",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/braɪt/",
+        "pos":  "adj",
+        "meaning":  "sáng, rực rỡ",
+        "example":  "The sun is very bright today."
+    },
+    {
+        "raw_entry":  "belt",
+        "clean_word":  "belt",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/belt/",
+        "pos":  "n",
+        "meaning":  "thắt lưng, dây nịt",
+        "example":  "Fasten your seat belt, please."
+    },
+    {
+        "raw_entry":  "brilliant",
+        "clean_word":  "brilliant",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/ˈbrɪliənt/",
+        "pos":  "adj",
+        "meaning":  "xuất sắc, rực rỡ",
+        "example":  "That is a brilliant idea!"
+    },
+    {
+        "raw_entry":  "celebrate",
+        "clean_word":  "celebrate",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/ˈselɪbreɪt/",
+        "pos":  "v",
+        "meaning":  "ăn mừng, kỷ niệm",
+        "example":  "We will celebrate her birthday tonight."
+    },
+    {
+        "raw_entry":  "benefit",
+        "clean_word":  "benefit",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/ˈbenɪfɪt/",
+        "pos":  "n",
+        "meaning":  "lợi ích",
+        "example":  "Exercise brings many health benefits."
+    },
+    {
+        "raw_entry":  "celebrity",
+        "clean_word":  "celebrity",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/səˈlebrəti/",
+        "pos":  "n",
+        "meaning":  "người nổi tiếng",
+        "example":  "She became a celebrity overnight."
+    },
+    {
+        "raw_entry":  "clothing",
+        "clean_word":  "clothing",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/ˈkləʊðɪŋ/",
+        "pos":  "n",
+        "meaning":  "quần áo, trang phục",
+        "example":  "Bring warm clothing for the trip."
+    },
+    {
+        "raw_entry":  "cloud",
+        "clean_word":  "cloud",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/klaʊd/",
+        "pos":  "n",
+        "meaning":  "đám mây",
+        "example":  "There isn\u0027t a single cloud in the sky."
+    },
+    {
+        "raw_entry":  "broken",
+        "clean_word":  "broken",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/ˈbrəʊkən/",
+        "pos":  "adj",
+        "meaning":  "bị hỏng, bị vỡ",
+        "example":  "My phone screen is broken."
+    },
+    {
+        "raw_entry":  "coach",
+        "clean_word":  "coach",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/kəʊtʃ/",
+        "pos":  "n",
+        "meaning":  "huấn luyện viên, xe khách",
+        "example":  "Our football coach is very strict."
+    },
+    {
+        "raw_entry":  "brush",
+        "clean_word":  "brush",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/brʌʃ/",
+        "pos":  "v",
+        "meaning":  "chải, đánh (răng)",
+        "example":  "Brush your teeth twice a day."
+    },
+    {
+        "raw_entry":  "coast",
+        "clean_word":  "coast",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/kəʊst/",
+        "pos":  "n",
+        "meaning":  "bờ biển",
+        "example":  "They drove along the east coast."
+    },
+    {
+        "raw_entry":  "certain",
+        "clean_word":  "certain",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/ˈsɜːtn/",
+        "pos":  "adj",
+        "meaning":  "chắc chắn",
+        "example":  "I am certain he will come."
+    },
+    {
+        "raw_entry":  "certainly",
+        "clean_word":  "certainly",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/ˈsɜːtnli/",
+        "pos":  "adv",
+        "meaning":  "chắc chắn rồi",
+        "example":  "I will certainly help you."
+    },
+    {
+        "raw_entry":  "code",
+        "clean_word":  "code",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/kəʊd/",
+        "pos":  "n",
+        "meaning":  "mã, mật mã",
+        "example":  "Enter the security code to unlock."
+    },
+    {
+        "raw_entry":  "billion number",
+        "clean_word":  "billion",
+        "sense_note":  "number",
+        "level":  "A2",
+        "ipa":  "/ˈbɪljən/",
+        "pos":  "num",
+        "meaning":  "một tỷ",
+        "example":  "The project cost two billion dollars."
+    },
+    {
+        "raw_entry":  "bin",
+        "clean_word":  "bin",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/bɪn/",
+        "pos":  "n",
+        "meaning":  "thùng rác",
+        "example":  "Throw the paper into the bin."
+    },
+    {
+        "raw_entry":  "burn",
+        "clean_word":  "burn",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/bɜːn/",
+        "pos":  "v",
+        "meaning":  "đốt cháy, làm bỏng",
+        "example":  "Be careful not to burn your hand."
+    },
+    {
+        "raw_entry":  "biology",
+        "clean_word":  "biology",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/baɪˈɒlədʒi/",
+        "pos":  "n",
+        "meaning":  "sinh học",
+        "example":  "Biology is my favorite science subject."
+    },
+    {
+        "raw_entry":  "chance",
+        "clean_word":  "chance",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/tʃɑːns/",
+        "pos":  "n",
+        "meaning":  "cơ hội",
+        "example":  "Give me one more chance."
+    },
+    {
+        "raw_entry":  "colleague",
+        "clean_word":  "colleague",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/ˈkɒliːɡ/",
+        "pos":  "n",
+        "meaning":  "đồng nghiệp",
+        "example":  "I had lunch with a colleague today."
+    },
+    {
+        "raw_entry":  "collect",
+        "clean_word":  "collect",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/kəˈlekt/",
+        "pos":  "v",
+        "meaning":  "thu thập, sưu tầm",
+        "example":  "I like to collect old stamps."
+    },
+    {
+        "raw_entry":  "birth",
+        "clean_word":  "birth",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/bɜːθ/",
+        "pos":  "n",
+        "meaning":  "sự ra đời",
+        "example":  "Write down your date of birth."
+    },
+    {
+        "raw_entry":  "biscuit",
+        "clean_word":  "biscuit",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/ˈbɪskɪt/",
+        "pos":  "n",
+        "meaning":  "bánh quy",
+        "example":  "Have a biscuit with your tea."
+    },
+    {
+        "raw_entry":  "businessman",
+        "clean_word":  "businessman",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/ˈbɪznəsmæn/",
+        "pos":  "n",
+        "meaning":  "doanh nhân",
+        "example":  "He is a successful businessman."
+    },
+    {
+        "raw_entry":  "character",
+        "clean_word":  "character",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/ˈkærəktə(r)/",
+        "pos":  "n",
+        "meaning":  "nhân vật, tính cách",
+        "example":  "Who is your favorite movie character?"
+    },
+    {
+        "raw_entry":  "bit",
+        "clean_word":  "bit",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/bɪt/",
+        "pos":  "n",
+        "meaning":  "một chút, mảnh nhỏ",
+        "example":  "Wait a bit, I am coming."
+    },
+    {
+        "raw_entry":  "column",
+        "clean_word":  "column",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/ˈkɒləm/",
+        "pos":  "n",
+        "meaning":  "cột, chuyên mục",
+        "example":  "Check the first column of the table."
+    },
+    {
+        "raw_entry":  "charity",
+        "clean_word":  "charity",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/ˈtʃærəti/",
+        "pos":  "n",
+        "meaning":  "từ thiện",
+        "example":  "She donated money to a charity."
+    },
+    {
+        "raw_entry":  "button",
+        "clean_word":  "button",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/ˈbʌtn/",
+        "pos":  "n",
+        "meaning":  "cái nút, cúc áo",
+        "example":  "Press the green button to start."
+    },
+    {
+        "raw_entry":  "chat",
+        "clean_word":  "chat",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/tʃæt/",
+        "pos":  "v",
+        "meaning":  "trò chuyện",
+        "example":  "We sat down to chat for an hour."
+    },
+    {
+        "raw_entry":  "comedy",
+        "clean_word":  "comedy",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/ˈkɒmədi/",
+        "pos":  "n",
+        "meaning":  "hài kịch, phim hài",
+        "example":  "Let\u0027s watch a light comedy tonight."
+    },
+    {
+        "raw_entry":  "comfortable",
+        "clean_word":  "comfortable",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/ˈkʌmftəbl/",
+        "pos":  "adj",
+        "meaning":  "thoải mái",
+        "example":  "This sofa is very comfortable."
+    },
+    {
+        "raw_entry":  "blood",
+        "clean_word":  "blood",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/blʌd/",
+        "pos":  "n",
+        "meaning":  "máu",
+        "example":  "The heart pumps blood around the body."
+    },
+    {
+        "raw_entry":  "comment",
+        "clean_word":  "comment",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/ˈkɒment/",
+        "pos":  "n",
+        "meaning":  "bình luận, nhận xét",
+        "example":  "Leave a comment below the video."
+    },
+    {
+        "raw_entry":  "blow",
+        "clean_word":  "blow",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/bləʊ/",
+        "pos":  "v",
+        "meaning":  "thổi",
+        "example":  "The wind began to blow hard."
+    },
+    {
+        "raw_entry":  "chef",
+        "clean_word":  "chef",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/ʃef/",
+        "pos":  "n",
+        "meaning":  "đầu bếp",
+        "example":  "He works as a chef in a hotel."
+    },
+    {
+        "raw_entry":  "board",
+        "clean_word":  "board",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/bɔːd/",
+        "pos":  "n",
+        "meaning":  "cái bảng, hội đồng",
+        "example":  "The teacher wrote on the board."
+    },
+    {
+        "raw_entry":  "chemistry",
+        "clean_word":  "chemistry",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/ˈkemɪstri/",
+        "pos":  "n",
+        "meaning":  "hóa học",
+        "example":  "We have a chemistry lab this morning."
+    },
+    {
+        "raw_entry":  "camp",
+        "clean_word":  "camp",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/kæmp/",
+        "pos":  "n",
+        "meaning":  "trại, cắm trại",
+        "example":  "We set up camp near the lake."
+    },
+    {
+        "raw_entry":  "boil",
+        "clean_word":  "boil",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/bɔɪl/",
+        "pos":  "v",
+        "meaning":  "đun sôi",
+        "example":  "Boil the water before making tea."
+    },
+    {
+        "raw_entry":  "camping",
+        "clean_word":  "camping",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/ˈkæmpɪŋ/",
+        "pos":  "n",
+        "meaning":  "việc cắm trại",
+        "example":  "We go camping every summer."
+    },
+    {
+        "raw_entry":  "communicate",
+        "clean_word":  "communicate",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/kəˈmjuːnɪkeɪt/",
+        "pos":  "v",
+        "meaning":  "giao tiếp",
+        "example":  "We communicate by email every day."
+    },
+    {
+        "raw_entry":  "bone",
+        "clean_word":  "bone",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/bəʊn/",
+        "pos":  "n",
+        "meaning":  "xương",
+        "example":  "The dog is chewing a bone."
+    },
+    {
+        "raw_entry":  "chip",
+        "clean_word":  "chip",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/tʃɪp/",
+        "pos":  "n",
+        "meaning":  "khoai tây chiên, vi mạch",
+        "example":  "Computers need a fast silicon chip."
+    },
+    {
+        "raw_entry":  "can2",
+        "clean_word":  "can",
+        "sense_note":  "n. lon, hộp",
+        "level":  "A2",
+        "ipa":  "/kæn/",
+        "pos":  "n",
+        "meaning":  "lon, hộp thiếc",
+        "example":  "She opened a can of soda."
+    },
+    {
+        "raw_entry":  "community",
+        "clean_word":  "community",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/kəˈmjuːnəti/",
+        "pos":  "n",
+        "meaning":  "cộng đồng",
+        "example":  "Our local community is very friendly."
+    },
+    {
+        "raw_entry":  "choice",
+        "clean_word":  "choice",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/tʃɔɪs/",
+        "pos":  "n",
+        "meaning":  "sự lựa chọn",
+        "example":  "You made a very wise choice."
+    },
+    {
+        "raw_entry":  "church",
+        "clean_word":  "church",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/tʃɜːtʃ/",
+        "pos":  "n",
+        "meaning":  "nhà thờ",
+        "example":  "They went to church on Sunday."
+    },
+    {
+        "raw_entry":  "cigarette",
+        "clean_word":  "cigarette",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/ˌsɪɡəˈret/",
+        "pos":  "n",
+        "meaning":  "điếu thuốc lá",
+        "example":  "Smoking a cigarette is unhealthy."
+    },
+    {
+        "raw_entry":  "compete",
+        "clean_word":  "compete",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/kəmˈpiːt/",
+        "pos":  "v",
+        "meaning":  "cạnh tranh, thi đấu",
+        "example":  "Teams from ten schools will compete."
+    },
+    {
+        "raw_entry":  "competition",
+        "clean_word":  "competition",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/ˌkɒmpəˈtɪʃn/",
+        "pos":  "n",
+        "meaning":  "cuộc thi, sự cạnh tranh",
+        "example":  "She won first prize in the competition."
+    },
+    {
+        "raw_entry":  "borrow",
+        "clean_word":  "borrow",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/ˈbɒrəʊ/",
+        "pos":  "v",
+        "meaning":  "mượn",
+        "example":  "Can I borrow your pen for a minute?"
+    },
+    {
+        "raw_entry":  "circle",
+        "clean_word":  "circle",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/ˈsɜːkl/",
+        "pos":  "n",
+        "meaning":  "hình tròn",
+        "example":  "Draw a circle on the paper."
+    },
+    {
+        "raw_entry":  "boss",
+        "clean_word":  "boss",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/bɒs/",
+        "pos":  "n",
+        "meaning":  "sếp, ông chủ",
+        "example":  "My boss is very supportive."
+    },
+    {
+        "raw_entry":  "complain",
+        "clean_word":  "complain",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/kəmˈpleɪn/",
+        "pos":  "v",
+        "meaning":  "phàn nàn",
+        "example":  "Don\u0027t complain about the weather."
+    },
+    {
+        "raw_entry":  "bottom",
+        "clean_word":  "bottom",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/ˈbɒtəm/",
+        "pos":  "n",
+        "meaning":  "đáy, phần dưới cùng",
+        "example":  "My keys are at the bottom of the bag."
+    },
+    {
+        "raw_entry":  "completely",
+        "clean_word":  "completely",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/kəmˈpliːtli/",
+        "pos":  "adv",
+        "meaning":  "hoàn toàn",
+        "example":  "I completely forgot about the call."
+    },
+    {
+        "raw_entry":  "bowl",
+        "clean_word":  "bowl",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/bəʊl/",
+        "pos":  "n",
+        "meaning":  "cái bát, tô",
+        "example":  "She ate a bowl of hot soup."
+    },
+    {
+        "raw_entry":  "care",
+        "clean_word":  "care",
+        "sense_note":  "",
+        "level":  "A2",
+        "ipa":  "/keə(r)/",
+        "pos":  "v",
+        "meaning":  "quan tâm, chăm sóc",
+        "example":  "Parents always care about their kids."
+    },
+    {
+        "raw_entry":  "aged",
+        "clean_word":  "aged",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/eɪdʒd/",
+        "pos":  "adj",
+        "meaning":  "ở độ tuổi, lớn tuổi",
+        "example":  "He has a son aged ten."
+    },
+    {
+        "raw_entry":  "agent",
+        "clean_word":  "agent",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/ˈeɪdʒənt/",
+        "pos":  "n",
+        "meaning":  "đại lý, nhân viên môi giới",
+        "example":  "We booked tickets through a travel agent."
+    },
+    {
+        "raw_entry":  "apart",
+        "clean_word":  "apart",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/əˈpɑːt/",
+        "pos":  "adv",
+        "meaning":  "tách rời, cách nhau",
+        "example":  "The two houses stand far apart."
+    },
+    {
+        "raw_entry":  "attitude",
+        "clean_word":  "attitude",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/ˈætɪtjuːd/",
+        "pos":  "n",
+        "meaning":  "thái độ",
+        "example":  "A positive attitude helps you succeed."
+    },
+    {
+        "raw_entry":  "attract",
+        "clean_word":  "attract",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/əˈtrækt/",
+        "pos":  "v",
+        "meaning":  "thu hút",
+        "example":  "Bright flowers attract many bees."
+    },
+    {
+        "raw_entry":  "apologize",
+        "clean_word":  "apologize",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/əˈpɒlədʒaɪz/",
+        "pos":  "v",
+        "meaning":  "xin lỗi",
+        "example":  "I must apologize for being late."
+    },
+    {
+        "raw_entry":  "attraction",
+        "clean_word":  "attraction",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/əˈtrækʃn/",
+        "pos":  "n",
+        "meaning":  "điểm thu hút, sự hấp dẫn",
+        "example":  "The museum is a major tourist attraction."
+    },
+    {
+        "raw_entry":  "agreement",
+        "clean_word":  "agreement",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/əˈɡriːmənt/",
+        "pos":  "n",
+        "meaning":  "sự đồng ý, thỏa thuận",
+        "example":  "Both sides signed the agreement."
+    },
+    {
+        "raw_entry":  "absolutely",
+        "clean_word":  "absolutely",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/ˈæbsəluːtli/",
+        "pos":  "adv",
+        "meaning":  "hoàn toàn, chắc chắn",
+        "example":  "You are absolutely right."
+    },
+    {
+        "raw_entry":  "academic",
+        "clean_word":  "academic",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/ˌækəˈdemɪk/",
+        "pos":  "adj",
+        "meaning":  "thuộc học thuật",
+        "example":  "The new academic year starts in September."
+    },
+    {
+        "raw_entry":  "ahead",
+        "clean_word":  "ahead",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/əˈhed/",
+        "pos":  "adv",
+        "meaning":  "ở phía trước",
+        "example":  "Go straight ahead for two blocks."
+    },
+    {
+        "raw_entry":  "AI",
+        "clean_word":  "AI",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/ˌeɪ ˈaɪ/",
+        "pos":  "n",
+        "meaning":  "trí tuệ nhân tạo",
+        "example":  "AI is changing how we work."
+    },
+    {
+        "raw_entry":  "access",
+        "clean_word":  "access",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/ˈækses/",
+        "pos":  "n",
+        "meaning":  "quyền truy cập, tiếp cận",
+        "example":  "Students have free access to the library."
+    },
+    {
+        "raw_entry":  "aim",
+        "clean_word":  "aim",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/eɪm/",
+        "pos":  "n",
+        "meaning":  "mục tiêu, nhắm tới",
+        "example":  "Our main aim is to improve quality."
+    },
+    {
+        "raw_entry":  "authority",
+        "clean_word":  "authority",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/ɔːˈθɒrəti/",
+        "pos":  "n",
+        "meaning":  "thẩm quyền, chính quyền",
+        "example":  "Local authority repaired the road."
+    },
+    {
+        "raw_entry":  "accommodation",
+        "clean_word":  "accommodation",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/əˌkɒməˈdeɪʃn/",
+        "pos":  "n",
+        "meaning":  "chỗ ở",
+        "example":  "We booked hotel accommodation online."
+    },
+    {
+        "raw_entry":  "application",
+        "clean_word":  "application",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/ˌæplɪˈkeɪʃn/",
+        "pos":  "n",
+        "meaning":  "đơn xin, ứng dụng",
+        "example":  "Submit your job application by Friday."
+    },
+    {
+        "raw_entry":  "appointment",
+        "clean_word":  "appointment",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/əˈpɔɪntmənt/",
+        "pos":  "n",
+        "meaning":  "cuộc hẹn",
+        "example":  "I have a dental appointment at three."
+    },
+    {
+        "raw_entry":  "account",
+        "clean_word":  "account",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/əˈkaʊnt/",
+        "pos":  "n",
+        "meaning":  "tài khoản",
+        "example":  "Log in to your bank account."
+    },
+    {
+        "raw_entry":  "alarm",
+        "clean_word":  "alarm",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/əˈlɑːm/",
+        "pos":  "n",
+        "meaning":  "chuông báo thức, báo động",
+        "example":  "I set my alarm for six a.m."
+    },
+    {
+        "raw_entry":  "appreciate",
+        "clean_word":  "appreciate",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/əˈpriːʃieɪt/",
+        "pos":  "v",
+        "meaning":  "đánh giá cao, trân trọng",
+        "example":  "I really appreciate your help."
+    },
+    {
+        "raw_entry":  "album",
+        "clean_word":  "album",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/ˈælbəm/",
+        "pos":  "n",
+        "meaning":  "tập ảnh, album nhạc",
+        "example":  "The band released a new album."
+    },
+    {
+        "raw_entry":  "alcohol",
+        "clean_word":  "alcohol",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/ˈælkəhɒl/",
+        "pos":  "n",
+        "meaning":  "đồ uống có cồn, rượu",
+        "example":  "Avoid alcohol before driving."
+    },
+    {
+        "raw_entry":  "aware",
+        "clean_word":  "aware",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/əˈweə(r)/",
+        "pos":  "adj",
+        "meaning":  "nhận thức, biết được",
+        "example":  "Are you aware of the new rules?"
+    },
+    {
+        "raw_entry":  "alcoholic",
+        "clean_word":  "alcoholic",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/ˌælkəˈhɒlɪk/",
+        "pos":  "adj",
+        "meaning":  "có cồn",
+        "example":  "They only serve non-alcoholic drinks here."
+    },
+    {
+        "raw_entry":  "achievement",
+        "clean_word":  "achievement",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/əˈtʃiːvmənt/",
+        "pos":  "n",
+        "meaning":  "thành tựu",
+        "example":  "Graduating was a proud achievement."
+    },
+    {
+        "raw_entry":  "approximately",
+        "clean_word":  "approximately",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/əˈprɒksɪmətli/",
+        "pos":  "adv",
+        "meaning":  "xấp xỉ, khoảng",
+        "example":  "The trip takes approximately two hours."
+    },
+    {
+        "raw_entry":  "backwards",
+        "clean_word":  "backwards",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/ˈbækwədz/",
+        "pos":  "adv",
+        "meaning":  "lùi lại, ngược lại",
+        "example":  "He walked backwards slowly."
+    },
+    {
+        "raw_entry":  "bake",
+        "clean_word":  "bake",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/beɪk/",
+        "pos":  "v",
+        "meaning":  "nướng (bánh)",
+        "example":  "Let\u0027s bake some cookies today."
+    },
+    {
+        "raw_entry":  "balance",
+        "clean_word":  "balance",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/ˈbæləns/",
+        "pos":  "n",
+        "meaning":  "sự cân bằng, số dư",
+        "example":  "Try to keep a work-life balance."
+    },
+    {
+        "raw_entry":  "ad",
+        "clean_word":  "ad",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/æd/",
+        "pos":  "n",
+        "meaning":  "mẫu quảng cáo",
+        "example":  "I saw an ad for a cheap laptop."
+    },
+    {
+        "raw_entry":  "ban",
+        "clean_word":  "ban",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/bæn/",
+        "pos":  "v",
+        "meaning":  "cấm",
+        "example":  "The city decided to ban plastic bags."
+    },
+    {
+        "raw_entry":  "amazed",
+        "clean_word":  "amazed",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/əˈmeɪzd/",
+        "pos":  "adj",
+        "meaning":  "kinh ngạc",
+        "example":  "We were amazed by the magic show."
+    },
+    {
+        "raw_entry":  "addition",
+        "clean_word":  "addition",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/əˈdɪʃn/",
+        "pos":  "n",
+        "meaning":  "sự thêm vào, phép cộng",
+        "example":  "In addition to math, she studies art."
+    },
+    {
+        "raw_entry":  "ambition",
+        "clean_word":  "ambition",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/æmˈbɪʃn/",
+        "pos":  "n",
+        "meaning":  "hoài bão, tham vọng",
+        "example":  "His ambition is to start a company."
+    },
+    {
+        "raw_entry":  "ambitious",
+        "clean_word":  "ambitious",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/æmˈbɪʃəs/",
+        "pos":  "adj",
+        "meaning":  "đầy tham vọng",
+        "example":  "She is an ambitious young designer."
+    },
+    {
+        "raw_entry":  "arrest",
+        "clean_word":  "arrest",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/əˈrest/",
+        "pos":  "v",
+        "meaning":  "bắt giữ",
+        "example":  "Police had to arrest the thief."
+    },
+    {
+        "raw_entry":  "bank (river)",
+        "clean_word":  "bank",
+        "sense_note":  "river",
+        "level":  "B1",
+        "ipa":  "/bæŋk/",
+        "pos":  "n",
+        "meaning":  "bờ sông",
+        "example":  "We sat on the river bank."
+    },
+    {
+        "raw_entry":  "arrival",
+        "clean_word":  "arrival",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/əˈraɪvl/",
+        "pos":  "n",
+        "meaning":  "sự đến nơi",
+        "example":  "We waited for the train\u0027s arrival."
+    },
+    {
+        "raw_entry":  "admire",
+        "clean_word":  "admire",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/ədˈmaɪə(r)/",
+        "pos":  "v",
+        "meaning":  "ngưỡng mộ",
+        "example":  "I admire her courage and patience."
+    },
+    {
+        "raw_entry":  "base",
+        "clean_word":  "base",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/beɪs/",
+        "pos":  "n",
+        "meaning":  "nền tảng, căn cứ",
+        "example":  "The lamp has a heavy metal base."
+    },
+    {
+        "raw_entry":  "admit",
+        "clean_word":  "admit",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/ədˈmɪt/",
+        "pos":  "v",
+        "meaning":  "thừa nhận",
+        "example":  "He had to admit his mistake."
+    },
+    {
+        "raw_entry":  "analyse",
+        "clean_word":  "analyse",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/ˈænəlaɪz/",
+        "pos":  "v",
+        "meaning":  "phân tích",
+        "example":  "We need to analyse the survey data."
+    },
+    {
+        "raw_entry":  "analysis",
+        "clean_word":  "analysis",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/əˈnæləsɪs/",
+        "pos":  "n",
+        "meaning":  "sự phân tích",
+        "example":  "Her analysis of the problem was clear."
+    },
+    {
+        "raw_entry":  "basic",
+        "clean_word":  "basic",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/ˈbeɪsɪk/",
+        "pos":  "adj",
+        "meaning":  "cơ bản",
+        "example":  "Learn the basic rules of grammar first."
+    },
+    {
+        "raw_entry":  "advanced",
+        "clean_word":  "advanced",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/ədˈvɑːnst/",
+        "pos":  "adj",
+        "meaning":  "tiên tiến, nâng cao",
+        "example":  "She is taking an advanced English class."
+    },
+    {
+        "raw_entry":  "basis",
+        "clean_word":  "basis",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/ˈbeɪsɪs/",
+        "pos":  "n",
+        "meaning":  "cơ sở, nền tảng",
+        "example":  "Trust is the basis of friendship."
+    },
+    {
+        "raw_entry":  "battery",
+        "clean_word":  "battery",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/ˈbætəri/",
+        "pos":  "n",
+        "meaning":  "pin, ắc quy",
+        "example":  "My phone battery is almost dead."
+    },
+    {
+        "raw_entry":  "battle",
+        "clean_word":  "battle",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/ˈbætl/",
+        "pos":  "n",
+        "meaning":  "trận chiến",
+        "example":  "They fought a long battle for freedom."
+    },
+    {
+        "raw_entry":  "announce",
+        "clean_word":  "announce",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/əˈnaʊns/",
+        "pos":  "v",
+        "meaning":  "thông báo",
+        "example":  "They will announce the winner soon."
+    },
+    {
+        "raw_entry":  "advise",
+        "clean_word":  "advise",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/ədˈvaɪz/",
+        "pos":  "v",
+        "meaning":  "khuyên bảo",
+        "example":  "Doctors advise us to drink more water."
+    },
+    {
+        "raw_entry":  "announcement",
+        "clean_word":  "announcement",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/əˈnaʊnsmənt/",
+        "pos":  "n",
+        "meaning":  "lời thông báo",
+        "example":  "Listen to the airport announcement."
+    },
+    {
+        "raw_entry":  "assignment",
+        "clean_word":  "assignment",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/əˈsaɪnmənt/",
+        "pos":  "n",
+        "meaning":  "bài tập, nhiệm vụ",
+        "example":  "I finished my history assignment."
+    },
+    {
+        "raw_entry":  "annoy",
+        "clean_word":  "annoy",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/əˈnɔɪ/",
+        "pos":  "v",
+        "meaning":  "làm phiền, chọc tức",
+        "example":  "Loud noises annoy the neighbors."
+    },
+    {
+        "raw_entry":  "assist",
+        "clean_word":  "assist",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/əˈsɪst/",
+        "pos":  "v",
+        "meaning":  "hỗ trợ, giúp đỡ",
+        "example":  "Nurses assist doctors in surgery."
+    },
+    {
+        "raw_entry":  "annoyed",
+        "clean_word":  "annoyed",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/əˈnɔɪd/",
+        "pos":  "adj",
+        "meaning":  "bực mình",
+        "example":  "She was annoyed by the delay."
+    },
+    {
+        "raw_entry":  "afford",
+        "clean_word":  "afford",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/əˈfɔːd/",
+        "pos":  "v",
+        "meaning":  "đủ khả năng chi trả",
+        "example":  "I cannot afford a new car right now."
+    },
+    {
+        "raw_entry":  "annoying",
+        "clean_word":  "annoying",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/əˈnɔɪɪŋ/",
+        "pos":  "adj",
+        "meaning":  "gây khó chịu",
+        "example":  "That buzzing sound is very annoying."
+    },
+    {
+        "raw_entry":  "beat",
+        "clean_word":  "beat",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/biːt/",
+        "pos":  "v",
+        "meaning":  "đánh bại, đập",
+        "example":  "Our team managed to beat the champions."
+    },
+    {
+        "raw_entry":  "beauty",
+        "clean_word":  "beauty",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/ˈbjuːti/",
+        "pos":  "n",
+        "meaning":  "vẻ đẹp",
+        "example":  "Everyone admired the beauty of the lake."
+    },
+    {
+        "raw_entry":  "atmosphere",
+        "clean_word":  "atmosphere",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/ˈætməsfɪə(r)/",
+        "pos":  "n",
+        "meaning":  "bầu không khí, khí quyển",
+        "example":  "The cafe has a warm atmosphere."
+    },
+    {
+        "raw_entry":  "attach",
+        "clean_word":  "attach",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/əˈtætʃ/",
+        "pos":  "v",
+        "meaning":  "đính kèm, gắn vào",
+        "example":  "Please attach your resume to the email."
+    },
+    {
+        "raw_entry":  "bee",
+        "clean_word":  "bee",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/biː/",
+        "pos":  "n",
+        "meaning":  "con ong",
+        "example":  "A bee makes sweet honey."
+    },
+    {
+        "raw_entry":  "branch",
+        "clean_word":  "branch",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/brɑːntʃ/",
+        "pos":  "n",
+        "meaning":  "cành cây, chi nhánh",
+        "example":  "A bird sat on the tree branch."
+    },
+    {
+        "raw_entry":  "careless",
+        "clean_word":  "careless",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/ˈkeələs/",
+        "pos":  "adj",
+        "meaning":  "bất cẩn",
+        "example":  "Careless driving causes accidents."
+    },
+    {
+        "raw_entry":  "clause",
+        "clean_word":  "clause",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/klɔːz/",
+        "pos":  "n",
+        "meaning":  "mệnh đề, điều khoản",
+        "example":  "Read every clause in the contract."
+    },
+    {
+        "raw_entry":  "brand",
+        "clean_word":  "brand",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/brænd/",
+        "pos":  "n",
+        "meaning":  "thương hiệu",
+        "example":  "What is your favorite shoe brand?"
+    },
+    {
+        "raw_entry":  "brave",
+        "clean_word":  "brave",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/breɪv/",
+        "pos":  "adj",
+        "meaning":  "dũng cảm",
+        "example":  "The brave firefighter saved the child."
+    },
+    {
+        "raw_entry":  "click",
+        "clean_word":  "click",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/klɪk/",
+        "pos":  "v",
+        "meaning":  "nhấp (chuột)",
+        "example":  "Click the link to open the page."
+    },
+    {
+        "raw_entry":  "client",
+        "clean_word":  "client",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/ˈklaɪənt/",
+        "pos":  "n",
+        "meaning":  "khách hàng",
+        "example":  "The lawyer met with a new client."
+    },
+    {
+        "raw_entry":  "breathe",
+        "clean_word":  "breathe",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/briːð/",
+        "pos":  "v",
+        "meaning":  "hít thở",
+        "example":  "Take a moment to breathe deeply."
+    },
+    {
+        "raw_entry":  "belief",
+        "clean_word":  "belief",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/bɪˈliːf/",
+        "pos":  "n",
+        "meaning":  "niềm tin",
+        "example":  "He has a strong belief in justice."
+    },
+    {
+        "raw_entry":  "breathing",
+        "clean_word":  "breathing",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/ˈbriːðɪŋ/",
+        "pos":  "n",
+        "meaning":  "hơi thở, sự thở",
+        "example":  "Slow breathing helps you relax."
+    },
+    {
+        "raw_entry":  "bride",
+        "clean_word":  "bride",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/braɪd/",
+        "pos":  "n",
+        "meaning":  "cô dâu",
+        "example":  "The bride looked lovely in white."
+    },
+    {
+        "raw_entry":  "bell",
+        "clean_word":  "bell",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/bel/",
+        "pos":  "n",
+        "meaning":  "cái chuông",
+        "example":  "The school bell rings at eight."
+    },
+    {
+        "raw_entry":  "category",
+        "clean_word":  "category",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/ˈkætəɡəri/",
+        "pos":  "n",
+        "meaning":  "hạng mục, thể loại",
+        "example":  "Pick a book from the fiction category."
+    },
+    {
+        "raw_entry":  "ceiling",
+        "clean_word":  "ceiling",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/ˈsiːlɪŋ/",
+        "pos":  "n",
+        "meaning":  "trần nhà",
+        "example":  "A fan hangs from the ceiling."
+    },
+    {
+        "raw_entry":  "cloth",
+        "clean_word":  "cloth",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/klɒθ/",
+        "pos":  "n",
+        "meaning":  "vải, khăn lau",
+        "example":  "Wipe the table with a damp cloth."
+    },
+    {
+        "raw_entry":  "bend",
+        "clean_word":  "bend",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/bend/",
+        "pos":  "v",
+        "meaning":  "uốn cong, cúi xuống",
+        "example":  "Bend your knees when lifting."
+    },
+    {
+        "raw_entry":  "celebration",
+        "clean_word":  "celebration",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/ˌselɪˈbreɪʃn/",
+        "pos":  "n",
+        "meaning":  "lễ kỷ niệm",
+        "example":  "The wedding celebration lasted all night."
+    },
+    {
+        "raw_entry":  "central",
+        "clean_word":  "central",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/ˈsentrəl/",
+        "pos":  "adj",
+        "meaning":  "trung tâm, chính yếu",
+        "example":  "The station is in a central location."
+    },
+    {
+        "raw_entry":  "clue",
+        "clean_word":  "clue",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/kluː/",
+        "pos":  "n",
+        "meaning":  "manh mối, gợi ý",
+        "example":  "Police found an important clue."
+    },
+    {
+        "raw_entry":  "coal",
+        "clean_word":  "coal",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/kəʊl/",
+        "pos":  "n",
+        "meaning":  "than đá",
+        "example":  "Many old trains burned coal."
+    },
+    {
+        "raw_entry":  "bubble",
+        "clean_word":  "bubble",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/ˈbʌbl/",
+        "pos":  "n",
+        "meaning":  "bong bóng",
+        "example":  "The child blew a big soap bubble."
+    },
+    {
+        "raw_entry":  "ceremony",
+        "clean_word":  "ceremony",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/ˈserəməni/",
+        "pos":  "n",
+        "meaning":  "buổi lễ, nghi thức",
+        "example":  "The graduation ceremony was held today."
+    },
+    {
+        "raw_entry":  "chain",
+        "clean_word":  "chain",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/tʃeɪn/",
+        "pos":  "n",
+        "meaning":  "dây chuyền, chuỗi",
+        "example":  "My bicycle chain came off."
+    },
+    {
+        "raw_entry":  "coin",
+        "clean_word":  "coin",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/kɔɪn/",
+        "pos":  "n",
+        "meaning":  "đồng xu",
+        "example":  "I found a gold coin in the drawer."
+    },
+    {
+        "raw_entry":  "challenge",
+        "clean_word":  "challenge",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/ˈtʃælɪndʒ/",
+        "pos":  "n",
+        "meaning":  "thử thách",
+        "example":  "Learning a new language is a challenge."
+    },
+    {
+        "raw_entry":  "champion",
+        "clean_word":  "champion",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/ˈtʃæmpiən/",
+        "pos":  "n",
+        "meaning":  "nhà vô địch",
+        "example":  "She is the world chess champion."
+    },
+    {
+        "raw_entry":  "bury",
+        "clean_word":  "bury",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/ˈberi/",
+        "pos":  "v",
+        "meaning":  "chôn cất, vùi lấp",
+        "example":  "Dogs often bury bones in the yard."
+    },
+    {
+        "raw_entry":  "channel",
+        "clean_word":  "channel",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/ˈtʃænl/",
+        "pos":  "n",
+        "meaning":  "kênh (TV, sông)",
+        "example":  "Switch to the sports channel."
+    },
+    {
+        "raw_entry":  "collection",
+        "clean_word":  "collection",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/kəˈlekʃn/",
+        "pos":  "n",
+        "meaning":  "bộ sưu tập",
+        "example":  "He has a huge book collection."
+    },
+    {
+        "raw_entry":  "chapter",
+        "clean_word":  "chapter",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/ˈtʃæptə(r)/",
+        "pos":  "n",
+        "meaning":  "chương (sách)",
+        "example":  "Read the first chapter tonight."
+    },
+    {
+        "raw_entry":  "coloured",
+        "clean_word":  "coloured",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/ˈkʌləd/",
+        "pos":  "adj",
+        "meaning":  "có màu sắc",
+        "example":  "Kids drew with coloured pencils."
+    },
+    {
+        "raw_entry":  "bite",
+        "clean_word":  "bite",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/baɪt/",
+        "pos":  "v",
+        "meaning":  "cắn",
+        "example":  "Be careful, that dog might bite."
+    },
+    {
+        "raw_entry":  "charge",
+        "clean_word":  "charge",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/tʃɑːdʒ/",
+        "pos":  "v",
+        "meaning":  "tính phí, sạc pin",
+        "example":  "How much do they charge for delivery?"
+    },
+    {
+        "raw_entry":  "combine",
+        "clean_word":  "combine",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/kəmˈbaɪn/",
+        "pos":  "v",
+        "meaning":  "kết hợp",
+        "example":  "Combine the flour and eggs."
+    },
+    {
+        "raw_entry":  "block",
+        "clean_word":  "block",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/blɒk/",
+        "pos":  "n",
+        "meaning":  "khối, dãy nhà, chặn",
+        "example":  "The school is just one block away."
+    },
+    {
+        "raw_entry":  "cheat",
+        "clean_word":  "cheat",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/tʃiːt/",
+        "pos":  "v",
+        "meaning":  "gian lận",
+        "example":  "Never cheat on an exam."
+    },
+    {
+        "raw_entry":  "cheerful",
+        "clean_word":  "cheerful",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/ˈtʃɪəfl/",
+        "pos":  "adj",
+        "meaning":  "vui vẻ, tươi tắn",
+        "example":  "She is always cheerful in the morning."
+    },
+    {
+        "raw_entry":  "commercial",
+        "clean_word":  "commercial",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/kəˈmɜːʃl/",
+        "pos":  "adj",
+        "meaning":  "thuộc thương mại",
+        "example":  "This is a busy commercial district."
+    },
+    {
+        "raw_entry":  "chemical",
+        "clean_word":  "chemical",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/ˈkemɪkl/",
+        "pos":  "n",
+        "meaning":  "hóa chất",
+        "example":  "Wear gloves when handling any chemical."
+    },
+    {
+        "raw_entry":  "calm",
+        "clean_word":  "calm",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/kɑːm/",
+        "pos":  "adj",
+        "meaning":  "bình tĩnh, êm ả",
+        "example":  "Stay calm during an emergency."
+    },
+    {
+        "raw_entry":  "commit",
+        "clean_word":  "commit",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/kəˈmɪt/",
+        "pos":  "v",
+        "meaning":  "cam kết, phạm (lỗi)",
+        "example":  "Both partners must commit to the plan."
+    },
+    {
+        "raw_entry":  "chest",
+        "clean_word":  "chest",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/tʃest/",
+        "pos":  "n",
+        "meaning":  "ngực, cái rương",
+        "example":  "He felt a sharp pain in his chest."
+    },
+    {
+        "raw_entry":  "campaign",
+        "clean_word":  "campaign",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/kæmˈpeɪn/",
+        "pos":  "n",
+        "meaning":  "chiến dịch",
+        "example":  "They launched a clean-water campaign."
+    },
+    {
+        "raw_entry":  "bomb",
+        "clean_word":  "bomb",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/bɒm/",
+        "pos":  "n",
+        "meaning":  "quả bom",
+        "example":  "The police safely removed the old bomb."
+    },
+    {
+        "raw_entry":  "campus",
+        "clean_word":  "campus",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/ˈkæmpəs/",
+        "pos":  "n",
+        "meaning":  "khuôn viên trường",
+        "example":  "There are many trees on campus."
+    },
+    {
+        "raw_entry":  "childhood",
+        "clean_word":  "childhood",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/ˈtʃaɪldhʊd/",
+        "pos":  "n",
+        "meaning":  "tuổi thơ",
+        "example":  "I spent my childhood in the countryside."
+    },
+    {
+        "raw_entry":  "communication",
+        "clean_word":  "communication",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/kəˌmjuːnɪˈkeɪʃn/",
+        "pos":  "n",
+        "meaning":  "sự giao tiếp, truyền thông",
+        "example":  "Good communication builds strong teams."
+    },
+    {
+        "raw_entry":  "border",
+        "clean_word":  "border",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/ˈbɔːdə(r)/",
+        "pos":  "n",
+        "meaning":  "biên giới, đường viền",
+        "example":  "We crossed the border by bus."
+    },
+    {
+        "raw_entry":  "candidate",
+        "clean_word":  "candidate",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/ˈkændɪdət/",
+        "pos":  "n",
+        "meaning":  "ứng cử viên, thí sinh",
+        "example":  "Each candidate gave a short speech."
+    },
+    {
+        "raw_entry":  "comparison",
+        "clean_word":  "comparison",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/kəmˈpærɪsn/",
+        "pos":  "n",
+        "meaning":  "sự so sánh",
+        "example":  "Let\u0027s make a comparison of both prices."
+    },
+    {
+        "raw_entry":  "cap",
+        "clean_word":  "cap",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/kæp/",
+        "pos":  "n",
+        "meaning":  "mũ lưỡi trai, nắp chai",
+        "example":  "Put on a cap to block the sun."
+    },
+    {
+        "raw_entry":  "competitive",
+        "clean_word":  "competitive",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/kəmˈpetətɪv/",
+        "pos":  "adj",
+        "meaning":  "có tính cạnh tranh",
+        "example":  "The job market is very competitive."
+    },
+    {
+        "raw_entry":  "competitor",
+        "clean_word":  "competitor",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/kəmˈpetɪtə(r)/",
+        "pos":  "n",
+        "meaning":  "đối thủ cạnh tranh",
+        "example":  "Our main competitor lowered its prices."
+    },
+    {
+        "raw_entry":  "bother",
+        "clean_word":  "bother",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/ˈbɒðə(r)/",
+        "pos":  "v",
+        "meaning":  "làm phiền",
+        "example":  "Sorry to bother you while working."
+    },
+    {
+        "raw_entry":  "captain",
+        "clean_word":  "captain",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/ˈkæptɪn/",
+        "pos":  "n",
+        "meaning":  "đội trưởng, thuyền trưởng",
+        "example":  "He was named captain of the team."
+    },
+    {
+        "raw_entry":  "complaint",
+        "clean_word":  "complaint",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/kəmˈpleɪnt/",
+        "pos":  "n",
+        "meaning":  "lời phàn nàn, khiếu nại",
+        "example":  "The manager handled the customer complaint."
+    },
+    {
+        "raw_entry":  "claim",
+        "clean_word":  "claim",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/kleɪm/",
+        "pos":  "v",
+        "meaning":  "tuyên bố, đòi hỏi",
+        "example":  "They claim the product is completely safe."
+    },
+    {
+        "raw_entry":  "complex",
+        "clean_word":  "complex",
+        "sense_note":  "",
+        "level":  "B1",
+        "ipa":  "/ˈkɒmpleks/",
+        "pos":  "adj",
+        "meaning":  "phức tạp",
+        "example":  "This math problem is quite complex."
+    },
+    {
+        "raw_entry":  "abandon",
+        "clean_word":  "abandon",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/əˈbændən/",
+        "pos":  "v",
+        "meaning":  "từ bỏ, bỏ rơi",
+        "example":  "Never abandon your dreams."
+    },
+    {
+        "raw_entry":  "agency",
+        "clean_word":  "agency",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/ˈeɪdʒənsi/",
+        "pos":  "n",
+        "meaning":  "cơ quan, đại lý",
+        "example":  "She works for a marketing agency."
+    },
+    {
+        "raw_entry":  "attempt",
+        "clean_word":  "attempt",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/əˈtempt/",
+        "pos":  "n",
+        "meaning":  "nỗ lực, sự cố gắng",
+        "example":  "He passed on his first attempt."
+    },
+    {
+        "raw_entry":  "agenda",
+        "clean_word":  "agenda",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/əˈdʒendə/",
+        "pos":  "n",
+        "meaning":  "chương trình nghị sự",
+        "example":  "What is the first item on the agenda?"
+    },
+    {
+        "raw_entry":  "aggressive",
+        "clean_word":  "aggressive",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/əˈɡresɪv/",
+        "pos":  "adj",
+        "meaning":  "hung hăng, quyết liệt",
+        "example":  "The dog became aggressive when scared."
+    },
+    {
+        "raw_entry":  "absolute",
+        "clean_word":  "absolute",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/ˈæbsəluːt/",
+        "pos":  "adj",
+        "meaning":  "tuyệt đối",
+        "example":  "I have absolute confidence in you."
+    },
+    {
+        "raw_entry":  "apparent",
+        "clean_word":  "apparent",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/əˈpærənt/",
+        "pos":  "adj",
+        "meaning":  "rõ ràng, hiển nhiên",
+        "example":  "It soon became apparent that he was right."
+    },
+    {
+        "raw_entry":  "apparently",
+        "clean_word":  "apparently",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/əˈpærəntli/",
+        "pos":  "adv",
+        "meaning":  "hình như, có vẻ như",
+        "example":  "Apparently, the shop closed last week."
+    },
+    {
+        "raw_entry":  "appeal",
+        "clean_word":  "appeal",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/əˈpiːl/",
+        "pos":  "v",
+        "meaning":  "kêu gọi, thu hút",
+        "example":  "This design will appeal to young people."
+    },
+    {
+        "raw_entry":  "acceptable",
+        "clean_word":  "acceptable",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/əkˈseptəbl/",
+        "pos":  "adj",
+        "meaning":  "có thể chấp nhận được",
+        "example":  "Such behaviour is not acceptable here."
+    },
+    {
+        "raw_entry":  "aid",
+        "clean_word":  "aid",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/eɪd/",
+        "pos":  "n",
+        "meaning":  "sự viện trợ, giúp đỡ",
+        "example":  "They sent medical aid to the village."
+    },
+    {
+        "raw_entry":  "aircraft",
+        "clean_word":  "aircraft",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/ˈeəkrɑːft/",
+        "pos":  "n",
+        "meaning":  "máy bay, phi cơ",
+        "example":  "The new aircraft can carry 300 passengers."
+    },
+    {
+        "raw_entry":  "accompany",
+        "clean_word":  "accompany",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/əˈkʌmpəni/",
+        "pos":  "v",
+        "meaning":  "đi cùng, hộ tống",
+        "example":  "May I accompany you to the station?"
+    },
+    {
+        "raw_entry":  "accurate",
+        "clean_word":  "accurate",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/ˈækjərət/",
+        "pos":  "adj",
+        "meaning":  "chính xác",
+        "example":  "Make sure your figures are accurate."
+    },
+    {
+        "raw_entry":  "approach",
+        "clean_word":  "approach",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/əˈprəʊtʃ/",
+        "pos":  "v",
+        "meaning":  "tiếp cận, cách tiếp cận",
+        "example":  "Winter is starting to approach."
+    },
+    {
+        "raw_entry":  "accuse",
+        "clean_word":  "accuse",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/əˈkjuːz/",
+        "pos":  "v",
+        "meaning":  "buộc tội",
+        "example":  "Don\u0027t accuse him without proof."
+    },
+    {
+        "raw_entry":  "appropriate",
+        "clean_word":  "appropriate",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/əˈprəʊpriət/",
+        "pos":  "adj",
+        "meaning":  "thích hợp, phù hợp",
+        "example":  "Wear appropriate clothes for the interview."
+    },
+    {
+        "raw_entry":  "approval",
+        "clean_word":  "approval",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/əˈpruːvl/",
+        "pos":  "n",
+        "meaning":  "sự chấp thuận",
+        "example":  "We need the manager\u0027s approval first."
+    },
+    {
+        "raw_entry":  "approve",
+        "clean_word":  "approve",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/əˈpruːv/",
+        "pos":  "v",
+        "meaning":  "tán thành, phê duyệt",
+        "example":  "Did the board approve the budget?"
+    },
+    {
+        "raw_entry":  "acknowledge",
+        "clean_word":  "acknowledge",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/əkˈnɒlɪdʒ/",
+        "pos":  "v",
+        "meaning":  "công nhận, thừa nhận",
+        "example":  "They must acknowledge the mistake."
+    },
+    {
+        "raw_entry":  "acquire",
+        "clean_word":  "acquire",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/əˈkwaɪə(r)/",
+        "pos":  "v",
+        "meaning":  "đạt được, thu được",
+        "example":  "It takes time to acquire new skills."
+    },
+    {
+        "raw_entry":  "bacteria",
+        "clean_word":  "bacteria",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/bækˈtɪəriə/",
+        "pos":  "n",
+        "meaning":  "vi khuẩn",
+        "example":  "Soap helps remove harmful bacteria."
+    },
+    {
+        "raw_entry":  "arise",
+        "clean_word":  "arise",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/əˈraɪz/",
+        "pos":  "v",
+        "meaning":  "phát sinh, nảy sinh",
+        "example":  "Problems may arise if we rush."
+    },
+    {
+        "raw_entry":  "alter",
+        "clean_word":  "alter",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/ˈɔːltə(r)/",
+        "pos":  "v",
+        "meaning":  "thay đổi, chỉnh sửa",
+        "example":  "We had to alter our travel plans."
+    },
+    {
+        "raw_entry":  "actual",
+        "clean_word":  "actual",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/ˈæktʃuəl/",
+        "pos":  "adj",
+        "meaning":  "thực tế, thật sự",
+        "example":  "The actual cost was lower than expected."
+    },
+    {
+        "raw_entry":  "armed",
+        "clean_word":  "armed",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/ɑːmd/",
+        "pos":  "adj",
+        "meaning":  "có vũ trang",
+        "example":  "Armed guards protected the building."
+    },
+    {
+        "raw_entry":  "arms",
+        "clean_word":  "arms",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/ɑːmz/",
+        "pos":  "n",
+        "meaning":  "vũ khí, cánh tay",
+        "example":  "The country agreed to reduce its arms."
+    },
+    {
+        "raw_entry":  "adapt",
+        "clean_word":  "adapt",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/əˈdæpt/",
+        "pos":  "v",
+        "meaning":  "thích nghi, điều chỉnh",
+        "example":  "It took months to adapt to the climate."
+    },
+    {
+        "raw_entry":  "additional",
+        "clean_word":  "additional",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/əˈdɪʃənl/",
+        "pos":  "adj",
+        "meaning":  "bổ sung, thêm vào",
+        "example":  "Call us if you need additional details."
+    },
+    {
+        "raw_entry":  "administration",
+        "clean_word":  "administration",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/ədˌmɪnɪˈstreɪʃn/",
+        "pos":  "n",
+        "meaning":  "sự quản lý, chính quyền",
+        "example":  "She works in hospital administration."
+    },
+    {
+        "raw_entry":  "barrier",
+        "clean_word":  "barrier",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/ˈbæriə(r)/",
+        "pos":  "n",
+        "meaning":  "rào cản",
+        "example":  "Language can be a barrier to trade."
+    },
+    {
+        "raw_entry":  "adopt",
+        "clean_word":  "adopt",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/əˈdɒpt/",
+        "pos":  "v",
+        "meaning":  "nhận nuôi, áp dụng",
+        "example":  "The company will adopt a new policy."
+    },
+    {
+        "raw_entry":  "artificial",
+        "clean_word":  "artificial",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/ˌɑːtɪˈfɪʃl/",
+        "pos":  "adj",
+        "meaning":  "nhân tạo",
+        "example":  "Avoid drinks with artificial flavours."
+    },
+    {
+        "raw_entry":  "advance",
+        "clean_word":  "advance",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/ədˈvɑːns/",
+        "pos":  "n",
+        "meaning":  "sự tiến bộ, tiến lên",
+        "example":  "Medical science has made a huge advance."
+    },
+    {
+        "raw_entry":  "artistic",
+        "clean_word":  "artistic",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/ɑːˈtɪstɪk/",
+        "pos":  "adj",
+        "meaning":  "thuộc nghệ thuật, có khiếu thẩm mỹ",
+        "example":  "She has great artistic talent."
+    },
+    {
+        "raw_entry":  "basically",
+        "clean_word":  "basically",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/ˈbeɪsɪkli/",
+        "pos":  "adv",
+        "meaning":  "về cơ bản",
+        "example":  "Basically, we need more time to finish."
+    },
+    {
+        "raw_entry":  "anger",
+        "clean_word":  "anger",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/ˈæŋɡə(r)/",
+        "pos":  "n",
+        "meaning":  "sự tức giận",
+        "example":  "He tried to control his anger."
+    },
+    {
+        "raw_entry":  "angle",
+        "clean_word":  "angle",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/ˈæŋɡl/",
+        "pos":  "n",
+        "meaning":  "góc độ, góc",
+        "example":  "Look at the issue from a new angle."
+    },
+    {
+        "raw_entry":  "ashamed",
+        "clean_word":  "ashamed",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/əˈʃeɪmd/",
+        "pos":  "adj",
+        "meaning":  "xấu hổ, hổ thẹn",
+        "example":  "He felt ashamed of his rude words."
+    },
+    {
+        "raw_entry":  "aspect",
+        "clean_word":  "aspect",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/ˈæspekt/",
+        "pos":  "n",
+        "meaning":  "khía cạnh",
+        "example":  "Consider every aspect of the plan."
+    },
+    {
+        "raw_entry":  "anniversary",
+        "clean_word":  "anniversary",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/ˌænɪˈvɜːsəri/",
+        "pos":  "n",
+        "meaning":  "ngày kỷ niệm",
+        "example":  "They celebrated their tenth anniversary."
+    },
+    {
+        "raw_entry":  "assess",
+        "clean_word":  "assess",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/əˈses/",
+        "pos":  "v",
+        "meaning":  "đánh giá",
+        "example":  "Exams assess what students have learned."
+    },
+    {
+        "raw_entry":  "assessment",
+        "clean_word":  "assessment",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/əˈsesmənt/",
+        "pos":  "n",
+        "meaning":  "sự đánh giá",
+        "example":  "The teacher wrote a fair assessment."
+    },
+    {
+        "raw_entry":  "affair",
+        "clean_word":  "affair",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/əˈfeə(r)/",
+        "pos":  "n",
+        "meaning":  "sự việc, vấn đề",
+        "example":  "That is a private family affair."
+    },
+    {
+        "raw_entry":  "bear (deal with)",
+        "clean_word":  "bear",
+        "sense_note":  "deal with",
+        "level":  "B2",
+        "ipa":  "/beə(r)/",
+        "pos":  "v",
+        "meaning":  "chịu đựng, gánh vác",
+        "example":  "I cannot bear the noise any longer."
+    },
+    {
+        "raw_entry":  "associate",
+        "clean_word":  "associate",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/əˈsəʊʃieɪt/",
+        "pos":  "v",
+        "meaning":  "liên kết, gắn liền",
+        "example":  "People often associate summer with beaches."
+    },
+    {
+        "raw_entry":  "annual",
+        "clean_word":  "annual",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/ˈænjuəl/",
+        "pos":  "adj",
+        "meaning":  "hàng năm",
+        "example":  "We hold an annual meeting in May."
+    },
+    {
+        "raw_entry":  "associated",
+        "clean_word":  "associated",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/əˈsəʊʃieɪtɪd/",
+        "pos":  "adj",
+        "meaning":  "có liên quan",
+        "example":  "Health risks are associated with stress."
+    },
+    {
+        "raw_entry":  "association",
+        "clean_word":  "association",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/əˌsəʊsiˈeɪʃn/",
+        "pos":  "n",
+        "meaning":  "hiệp hội, sự liên kết",
+        "example":  "He joined the local writers\u0027 association."
+    },
+    {
+        "raw_entry":  "assume",
+        "clean_word":  "assume",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/əˈsjuːm/",
+        "pos":  "v",
+        "meaning":  "cho rằng, giả định",
+        "example":  "I assume you have read the report."
+    },
+    {
+        "raw_entry":  "afterwards",
+        "clean_word":  "afterwards",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/ˈɑːftəwədz/",
+        "pos":  "adv",
+        "meaning":  "sau đó",
+        "example":  "We had dinner and went home afterwards."
+    },
+    {
+        "raw_entry":  "anxious",
+        "clean_word":  "anxious",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/ˈæŋkʃəs/",
+        "pos":  "adj",
+        "meaning":  "lo âu, bồn chồn",
+        "example":  "She felt anxious before the exam."
+    },
+    {
+        "raw_entry":  "classic",
+        "clean_word":  "classic",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/ˈklæsɪk/",
+        "pos":  "adj",
+        "meaning":  "kinh điển, cổ điển",
+        "example":  "This novel is a modern classic."
+    },
+    {
+        "raw_entry":  "beg",
+        "clean_word":  "beg",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/beɡ/",
+        "pos":  "v",
+        "meaning":  "van xin, cầu xin",
+        "example":  "I beg you to listen to me."
+    },
+    {
+        "raw_entry":  "breast",
+        "clean_word":  "breast",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/brest/",
+        "pos":  "n",
+        "meaning":  "ngực, ức (gà)",
+        "example":  "She cooked grilled chicken breast."
+    },
+    {
+        "raw_entry":  "breath",
+        "clean_word":  "breath",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/breθ/",
+        "pos":  "n",
+        "meaning":  "hơi thở",
+        "example":  "Take a deep breath and relax."
+    },
+    {
+        "raw_entry":  "cast",
+        "clean_word":  "cast",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/kɑːst/",
+        "pos":  "v",
+        "meaning":  "tung, ném, phân vai",
+        "example":  "The trees cast long shadows."
+    },
+    {
+        "raw_entry":  "being",
+        "clean_word":  "being",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/ˈbiːɪŋ/",
+        "pos":  "n",
+        "meaning":  "sinh vật, sự tồn tại",
+        "example":  "Every human being deserves respect."
+    },
+    {
+        "raw_entry":  "brief",
+        "clean_word":  "brief",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/briːf/",
+        "pos":  "adj",
+        "meaning":  "ngắn gọn",
+        "example":  "Let\u0027s have a brief chat."
+    },
+    {
+        "raw_entry":  "closely",
+        "clean_word":  "closely",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/ˈkləʊsli/",
+        "pos":  "adv",
+        "meaning":  "chặt chẽ, kỹ lưỡng",
+        "example":  "Watch closely what happens next."
+    },
+    {
+        "raw_entry":  "broad",
+        "clean_word":  "broad",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/brɔːd/",
+        "pos":  "adj",
+        "meaning":  "rộng lớn, bao quát",
+        "example":  "The river is very broad here."
+    },
+    {
+        "raw_entry":  "bent",
+        "clean_word":  "bent",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/bent/",
+        "pos":  "adj",
+        "meaning":  "bị cong, uốn cong",
+        "example":  "The metal rod was bent in half."
+    },
+    {
+        "raw_entry":  "broadcast",
+        "clean_word":  "broadcast",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/ˈbrɔːdkɑːst/",
+        "pos":  "v",
+        "meaning":  "phát sóng",
+        "example":  "The match will be broadcast live."
+    },
+    {
+        "raw_entry":  "cell",
+        "clean_word":  "cell",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/sel/",
+        "pos":  "n",
+        "meaning":  "tế bào, phòng giam",
+        "example":  "Every living thing is made of a cell."
+    },
+    {
+        "raw_entry":  "bet",
+        "clean_word":  "bet",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/bet/",
+        "pos":  "v",
+        "meaning":  "cá cược, chắc chắn",
+        "example":  "I bet he will win the race."
+    },
+    {
+        "raw_entry":  "beyond",
+        "clean_word":  "beyond",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/bɪˈjɒnd/",
+        "pos":  "prep",
+        "meaning":  "vượt ra ngoài",
+        "example":  "The cost is beyond our budget."
+    },
+    {
+        "raw_entry":  "budget",
+        "clean_word":  "budget",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/ˈbʌdʒɪt/",
+        "pos":  "n",
+        "meaning":  "ngân sách",
+        "example":  "We must stay within our budget."
+    },
+    {
+        "raw_entry":  "bullet",
+        "clean_word":  "bullet",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/ˈbʊlɪt/",
+        "pos":  "n",
+        "meaning":  "viên đạn",
+        "example":  "The bullet missed the target."
+    },
+    {
+        "raw_entry":  "bunch",
+        "clean_word":  "bunch",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/bʌntʃ/",
+        "pos":  "n",
+        "meaning":  "chùm, bó, nhóm",
+        "example":  "He bought a bunch of fresh flowers."
+    },
+    {
+        "raw_entry":  "collapse",
+        "clean_word":  "collapse",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/kəˈlæps/",
+        "pos":  "v",
+        "meaning":  "sụp đổ, ngã quỵ",
+        "example":  "The old bridge might collapse."
+    },
+    {
+        "raw_entry":  "bush",
+        "clean_word":  "bush",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/bʊʃ/",
+        "pos":  "n",
+        "meaning":  "bụi cây",
+        "example":  "A rabbit hid behind the bush."
+    },
+    {
+        "raw_entry":  "characteristic",
+        "clean_word":  "characteristic",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/ˌkærəktəˈrɪstɪk/",
+        "pos":  "n",
+        "meaning":  "đặc điểm, nét đặc trưng",
+        "example":  "Patience is her best characteristic."
+    },
+    {
+        "raw_entry":  "bitter",
+        "clean_word":  "bitter",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/ˈbɪtə(r)/",
+        "pos":  "adj",
+        "meaning":  "đắng, cay đắng",
+        "example":  "Black coffee has a bitter taste."
+    },
+    {
+        "raw_entry":  "combination",
+        "clean_word":  "combination",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/ˌkɒmbɪˈneɪʃn/",
+        "pos":  "n",
+        "meaning":  "sự kết hợp",
+        "example":  "It is a great combination of flavours."
+    },
+    {
+        "raw_entry":  "blame",
+        "clean_word":  "blame",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/bleɪm/",
+        "pos":  "v",
+        "meaning":  "đổ lỗi",
+        "example":  "Don\u0027t blame others for your mistake."
+    },
+    {
+        "raw_entry":  "blind",
+        "clean_word":  "blind",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/blaɪnd/",
+        "pos":  "adj",
+        "meaning":  "mù, không nhìn thấy",
+        "example":  "Guide dogs help blind people cross streets."
+    },
+    {
+        "raw_entry":  "comfort",
+        "clean_word":  "comfort",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/ˈkʌmfət/",
+        "pos":  "n",
+        "meaning":  "sự thoải mái, an ủi",
+        "example":  "We live in modern comfort."
+    },
+    {
+        "raw_entry":  "cable",
+        "clean_word":  "cable",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/ˈkeɪbl/",
+        "pos":  "n",
+        "meaning":  "dây cáp",
+        "example":  "Plug in the power cable."
+    },
+    {
+        "raw_entry":  "command",
+        "clean_word":  "command",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/kəˈmɑːnd/",
+        "pos":  "n",
+        "meaning":  "mệnh lệnh, chỉ huy",
+        "example":  "The dog obeyed every command."
+    },
+    {
+        "raw_entry":  "calculate",
+        "clean_word":  "calculate",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/ˈkælkjuleɪt/",
+        "pos":  "v",
+        "meaning":  "tính toán",
+        "example":  "Let\u0027s calculate the total cost."
+    },
+    {
+        "raw_entry":  "commission",
+        "clean_word":  "commission",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/kəˈmɪʃn/",
+        "pos":  "n",
+        "meaning":  "ủy ban, tiền hoa hồng",
+        "example":  "Sales staff earn a five-percent commission."
+    },
+    {
+        "raw_entry":  "commitment",
+        "clean_word":  "commitment",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/kəˈmɪtmənt/",
+        "pos":  "n",
+        "meaning":  "sự cam kết",
+        "example":  "Success requires hard work and commitment."
+    },
+    {
+        "raw_entry":  "committee",
+        "clean_word":  "committee",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/kəˈmɪti/",
+        "pos":  "n",
+        "meaning":  "ủy ban, hội đồng",
+        "example":  "The committee will vote tomorrow."
+    },
+    {
+        "raw_entry":  "chief",
+        "clean_word":  "chief",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/tʃiːf/",
+        "pos":  "adj",
+        "meaning":  "chính yếu, trưởng",
+        "example":  "The chief reason is lack of funds."
+    },
+    {
+        "raw_entry":  "commonly",
+        "clean_word":  "commonly",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/ˈkɒmənli/",
+        "pos":  "adv",
+        "meaning":  "thông thường, phổ biến",
+        "example":  "English is commonly used in business."
+    },
+    {
+        "raw_entry":  "bond",
+        "clean_word":  "bond",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/bɒnd/",
+        "pos":  "n",
+        "meaning":  "mối liên kết, trái phiếu",
+        "example":  "There is a close bond between sisters."
+    },
+    {
+        "raw_entry":  "cancel",
+        "clean_word":  "cancel",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/ˈkænsl/",
+        "pos":  "v",
+        "meaning":  "hủy bỏ",
+        "example":  "We had to cancel the flight."
+    },
+    {
+        "raw_entry":  "cancer",
+        "clean_word":  "cancer",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/ˈkænsə(r)/",
+        "pos":  "n",
+        "meaning":  "bệnh ung thư",
+        "example":  "Early screening helps detect cancer."
+    },
+    {
+        "raw_entry":  "capable",
+        "clean_word":  "capable",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/ˈkeɪpəbl/",
+        "pos":  "adj",
+        "meaning":  "có năng lực, có khả năng",
+        "example":  "She is capable of leading the team."
+    },
+    {
+        "raw_entry":  "capacity",
+        "clean_word":  "capacity",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/kəˈpæsəti/",
+        "pos":  "n",
+        "meaning":  "sức chứa, năng lực",
+        "example":  "The stadium has a capacity of 50,000."
+    },
+    {
+        "raw_entry":  "circumstance",
+        "clean_word":  "circumstance",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/ˈsɜːkəmstəns/",
+        "pos":  "n",
+        "meaning":  "hoàn cảnh, tình huống",
+        "example":  "Under any circumstance, stay polite."
+    },
+    {
+        "raw_entry":  "cite",
+        "clean_word":  "cite",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/saɪt/",
+        "pos":  "v",
+        "meaning":  "trích dẫn",
+        "example":  "Remember to cite your sources."
+    },
+    {
+        "raw_entry":  "citizen",
+        "clean_word":  "citizen",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/ˈsɪtɪzn/",
+        "pos":  "n",
+        "meaning":  "công dân",
+        "example":  "Every citizen has the right to vote."
+    },
+    {
+        "raw_entry":  "capture",
+        "clean_word":  "capture",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/ˈkæptʃə(r)/",
+        "pos":  "v",
+        "meaning":  "bắt giữ, ghi lại",
+        "example":  "The photo managed to capture her smile."
+    },
+    {
+        "raw_entry":  "civil",
+        "clean_word":  "civil",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/ˈsɪvl/",
+        "pos":  "adj",
+        "meaning":  "dân sự, lịch sự",
+        "example":  "He studied civil engineering."
+    },
+    {
+        "raw_entry":  "complicated",
+        "clean_word":  "complicated",
+        "sense_note":  "",
+        "level":  "B2",
+        "ipa":  "/ˈkɒmplɪkeɪtɪd/",
+        "pos":  "adj",
+        "meaning":  "phức tạp, rắc rối",
+        "example":  "The instructions are too complicated."
+    }
+]
