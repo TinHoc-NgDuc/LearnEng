@@ -195,12 +195,13 @@
 
     try {
       const level = (state.ctx && state.ctx.level) || 'ALL';
+      const topicId = (state.ctx && state.ctx.topicId && state.ctx.topicId !== 'ALL') ? state.ctx.topicId : undefined;
       const wordFilter = (state.ctx && state.ctx.wordFilter) || 'all';
       const statusParam = wordFilter !== 'all' ? wordFilter : undefined;
 
-      let res = await window.API.getWords({ level, status: statusParam, random: true, limit: 250 });
+      let res = await window.API.getWords({ level, topicId, status: statusParam, random: true, limit: 250 });
       let targetWords = Array.isArray(res) ? res : (res && res.words) || [];
-      if (wordFilter === 'all' && targetWords.length < 10 && level !== 'ALL') {
+      if (!topicId && wordFilter === 'all' && targetWords.length < 10 && level !== 'ALL') {
         const fallback = await window.API.getWords({ level: 'ALL', random: true, limit: 250 });
         targetWords = Array.isArray(fallback) ? fallback : (fallback && fallback.words) || [];
       }
@@ -210,7 +211,7 @@
       if (validTargetCount > 0 && validTargetCount < 4) {
         const distRes = await window.API.getWords({ level, random: true, limit: 250 });
         distractorWords = Array.isArray(distRes) ? distRes : (distRes && distRes.words) || [];
-        if (distractorWords.length < 4 && level !== 'ALL') {
+        if (distractorWords.length < 4) {
           const allDistRes = await window.API.getWords({ level: 'ALL', random: true, limit: 250 });
           distractorWords = Array.isArray(allDistRes) ? allDistRes : (allDistRes && allDistRes.words) || [];
         }

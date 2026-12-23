@@ -50,6 +50,14 @@ function openSqliteConnection(dbPath) {
   }
 }
 
+function ensureColumn(db, tableName, columnName, definition) {
+  const columns = db.prepare(`PRAGMA table_info(${tableName})`).all();
+  const exists = columns.some((col) => col.name === columnName);
+  if (!exists) {
+    db.exec(`ALTER TABLE ${tableName} ADD COLUMN ${columnName} ${definition};`);
+  }
+}
+
 function createSchema(db) {
   try {
     db.exec('PRAGMA journal_mode = WAL;');
@@ -59,6 +67,14 @@ function createSchema(db) {
   db.exec('PRAGMA foreign_keys = ON;');
 
   db.exec(`
+    CREATE TABLE IF NOT EXISTS topics (
+      id INTEGER PRIMARY KEY AUTOINCREMENT,
+      name TEXT UNIQUE NOT NULL,
+      description TEXT NOT NULL DEFAULT '',
+      default_level TEXT NOT NULL DEFAULT 'B1',
+      created_at TEXT NOT NULL DEFAULT (datetime('now'))
+    );
+
     CREATE TABLE IF NOT EXISTS words (
       id INTEGER PRIMARY KEY AUTOINCREMENT,
       raw_entry TEXT UNIQUE NOT NULL,
@@ -68,7 +84,9 @@ function createSchema(db) {
       ipa TEXT NOT NULL DEFAULT '',
       pos TEXT NOT NULL DEFAULT '',
       meaning TEXT NOT NULL,
-      example TEXT NOT NULL DEFAULT ''
+      example TEXT NOT NULL DEFAULT '',
+      topic_id INTEGER REFERENCES topics(id) ON DELETE SET NULL,
+      is_custom INTEGER NOT NULL DEFAULT 0
     );
 
     CREATE TABLE IF NOT EXISTS word_progress (
@@ -94,9 +112,16 @@ function createSchema(db) {
       result_meta TEXT NOT NULL DEFAULT '{}',
       played_at TEXT NOT NULL DEFAULT (datetime('now'))
     );
+  `);
 
+  // Safe migrations for existing databases
+  ensureColumn(db, 'words', 'topic_id', 'INTEGER REFERENCES topics(id) ON DELETE SET NULL');
+  ensureColumn(db, 'words', 'is_custom', 'INTEGER NOT NULL DEFAULT 0');
+
+  db.exec(`
     CREATE INDEX IF NOT EXISTS idx_words_level ON words(level);
     CREATE INDEX IF NOT EXISTS idx_words_clean_word ON words(clean_word);
+    CREATE INDEX IF NOT EXISTS idx_words_topic_id ON words(topic_id);
     CREATE INDEX IF NOT EXISTS idx_game_scores_mode ON game_scores(game_mode, sub_mode);
   `);
 }

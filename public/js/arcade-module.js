@@ -322,18 +322,20 @@
 
   async function loadWordsForArcade() {
     const level = (state.ctx && state.ctx.level) || 'ALL';
+    const topicId = (state.ctx && state.ctx.topicId && state.ctx.topicId !== 'ALL') ? state.ctx.topicId : undefined;
     const wordFilter = (state.ctx && state.ctx.wordFilter) || 'all';
     const statusParam = wordFilter !== 'all' ? wordFilter : undefined;
     const res = await global.API.getWords({
       level,
+      topicId,
       status: statusParam,
       onlySingleAlpha: true,
       random: true,
       limit: 120,
     });
     let words = (res && res.words) || [];
-    if ((wordFilter === 'all' && words.length < 10) || (wordFilter !== 'all' && words.length === 0)) {
-      const fallback = await global.API.getWords({ level, status: statusParam, random: true, limit: 120 });
+    if ((!topicId && wordFilter === 'all' && words.length < 10) || (wordFilter !== 'all' && words.length === 0) || (topicId && words.length === 0)) {
+      const fallback = await global.API.getWords({ level, topicId, status: statusParam, random: true, limit: 120 });
       words = (fallback && fallback.words) || [];
     }
     state.words = shuffle(words);

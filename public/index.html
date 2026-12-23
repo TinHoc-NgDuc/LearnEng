@@ -50,6 +50,14 @@
             </div>
           </div>
 
+          <!-- Global Topic Filter -->
+          <div class="control-group" aria-label="Lọc theo chủ đề">
+            <span class="control-label">Chủ đề</span>
+            <select id="topic-filter" class="select-input select-input-compact" aria-label="Chọn chủ đề luyện tập">
+              <option value="ALL">Tất cả chủ đề</option>
+            </select>
+          </div>
+
           <!-- Global Word Pool Filter -->
           <div class="control-group" aria-label="Lọc nguồn từ luyện tập">
             <span class="control-label">Nguồn từ</span>
@@ -93,6 +101,10 @@
           <button type="button" class="nav-tab" data-tab="ipa" role="tab" aria-selected="false">
             <span class="tab-icon" aria-hidden="true">🎧</span>
             <span class="tab-label">Luyện IPA</span>
+          </button>
+          <button type="button" class="nav-tab" data-tab="grammar" role="tab" aria-selected="false">
+            <span class="tab-icon" aria-hidden="true">📘</span>
+            <span class="tab-label">Ngữ pháp</span>
           </button>
           <button type="button" class="nav-tab" data-tab="puzzle" role="tab" aria-selected="false">
             <span class="tab-icon" aria-hidden="true">🧩</span>
@@ -173,6 +185,23 @@
           </article>
         </div>
 
+        <!-- My Topics Section -->
+        <article class="panel card topics-panel">
+          <div class="panel-header">
+            <div>
+              <h2>Chủ đề của tôi</h2>
+              <p class="muted-text">Tạo chủ đề mới và chỉ cần nhập Từ tiếng Anh + Nghĩa tiếng Việt — hệ thống tự bổ sung IPA, loại từ và ví dụ.</p>
+            </div>
+            <div class="topics-actions">
+              <button type="button" class="btn btn-secondary btn-sm" id="open-create-topic-btn">+ Tạo chủ đề mới</button>
+              <button type="button" class="btn btn-primary btn-sm" id="open-add-word-btn">+ Thêm từ vựng</button>
+            </div>
+          </div>
+          <div id="topics-grid" class="topics-grid">
+            <p class="muted-text">Chưa có chủ đề cá nhân nào. Hãy bấm "+ Tạo chủ đề mới" để bắt đầu học chủ đề bạn muốn!</p>
+          </div>
+        </article>
+
         <!-- Word Dictionary & Search -->
         <article class="panel card dictionary-panel">
           <div class="panel-header dictionary-header">
@@ -196,6 +225,7 @@
                 <option value="learning">Đang học (Learning)</option>
                 <option value="mastered">Đã thuộc (Mastered)</option>
               </select>
+              <button type="button" class="btn btn-primary btn-sm" id="dict-add-word-btn">+ Thêm từ</button>
             </div>
           </div>
 
@@ -210,7 +240,7 @@
                   <th>Nghĩa tiếng Việt</th>
                   <th>Ví dụ</th>
                   <th>Trạng thái</th>
-                  <th class="text-center">Nghe</th>
+                  <th class="text-center">Thao tác</th>
                 </tr>
               </thead>
               <tbody id="vocab-table-body">
@@ -234,6 +264,140 @@
     </main>
   </div>
 
+  <!-- Topic Modal -->
+  <div id="topic-modal" class="modal-backdrop" hidden>
+    <div class="modal-card card" role="dialog" aria-modal="true" aria-labelledby="topic-modal-title">
+      <div class="modal-header">
+        <h3 id="topic-modal-title">Tạo chủ đề mới</h3>
+        <button type="button" class="icon-btn modal-close-btn" data-close-modal="topic-modal" aria-label="Đóng">✕</button>
+      </div>
+      <form id="topic-form" class="modal-form">
+        <div class="form-field">
+          <label for="topic-name-input">Tên chủ đề <span class="required-mark">*</span></label>
+          <input type="text" id="topic-name-input" class="text-input" placeholder="Ví dụ: Công nghệ thông tin, Du lịch, Y tế..." required />
+        </div>
+        <div class="form-field">
+          <label for="topic-desc-input">Mô tả (tùy chọn)</label>
+          <input type="text" id="topic-desc-input" class="text-input" placeholder="Ghi chú ngắn về chủ đề này" />
+        </div>
+        <div class="form-field">
+          <label for="topic-level-input">Level mặc định</label>
+          <select id="topic-level-input" class="select-input">
+            <option value="A1">A1 - Cơ bản</option>
+            <option value="A2">A2 - Sơ cấp</option>
+            <option value="B1" selected>B1 - Trung cấp</option>
+            <option value="B2">B2 - Trung cao cấp</option>
+          </select>
+        </div>
+        <div class="modal-actions">
+          <button type="button" class="btn btn-secondary" data-close-modal="topic-modal">Hủy</button>
+          <button type="submit" class="btn btn-primary" id="topic-submit-btn">Lưu chủ đề</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Add / Bulk / Edit Word Modal -->
+  <div id="word-modal" class="modal-backdrop" hidden>
+    <div class="modal-card modal-card-lg card" role="dialog" aria-modal="true" aria-labelledby="word-modal-title">
+      <div class="modal-header">
+        <h3 id="word-modal-title">Thêm từ vựng mới</h3>
+        <button type="button" class="icon-btn modal-close-btn" data-close-modal="word-modal" aria-label="Đóng">✕</button>
+      </div>
+
+      <div class="modal-tabs" id="word-modal-tabs">
+        <button type="button" class="seg-btn active" data-word-tab="single">Thêm từng từ</button>
+        <button type="button" class="seg-btn" data-word-tab="bulk">Nhập nhanh hàng loạt</button>
+      </div>
+
+      <!-- Single word form -->
+      <form id="single-word-form" class="modal-form">
+        <input type="hidden" id="edit-word-id" value="" />
+        <div class="form-row-2">
+          <div class="form-field">
+            <label for="word-clean-input">Từ tiếng Anh <span class="required-mark">*</span></label>
+            <input type="text" id="word-clean-input" class="text-input" placeholder="Ví dụ: algorithm" required />
+          </div>
+          <div class="form-field">
+            <label for="word-meaning-input">Nghĩa tiếng Việt <span class="required-mark">*</span></label>
+            <input type="text" id="word-meaning-input" class="text-input" placeholder="Ví dụ: thuật toán" required />
+          </div>
+        </div>
+        <div class="form-field">
+          <label for="word-topic-select">Chủ đề</label>
+          <select id="word-topic-select" class="select-input">
+            <option value="">(Không gắn chủ đề)</option>
+          </select>
+        </div>
+        <details class="optional-fields" id="word-optional-details">
+          <summary>Tùy chỉnh nâng cao (bỏ trống hệ thống sẽ tự động điền IPA, loại từ, ví dụ)</summary>
+          <div class="optional-fields-body">
+            <div class="form-row-2">
+              <div class="form-field">
+                <label for="word-ipa-input">Phiên âm IPA</label>
+                <input type="text" id="word-ipa-input" class="text-input" placeholder="Tự động điền nếu bỏ trống" />
+              </div>
+              <div class="form-field">
+                <label for="word-pos-input">Loại từ (n., v., adj., phr.)</label>
+                <input type="text" id="word-pos-input" class="text-input" placeholder="Tự động điền nếu bỏ trống" />
+              </div>
+            </div>
+            <div class="form-row-2">
+              <div class="form-field">
+                <label for="word-level-input">Level</label>
+                <select id="word-level-input" class="select-input">
+                  <option value="">Tự động theo chủ đề</option>
+                  <option value="A1">A1</option>
+                  <option value="A2">A2</option>
+                  <option value="B1">B1</option>
+                  <option value="B2">B2</option>
+                </select>
+              </div>
+              <div class="form-field">
+                <label for="word-sense-input">Ghi chú nghĩa (tùy chọn)</label>
+                <input type="text" id="word-sense-input" class="text-input" placeholder="Ví dụ: IT, y tế..." />
+              </div>
+            </div>
+            <div class="form-field">
+              <label for="word-example-input">Câu ví dụ</label>
+              <input type="text" id="word-example-input" class="text-input" placeholder="Tự động điền nếu bỏ trống" />
+            </div>
+          </div>
+        </details>
+        <div class="modal-actions">
+          <button type="button" class="btn btn-secondary" data-close-modal="word-modal">Hủy</button>
+          <button type="submit" class="btn btn-primary" id="single-word-submit-btn">Lưu &amp; Tự động bổ sung</button>
+        </div>
+      </form>
+
+      <!-- Bulk words form -->
+      <form id="bulk-word-form" class="modal-form" hidden>
+        <div class="form-field">
+          <label for="bulk-topic-select">Chủ đề đích</label>
+          <select id="bulk-topic-select" class="select-input">
+            <option value="">(Không gắn chủ đề)</option>
+          </select>
+        </div>
+        <div class="form-field">
+          <label for="bulk-text-input">Dán danh sách từ vựng (mỗi dòng 1 từ)</label>
+          <textarea
+            id="bulk-text-input"
+            class="textarea-input"
+            rows="7"
+            placeholder="algorithm - thuật toán&#10;deploy | triển khai&#10;database : cơ sở dữ liệu&#10;firewall	tường lửa"
+          ></textarea>
+          <p class="muted-text form-hint" id="bulk-preview-count">
+            Hỗ trợ định dạng: <code>từ - nghĩa</code>, <code>từ | nghĩa</code>, <code>từ : nghĩa</code>, <code>từ[Tab]nghĩa</code> hoặc mảng JSON.
+          </p>
+        </div>
+        <div class="modal-actions">
+          <button type="button" class="btn btn-secondary" data-close-modal="word-modal">Hủy</button>
+          <button type="submit" class="btn btn-primary" id="bulk-word-submit-btn">Lưu &amp; Tự động bổ sung IPA/Ví dụ</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
   <!-- Toast Notification Container -->
   <div id="toast-container" class="toast-container" aria-live="polite"></div>
 
@@ -241,6 +405,8 @@
   <script src="js/api.js"></script>
   <script src="js/speech.js"></script>
   <script src="js/ipa-module.js"></script>
+  <script src="js/grammar-data.js"></script>
+  <script src="js/grammar-module.js"></script>
   <script src="js/puzzle-module.js"></script>
   <script src="js/memory-module.js"></script>
   <script src="js/arcade-module.js"></script>

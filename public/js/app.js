@@ -13,6 +13,8 @@
   const state = {
     currentTab: 'dashboard',
     level: 'ALL',
+    topicId: 'ALL',
+    topics: [],
     wordFilter: 'all',
     statusFilter: '',
     searchQuery: '',
@@ -27,6 +29,7 @@
 
   function cacheDom() {
     els.levelFilter = document.getElementById('level-filter');
+    els.topicFilter = document.getElementById('topic-filter');
     els.wordPoolFilter = document.getElementById('word-pool-filter');
     els.accentSelector = document.getElementById('accent-selector');
     els.themeToggle = document.getElementById('theme-toggle');
@@ -35,6 +38,42 @@
     els.dashboardView = document.getElementById('dashboard-view');
     els.moduleContainer = document.getElementById('module-container');
     els.toastContainer = document.getElementById('toast-container');
+
+    // Topics elements
+    els.topicsGrid = document.getElementById('topics-grid');
+    els.openCreateTopicBtn = document.getElementById('open-create-topic-btn');
+    els.openAddWordBtn = document.getElementById('open-add-word-btn');
+    els.dictAddWordBtn = document.getElementById('dict-add-word-btn');
+
+    // Modals
+    els.topicModal = document.getElementById('topic-modal');
+    els.topicForm = document.getElementById('topic-form');
+    els.topicNameInput = document.getElementById('topic-name-input');
+    els.topicDescInput = document.getElementById('topic-desc-input');
+    els.topicLevelInput = document.getElementById('topic-level-input');
+    els.topicSubmitBtn = document.getElementById('topic-submit-btn');
+
+    els.wordModal = document.getElementById('word-modal');
+    els.wordModalTitle = document.getElementById('word-modal-title');
+    els.wordModalTabs = document.getElementById('word-modal-tabs');
+    els.singleWordForm = document.getElementById('single-word-form');
+    els.bulkWordForm = document.getElementById('bulk-word-form');
+    els.editWordId = document.getElementById('edit-word-id');
+    els.wordCleanInput = document.getElementById('word-clean-input');
+    els.wordMeaningInput = document.getElementById('word-meaning-input');
+    els.wordTopicSelect = document.getElementById('word-topic-select');
+    els.wordOptionalDetails = document.getElementById('word-optional-details');
+    els.wordIpaInput = document.getElementById('word-ipa-input');
+    els.wordPosInput = document.getElementById('word-pos-input');
+    els.wordLevelInput = document.getElementById('word-level-input');
+    els.wordSenseInput = document.getElementById('word-sense-input');
+    els.wordExampleInput = document.getElementById('word-example-input');
+    els.singleWordSubmitBtn = document.getElementById('single-word-submit-btn');
+
+    els.bulkTopicSelect = document.getElementById('bulk-topic-select');
+    els.bulkTextInput = document.getElementById('bulk-text-input');
+    els.bulkPreviewCount = document.getElementById('bulk-preview-count');
+    els.bulkWordSubmitBtn = document.getElementById('bulk-word-submit-btn');
 
     // Dashboard elements
     els.kpiTotal = document.getElementById('kpi-total');
@@ -137,11 +176,15 @@
     }
 
     state.activeModuleInstance = mod;
+    const activeTopic = state.topics.find((t) => String(t.id) === String(state.topicId));
     mod.mount(els.moduleContainer, {
       level: state.level,
+      topicId: state.topicId,
+      topicName: activeTopic ? activeTopic.name : '',
       wordFilter: state.wordFilter,
       setWordFilter,
       resetWordFilter: () => setWordFilter('all'),
+      resetTopicFilter: () => setTopic('ALL'),
       onProgressUpdated: handleProgressUpdated,
     });
   }
@@ -206,6 +249,29 @@
     }
   }
 
+  function setTopic(topicId, options = {}) {
+    const resolved = topicId && String(topicId) !== '' ? String(topicId) : 'ALL';
+    const changed = resolved !== state.topicId;
+    state.topicId = resolved;
+
+    if (els.topicFilter && els.topicFilter.value !== resolved) {
+      els.topicFilter.value = resolved;
+    }
+
+    renderTopicsGrid();
+
+    if (options.silent) return;
+    if (!changed && !options.force) return;
+
+    if (state.currentTab === 'dashboard') {
+      state.visibleCount = PAGE_SIZE;
+      loadWordsTable();
+    } else {
+      unmountActiveModule();
+      mountModule(state.currentTab);
+    }
+  }
+
   function handleProgressUpdated() {
     if (state.currentTab === 'dashboard') {
       refreshDashboard();
@@ -214,7 +280,164 @@
 
   // Dashboard Rendering
   async function refreshDashboard() {
-    await Promise.all([loadStats(), loadWordsTable()]);
+    await Promise.all([loadStats(), loadTopics(), loadWordsTable()]);
+  }
+
+  async function loadTopics() {
+    try {
+      const data = await global.API.getTopics();
+      state.topics = Array.isArray(data.topics) ? data.topics : [];
+      if (state.topicId !== 'ALL' && !state.topics.some((t) => String(t.id) === String(state.topicId))) {
+        state.topicId = 'ALL';
+      }
+      syncTopicSelects();
+      renderTopicsGrid();
+    } catch (err) {
+      console.error('Failed to load topics:', err);
+    }
+  }
+
+  function syncTopicSelects() {
+    const topicOptions = state.topics
+      .map((t) => `<option value="${t.id}">${escapeHtml(t.name)} (${t.total})</option>`)
+      .join('');
+
+    if (els.topicFilter) {
+      els.topicFilter.innerHTML = `<option value="ALL">Tất cả chủ đề</option>${topicOptions}`;
+      els.topicFilter.value = state.topicId;
+    }
+
+    const modalOptions = `<option value="">(Không gắn chủ đề)</option>${state.topics
+      .map((t) => `<option value="${t.id}">${escapeHtml(t.name)}</option>`)
+      .join('')}`;
+    if (els.wordTopicSelect) els.wordTopicSelect.innerHTML = modalOptions;
+    if (els.bulkTopicSelect) els.bulkTopicSelect.innerHTML = modalOptions;
+  }
+
+  function renderTopicsGrid() {
+    if (!els.topicsGrid) return;
+    if (!state.topics.length) {
+      els.topicsGrid.innerHTML =
+        '<p class="muted-text">Chưa có chủ đề cá nhân nào. Hãy bấm "+ Tạo chủ đề mới" để bắt đầu học chủ đề bạn muốn!</p>';
+      return;
+    }
+
+    els.topicsGrid.innerHTML = state.topics
+      .map((topic) => {
+        const isActive = String(state.topicId) === String(topic.id);
+        const pct = topic.total > 0 ? Math.round((topic.mastered / topic.total) * 100) : 0;
+        return `
+          <div class="topic-card${isActive ? ' active' : ''}" data-topic-id="${topic.id}">
+            <div class="topic-card-header">
+              <span class="topic-card-title">${escapeHtml(topic.name)}</span>
+              <span class="badge badge-${escapeHtml((topic.default_level || 'b1').toLowerCase())}">${escapeHtml(topic.default_level || 'B1')}</span>
+            </div>
+            <div class="topic-card-desc">${escapeHtml(topic.description || 'Chủ đề tự tạo')}</div>
+            <div class="topic-card-stats">
+              <span><strong>${topic.total}</strong> từ • ${topic.mastered} đã thuộc</span>
+              <span>${pct}%</span>
+            </div>
+            <div class="stacked-bar" role="progressbar" aria-valuenow="${pct}" aria-valuemin="0" aria-valuemax="100">
+              <div class="bar-seg bar-mastered" style="width: ${pct}%"></div>
+            </div>
+            <div class="topic-card-actions">
+              <button type="button" class="btn btn-primary btn-sm" data-topic-action="practice" data-topic-id="${topic.id}">
+                ${isActive ? 'Đang chọn' : 'Luyện ngay'}
+              </button>
+              <button type="button" class="btn btn-secondary btn-sm" data-topic-action="add" data-topic-id="${topic.id}">
+                + Thêm từ
+              </button>
+              <button type="button" class="btn btn-secondary btn-sm btn-danger-ghost" data-topic-action="delete" data-topic-id="${topic.id}" title="Xóa chủ đề">
+                Xóa
+              </button>
+            </div>
+          </div>
+        `;
+      })
+      .join('');
+  }
+
+  function openModal(modalEl) {
+    if (!modalEl) return;
+    modalEl.hidden = false;
+  }
+
+  function closeModal(modalEl) {
+    if (!modalEl) return;
+    modalEl.hidden = true;
+  }
+
+  function setWordModalTab(tabName) {
+    const isBulk = tabName === 'bulk';
+    if (els.wordModalTabs) {
+      els.wordModalTabs.querySelectorAll('.seg-btn').forEach((btn) => {
+        btn.classList.toggle('active', btn.dataset.wordTab === tabName);
+      });
+    }
+    if (els.singleWordForm) els.singleWordForm.hidden = isBulk;
+    if (els.bulkWordForm) els.bulkWordForm.hidden = !isBulk;
+  }
+
+  function openAddWordModal({ topicId = '', tab = 'single', word = null } = {}) {
+    syncTopicSelects();
+    if (word) {
+      els.wordModalTitle.textContent = `Sửa từ vựng: ${word.clean_word}`;
+      els.wordModalTabs.hidden = true;
+      setWordModalTab('single');
+      els.editWordId.value = String(word.id);
+      els.wordCleanInput.value = word.clean_word || '';
+      els.wordMeaningInput.value = word.meaning || '';
+      els.wordTopicSelect.value = word.topic_id ? String(word.topic_id) : '';
+      els.wordIpaInput.value = word.ipa || '';
+      els.wordPosInput.value = word.pos || '';
+      els.wordLevelInput.value = word.level || '';
+      els.wordSenseInput.value = word.sense_note || '';
+      els.wordExampleInput.value = word.example || '';
+      els.wordOptionalDetails.open = true;
+      els.singleWordSubmitBtn.textContent = 'Cập nhật từ vựng';
+    } else {
+      els.wordModalTitle.textContent = 'Thêm từ vựng mới';
+      els.wordModalTabs.hidden = false;
+      setWordModalTab(tab);
+      els.editWordId.value = '';
+      els.singleWordForm.reset();
+      els.bulkWordForm.reset();
+      const targetTid = topicId || (state.topicId !== 'ALL' ? state.topicId : '');
+      els.wordTopicSelect.value = targetTid ? String(targetTid) : '';
+      els.bulkTopicSelect.value = targetTid ? String(targetTid) : '';
+      els.wordOptionalDetails.open = false;
+      els.singleWordSubmitBtn.textContent = 'Lưu & Tự động bổ sung';
+      updateBulkPreviewCount();
+    }
+    openModal(els.wordModal);
+  }
+
+  function countValidBulkLines(rawText) {
+    const text = String(rawText || '').trim();
+    if (!text) return 0;
+    if (text.startsWith('[')) {
+      try {
+        const parsed = JSON.parse(text);
+        if (Array.isArray(parsed)) {
+          return parsed.filter((i) => i && (i.word || i.cleanWord || i.clean_word) && (i.meaning || i.vietnamese)).length;
+        }
+      } catch (_) {}
+    }
+    return text.split(/\r?\n/).filter((rawLine) => {
+      const line = rawLine.trim();
+      if (!line || line.startsWith('#')) return false;
+      return line.includes('\t') || line.includes('|') || /\s+[-–—]\s+/.test(line) || line.includes(':') || line.includes('-');
+    }).length;
+  }
+
+  function updateBulkPreviewCount() {
+    if (!els.bulkPreviewCount || !els.bulkTextInput) return;
+    const count = countValidBulkLines(els.bulkTextInput.value);
+    if (count > 0) {
+      els.bulkPreviewCount.innerHTML = `Nhận diện được <strong>${count}</strong> từ vựng hợp lệ. Hệ thống sẽ tự động điền IPA, loại từ và ví dụ khi lưu.`;
+    } else {
+      els.bulkPreviewCount.innerHTML = 'Hỗ trợ định dạng: <code>từ - nghĩa</code>, <code>từ | nghĩa</code>, <code>từ : nghĩa</code>, <code>từ[Tab]nghĩa</code> hoặc mảng JSON.';
+    }
   }
 
   async function loadStats() {
@@ -351,6 +574,7 @@
     try {
       const data = await global.API.getWords({
         level: state.level,
+        topicId: state.topicId !== 'ALL' ? state.topicId : undefined,
         status: state.statusFilter,
         search: state.searchQuery,
       });
@@ -391,12 +615,18 @@
       .map((w) => {
         const lvl = (w.level || 'A1').toLowerCase();
         const sense = w.sense_note ? `<span class="sense-note">(${escapeHtml(w.sense_note)})</span>` : '';
+        const topicBadge = w.topic_name ? `<span class="topic-pill">${escapeHtml(w.topic_name)}</span>` : '';
+        const editBtn = `<button type="button" class="audio-btn" data-edit-word="${w.id}" title="Sửa từ vựng" aria-label="Sửa ${escapeHtml(w.clean_word)}">✏️</button>`;
+        const deleteBtn = w.is_custom
+          ? `<button type="button" class="audio-btn btn-danger-ghost" data-delete-word="${w.id}" title="Xóa từ tự thêm" aria-label="Xóa ${escapeHtml(w.clean_word)}">🗑️</button>`
+          : '';
         return `
           <tr>
             <td>
               <div class="word-cell">
                 <strong>${escapeHtml(w.clean_word)}</strong>
                 ${sense}
+                ${topicBadge}
               </div>
             </td>
             <td><span class="badge badge-${lvl}">${escapeHtml(w.level)}</span></td>
@@ -406,15 +636,19 @@
             <td class="example-cell">${escapeHtml(w.example)}</td>
             <td>${renderStatusBadge(w.status)}</td>
             <td class="text-center">
-              <button
-                type="button"
-                class="audio-btn"
-                data-speak="${escapeHtml(w.clean_word)}"
-                title="Nghe phát âm ${escapeHtml(w.clean_word)}"
-                aria-label="Nghe phát âm ${escapeHtml(w.clean_word)}"
-              >
-                🔊
-              </button>
+              <div class="row-actions">
+                <button
+                  type="button"
+                  class="audio-btn"
+                  data-speak="${escapeHtml(w.clean_word)}"
+                  title="Nghe phát âm ${escapeHtml(w.clean_word)}"
+                  aria-label="Nghe phát âm ${escapeHtml(w.clean_word)}"
+                >
+                  🔊
+                </button>
+                ${editBtn}
+                ${deleteBtn}
+              </div>
             </td>
           </tr>
         `;
@@ -444,6 +678,172 @@
       els.wordPoolFilter.addEventListener('click', (e) => {
         const btn = e.target.closest('.seg-btn[data-word-filter]');
         if (btn) setWordFilter(btn.dataset.wordFilter);
+      });
+    }
+
+    if (els.topicFilter) {
+      els.topicFilter.addEventListener('change', (e) => {
+        setTopic(e.target.value);
+      });
+    }
+
+    // Topic buttons & cards
+    if (els.openCreateTopicBtn) {
+      els.openCreateTopicBtn.addEventListener('click', () => {
+        els.topicForm.reset();
+        openModal(els.topicModal);
+        els.topicNameInput.focus();
+      });
+    }
+    if (els.openAddWordBtn) {
+      els.openAddWordBtn.addEventListener('click', () => openAddWordModal());
+    }
+    if (els.dictAddWordBtn) {
+      els.dictAddWordBtn.addEventListener('click', () => openAddWordModal());
+    }
+
+    if (els.topicsGrid) {
+      els.topicsGrid.addEventListener('click', async (e) => {
+        const btn = e.target.closest('[data-topic-action]');
+        if (!btn) return;
+        const action = btn.dataset.topicAction;
+        const tid = btn.dataset.topicId;
+        const topic = state.topics.find((t) => String(t.id) === String(tid));
+        if (!topic) return;
+
+        if (action === 'practice') {
+          setTopic(tid, { force: true });
+          showToast(`Đã chọn chủ đề "${topic.name}". Bạn có thể chuyển sang các tab để luyện tập!`, 'success', 2600);
+        } else if (action === 'add') {
+          openAddWordModal({ topicId: tid });
+        } else if (action === 'delete') {
+          const confirmed = global.confirm(`Xóa chủ đề "${topic.name}"?\nNhấn OK để xóa chủ đề và gỡ liên kết (giữ lại từ vựng).`);
+          if (!confirmed) return;
+          try {
+            await global.API.deleteTopic(tid, false);
+            if (String(state.topicId) === String(tid)) {
+              state.topicId = 'ALL';
+            }
+            showToast(`Đã xóa chủ đề "${topic.name}"`, 'info');
+            await refreshDashboard();
+          } catch (err) {
+            showToast(err.message || 'Không thể xóa chủ đề', 'error');
+          }
+        }
+      });
+    }
+
+    // Modal close buttons & backdrop click
+    document.querySelectorAll('[data-close-modal]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const modal = document.getElementById(btn.dataset.closeModal);
+        closeModal(modal);
+      });
+    });
+
+    [els.topicModal, els.wordModal].forEach((modal) => {
+      if (!modal) return;
+      modal.addEventListener('click', (e) => {
+        if (e.target === modal) closeModal(modal);
+      });
+    });
+
+    if (els.topicForm) {
+      els.topicForm.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const name = els.topicNameInput.value.trim();
+        const description = els.topicDescInput.value.trim();
+        const defaultLevel = els.topicLevelInput.value;
+        if (!name) return;
+
+        els.topicSubmitBtn.disabled = true;
+        try {
+          const res = await global.API.createTopic({ name, description, defaultLevel });
+          closeModal(els.topicModal);
+          showToast(`Đã tạo chủ đề "${name}"`, 'success');
+          await loadTopics();
+          if (res && res.topic && res.topic.id) {
+            setTopic(String(res.topic.id), { force: true });
+          }
+        } catch (err) {
+          showToast(err.message || 'Không thể tạo chủ đề', 'error');
+        } finally {
+          els.topicSubmitBtn.disabled = false;
+        }
+      });
+    }
+
+    if (els.wordModalTabs) {
+      els.wordModalTabs.addEventListener('click', (e) => {
+        const btn = e.target.closest('.seg-btn[data-word-tab]');
+        if (btn) setWordModalTab(btn.dataset.wordTab);
+      });
+    }
+
+    if (els.bulkTextInput) {
+      els.bulkTextInput.addEventListener('input', updateBulkPreviewCount);
+    }
+
+    if (els.singleWordForm) {
+      els.singleWordForm.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const editId = els.editWordId.value.trim();
+        const payload = {
+          cleanWord: els.wordCleanInput.value.trim(),
+          meaning: els.wordMeaningInput.value.trim(),
+          topicId: els.wordTopicSelect.value || null,
+          ipa: els.wordIpaInput.value.trim(),
+          pos: els.wordPosInput.value.trim(),
+          level: els.wordLevelInput.value || '',
+          senseNote: els.wordSenseInput.value.trim(),
+          example: els.wordExampleInput.value.trim(),
+        };
+
+        if (!payload.cleanWord || !payload.meaning) return;
+
+        els.singleWordSubmitBtn.disabled = true;
+        const originalText = els.singleWordSubmitBtn.textContent;
+        els.singleWordSubmitBtn.textContent = editId ? 'Đang cập nhật...' : 'Đang tự bổ sung IPA & lưu...';
+        try {
+          if (editId) {
+            await global.API.updateWord(editId, payload);
+            showToast(`Đã cập nhật từ "${payload.cleanWord}"`, 'success');
+          } else {
+            await global.API.addWord(payload);
+            showToast(`Đã thêm "${payload.cleanWord}" và tự động bổ sung thông tin!`, 'success');
+          }
+          closeModal(els.wordModal);
+          await refreshDashboard();
+        } catch (err) {
+          showToast(err.message || 'Không thể lưu từ vựng', 'error');
+        } finally {
+          els.singleWordSubmitBtn.disabled = false;
+          els.singleWordSubmitBtn.textContent = originalText;
+        }
+      });
+    }
+
+    if (els.bulkWordForm) {
+      els.bulkWordForm.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const rawText = els.bulkTextInput.value.trim();
+        const topicId = els.bulkTopicSelect.value || null;
+        if (!rawText) return;
+
+        els.bulkWordSubmitBtn.disabled = true;
+        const originalText = els.bulkWordSubmitBtn.textContent;
+        els.bulkWordSubmitBtn.textContent = 'Đang tự bổ sung IPA/Ví dụ...';
+        try {
+          const res = await global.API.bulkAddWords({ rawText, topicId });
+          closeModal(els.wordModal);
+          showToast(`Đã thêm thành công ${res.inserted || 0} từ vựng mới!`, 'success', 3200);
+          await refreshDashboard();
+        } catch (err) {
+          showToast(err.message || 'Không thể nhập hàng loạt', 'error');
+        } finally {
+          els.bulkWordSubmitBtn.disabled = false;
+          els.bulkWordSubmitBtn.textContent = originalText;
+        }
       });
     }
 
@@ -486,10 +886,34 @@
       renderWordsTableRows();
     });
 
-    els.vocabTableBody.addEventListener('click', (e) => {
+    els.vocabTableBody.addEventListener('click', async (e) => {
       const audioBtn = e.target.closest('.audio-btn[data-speak]');
       if (audioBtn && global.SpeechHelper) {
         global.SpeechHelper.speak(audioBtn.dataset.speak, 1.0);
+        return;
+      }
+
+      const editBtn = e.target.closest('[data-edit-word]');
+      if (editBtn) {
+        const id = editBtn.dataset.editWord;
+        const word = state.wordsCache.find((w) => String(w.id) === String(id));
+        if (word) openAddWordModal({ word });
+        return;
+      }
+
+      const deleteBtn = e.target.closest('[data-delete-word]');
+      if (deleteBtn) {
+        const id = deleteBtn.dataset.deleteWord;
+        const word = state.wordsCache.find((w) => String(w.id) === String(id));
+        if (!word) return;
+        if (!global.confirm(`Xóa từ "${word.clean_word}" khỏi kho từ vựng?`)) return;
+        try {
+          await global.API.deleteWord(id);
+          showToast(`Đã xóa từ "${word.clean_word}"`, 'info');
+          await refreshDashboard();
+        } catch (err) {
+          showToast(err.message || 'Không thể xóa từ vựng', 'error');
+        }
       }
     });
   }

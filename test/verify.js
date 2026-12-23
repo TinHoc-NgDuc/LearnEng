@@ -101,7 +101,7 @@ async function verifyDatabaseAndApi() {
       .prepare("SELECT name FROM sqlite_master WHERE type='table'")
       .all()
       .map((r) => r.name);
-    for (const requiredTable of ['words', 'word_progress', 'game_scores']) {
+    for (const requiredTable of ['topics', 'words', 'word_progress', 'game_scores']) {
       assert(tables.includes(requiredTable), `Missing SQLite table: ${requiredTable}`);
     }
 
@@ -217,6 +217,75 @@ async function verifyDatabaseAndApi() {
       assert.strictEqual(statsRes.body.recentScores.length, 1);
       assert.strictEqual(statsRes.body.leaderboard.length, 1);
 
+      // 4. Custom Topics & Auto-Enriched Words API
+      console.log('4. Checking Topics & Custom Words endpoints...');
+      const createTopicRes = await requestJson(baseUrl, 'POST', '/api/topics', {
+        name: 'Công nghệ',
+        description: 'Từ vựng IT',
+        defaultLevel: 'B1'
+      });
+      assert.strictEqual(createTopicRes.status, 201);
+      assert(createTopicRes.body.success);
+      const topicId = createTopicRes.body.topic.id;
+
+      // Single word add (only English word + Vietnamese meaning, skipNetwork for deterministic fast test)
+      const addWordRes = await requestJson(baseUrl, 'POST', '/api/words', {
+        cleanWord: 'algorithm',
+        meaning: 'thuật toán',
+        topicId,
+        skipNetwork: true
+      });
+      assert.strictEqual(addWordRes.status, 201);
+      assert.strictEqual(addWordRes.body.word.clean_word, 'algorithm');
+      assert.strictEqual(addWordRes.body.word.meaning, 'thuật toán');
+      assert.strictEqual(addWordRes.body.word.topic_id, topicId);
+      assert.strictEqual(addWordRes.body.word.is_custom, 1);
+      assert(addWordRes.body.word.pos && addWordRes.body.word.pos.length > 0, 'Auto-enrich pos missing');
+      assert(addWordRes.body.word.example && addWordRes.body.word.example.length > 0, 'Auto-enrich example missing');
+      const customWordId = addWordRes.body.word.id;
+
+      // Bulk add
+      const bulkRes = await requestJson(baseUrl, 'POST', '/api/words/bulk', {
+        topicId,
+        rawText: 'deploy - triển khai\nfirewall | tường lửa\ncloud storage : lưu trữ đám mây',
+        skipNetwork: true
+      });
+      assert.strictEqual(bulkRes.status, 201);
+      assert.strictEqual(bulkRes.body.inserted, 3);
+
+      // Filter by topicId
+      const topicWordsRes = await requestJson(baseUrl, 'GET', `/api/words?topicId=${topicId}`);
+      assert.strictEqual(topicWordsRes.status, 200);
+      assert.strictEqual(topicWordsRes.body.total, 4);
+
+      // GET /api/topics counts
+      const topicsRes = await requestJson(baseUrl, 'GET', '/api/topics');
+      assert.strictEqual(topicsRes.status, 200);
+      const createdTopic = topicsRes.body.topics.find((t) => t.id === topicId);
+      assert(createdTopic, 'Created topic missing from GET /api/topics');
+      assert.strictEqual(createdTopic.total, 4);
+
+      // PUT /api/words/:id
+      const updateWordRes = await requestJson(baseUrl, 'PUT', `/api/words/${customWordId}`, {
+        meaning: 'thuật toán máy tính',
+        ipa: '/ˈælɡərɪðəm/'
+      });
+      assert.strictEqual(updateWordRes.status, 200);
+      assert.strictEqual(updateWordRes.body.word.meaning, 'thuật toán máy tính');
+      assert.strictEqual(updateWordRes.body.word.ipa, '/ˈælɡərɪðəm/');
+
+      // DELETE /api/words/:id
+      const delWordRes = await requestJson(baseUrl, 'DELETE', `/api/words/${customWordId}`);
+      assert.strictEqual(delWordRes.status, 200);
+
+      // DELETE /api/topics/:id?deleteWords=true
+      const delTopicRes = await requestJson(baseUrl, 'DELETE', `/api/topics/${topicId}?deleteWords=true`);
+      assert.strictEqual(delTopicRes.status, 200);
+
+      const finalWordsRes = await requestJson(baseUrl, 'GET', '/api/words');
+      assert.strictEqual(finalWordsRes.body.total, EXPECTED_TOTAL);
+
+      console.log('   [PASS] All Topics & Custom Words endpoints verified.');
       console.log('   [PASS] All Express API endpoints verified.');
     } finally {
       await new Promise((resolve) => server.close(resolve));
@@ -240,10 +309,65 @@ async function verifyDatabaseAndApi() {
   }
 }
 
+function verifyGrammarData() {
+  console.log('4. Checking Grammar Studio curriculum & zero forward references...');
+  const grammarPath = path.join(ROOT, 'public', 'js', 'grammar-data.js');
+  assert(fs.existsSync(grammarPath), 'public/js/grammar-data.js does not exist');
+
+  delete globalThis.GrammarData;
+  require(grammarPath);
+  const data = globalThis.GrammarData;
+  assert(data && Array.isArray(data.layers) && Array.isArray(data.lessons) && Array.isArray(data.glossary), 'Invalid GrammarData shape');
+  assert.strictEqual(data.layers.length, 5, `Expected 5 grammar layers, got ${data.layers.length}`);
+  assert.strictEqual(data.lessons.length, 27, `Expected 27 grammar lessons, got ${data.lessons.length}`);
+
+  const lessonById = new Map();
+  data.lessons.forEach((l, idx) => {
+    assert.strictEqual(l.order, idx + 1, `Lesson ${l.id} has order ${l.order}, expected ${idx + 1}`);
+    assert(!lessonById.has(l.id), `Duplicate lesson id: ${l.id}`);
+    lessonById.set(l.id, l);
+  });
+
+  const stripHtml = (s) => String(s || '').replace(/<[^>]+>/g, ' ').toLowerCase();
+
+  for (const lesson of data.lessons) {
+    assert(lesson.oneLiner && lesson.oneLiner.trim(), `Missing oneLiner in ${lesson.id}`);
+    for (const pid of lesson.prerequisites || []) {
+      const prereq = lessonById.get(pid);
+      assert(prereq, `Lesson ${lesson.id} references unknown prerequisite: ${pid}`);
+      assert(prereq.order < lesson.order, `Lesson ${lesson.id} (${lesson.order}) has forward prerequisite ${pid} (${prereq.order})`);
+    }
+
+    const textParts = [lesson.oneLiner];
+    for (const sec of lesson.sections || []) {
+      if (sec.body) textParts.push(sec.body);
+      for (const pt of sec.points || []) textParts.push(pt);
+      for (const ex of sec.examples || []) {
+        if (ex.note) textParts.push(ex.note);
+      }
+    }
+    const combined = stripHtml(textParts.join('\n'));
+    for (const term of lesson.forbiddenFutureTerms || []) {
+      const needle = term.toLowerCase();
+      assert(
+        !combined.includes(needle),
+        `Forward-reference violation in lesson #${lesson.order} (${lesson.id}): found forbidden future term "${term}"`
+      );
+    }
+  }
+
+  for (const item of data.glossary) {
+    assert(lessonById.has(item.lessonId), `Glossary term "${item.term}" points to missing lessonId "${item.lessonId}"`);
+  }
+
+  console.log(`   [PASS] Verified ${data.layers.length} layers, ${data.lessons.length} lessons, ${data.glossary.length} glossary terms (0 forward references).`);
+}
+
 (async () => {
   try {
     verifySeedFile();
     await verifyDatabaseAndApi();
+    verifyGrammarData();
     console.log('\nAll verification checks completed successfully.');
   } catch (err) {
     console.error('\n[FAIL]', err);

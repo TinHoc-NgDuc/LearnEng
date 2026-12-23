@@ -33,7 +33,7 @@
   const API = {
     /**
      * Fetch words with optional filters:
-     * { level, status, onlySingleAlpha, search, limit, random }
+     * { level, status, topicId, onlySingleAlpha, search, limit, random }
      */
     getWords(params = {}) {
       const query = new URLSearchParams();
@@ -44,6 +44,81 @@
       });
       const qs = query.toString();
       return request(`/api/words${qs ? `?${qs}` : ''}`);
+    },
+
+    /**
+     * Fetch user-created topics with progress counts
+     */
+    getTopics() {
+      return request('/api/topics');
+    },
+
+    /**
+     * Create a new topic
+     */
+    createTopic({ name, description = '', defaultLevel = 'B1' }) {
+      return request('/api/topics', {
+        method: 'POST',
+        body: JSON.stringify({ name, description, defaultLevel }),
+      });
+    },
+
+    /**
+     * Update a topic
+     */
+    updateTopic(id, payload) {
+      return request(`/api/topics/${id}`, {
+        method: 'PATCH',
+        body: JSON.stringify(payload),
+      });
+    },
+
+    /**
+     * Delete a topic (optionally deleting its custom words)
+     */
+    deleteTopic(id, deleteWords = false) {
+      return request(`/api/topics/${id}?deleteWords=${deleteWords ? 'true' : 'false'}`, {
+        method: 'DELETE',
+      });
+    },
+
+    /**
+     * Add a single custom word (auto-enriches IPA, POS, level, example)
+     */
+    addWord(payload) {
+      return request('/api/words', {
+        method: 'POST',
+        body: JSON.stringify(payload),
+      });
+    },
+
+    /**
+     * Bulk add custom words from rawText or items array
+     */
+    bulkAddWords(payload) {
+      return request('/api/words/bulk', {
+        method: 'POST',
+        body: JSON.stringify(payload),
+      });
+    },
+
+    /**
+     * Update an existing word
+     */
+    updateWord(id, payload) {
+      return request(`/api/words/${id}`, {
+        method: 'PUT',
+        body: JSON.stringify(payload),
+      });
+    },
+
+    /**
+     * Delete a custom word
+     */
+    deleteWord(id) {
+      return request(`/api/words/${id}`, {
+        method: 'DELETE',
+      });
     },
 
     /**

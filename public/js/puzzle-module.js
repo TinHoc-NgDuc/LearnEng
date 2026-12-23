@@ -350,15 +350,16 @@
 
   async function fetchSingleAlphaWords(minLen, maxLen) {
     const level = (state.ctx && state.ctx.level) || 'ALL';
+    const topicId = (state.ctx && state.ctx.topicId && state.ctx.topicId !== 'ALL') ? state.ctx.topicId : undefined;
     const wordFilter = (state.ctx && state.ctx.wordFilter) || 'all';
     const statusParam = wordFilter !== 'all' ? wordFilter : undefined;
-    let res = await window.API.getWords({ level, status: statusParam, onlySingleAlpha: true, random: true, limit: 250 });
+    let res = await window.API.getWords({ level, topicId, status: statusParam, onlySingleAlpha: true, random: true, limit: 250 });
     let list = Array.isArray(res) ? res : (res && res.words) || [];
     let filtered = list.filter(w => {
       const len = (w.clean_word || '').length;
       return /^[a-zA-Z]+$/.test(w.clean_word || '') && len >= minLen && len <= maxLen;
     });
-    if (wordFilter === 'all' && filtered.length < 6 && level !== 'ALL') {
+    if (!topicId && wordFilter === 'all' && filtered.length < 6 && level !== 'ALL') {
       res = await window.API.getWords({ level: 'ALL', onlySingleAlpha: true, random: true, limit: 250 });
       list = Array.isArray(res) ? res : (res && res.words) || [];
       filtered = list.filter(w => {
@@ -695,7 +696,8 @@
       let pool = await fetchSingleAlphaWords(3, 9);
       let data = generateCrossword(pool);
       const wordFilter = (state.ctx && state.ctx.wordFilter) || 'all';
-      if (!data && wordFilter === 'all' && (state.ctx?.level || 'ALL') !== 'ALL') {
+      const topicId = (state.ctx && state.ctx.topicId && state.ctx.topicId !== 'ALL') ? state.ctx.topicId : undefined;
+      if (!data && !topicId && wordFilter === 'all' && (state.ctx?.level || 'ALL') !== 'ALL') {
         const res = await window.API.getWords({ level: 'ALL', onlySingleAlpha: true, random: true, limit: 250 });
         pool = (Array.isArray(res) ? res : (res && res.words) || []);
         data = generateCrossword(pool);

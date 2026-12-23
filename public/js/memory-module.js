@@ -159,7 +159,8 @@
     render();
     try {
       const level = (state.ctx && state.ctx.level) || 'ALL';
-      const res = await window.API.getWords({ level, limit: 600 });
+      const topicId = (state.ctx && state.ctx.topicId && state.ctx.topicId !== 'ALL') ? state.ctx.topicId : undefined;
+      const res = await window.API.getWords({ level, topicId, limit: 600 });
       if (!state.mounted || state.subMode !== 'flashcard') return;
       state.allWords = Array.isArray(res) ? res : (res && res.words) || [];
       applyFlashcardFilter();
@@ -260,11 +261,12 @@
 
     try {
       const level = (state.ctx && state.ctx.level) || 'ALL';
+      const topicId = (state.ctx && state.ctx.topicId && state.ctx.topicId !== 'ALL') ? state.ctx.topicId : undefined;
       const wordFilter = (state.ctx && state.ctx.wordFilter) || 'all';
       const statusParam = wordFilter !== 'all' ? wordFilter : undefined;
-      let res = await window.API.getWords({ level, status: statusParam, random: true, limit: 150 });
+      let res = await window.API.getWords({ level, topicId, status: statusParam, random: true, limit: 150 });
       let pool = Array.isArray(res) ? res : (res && res.words) || [];
-      if (wordFilter === 'all' && pool.length < state.conPairs && level !== 'ALL') {
+      if (!topicId && wordFilter === 'all' && pool.length < state.conPairs && level !== 'ALL') {
         res = await window.API.getWords({ level: 'ALL', random: true, limit: 150 });
         pool = Array.isArray(res) ? res : (res && res.words) || [];
       }
