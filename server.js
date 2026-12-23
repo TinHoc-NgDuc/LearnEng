@@ -51,7 +51,13 @@ function createApp(dbInstance) {
         params.push(level);
       }
 
-      if (status && VALID_STATUSES.includes(status)) {
+      if (status === 'unmastered') {
+        conditions.push("COALESCE(wp.status, 'new') != 'mastered'");
+      } else if (status === 'weak') {
+        conditions.push(
+          "COALESCE(wp.status, 'new') != 'mastered' AND (COALESCE(wp.wrong_count, 0) > 0 OR (COALESCE(wp.status, 'new') = 'learning' AND COALESCE(wp.streak, 0) = 0))"
+        );
+      } else if (status && VALID_STATUSES.includes(status)) {
         conditions.push("COALESCE(wp.status, 'new') = ?");
         params.push(status);
       }

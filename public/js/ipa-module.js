@@ -135,11 +135,12 @@
     state.timers = [];
   }
 
-  function buildQuestions(pool, subMode) {
-    const valid = pool.filter(w => w && w.clean_word && w.ipa && w.ipa.trim() !== '');
-    if (valid.length < 4) return [];
+  function buildQuestions(targetPool, distractorPool, subMode) {
+    const validTargets = targetPool.filter(w => w && w.clean_word && w.ipa && w.ipa.trim() !== '');
+    const validDistractors = distractorPool.filter(w => w && w.clean_word && w.ipa && w.ipa.trim() !== '');
+    if (validTargets.length === 0 || validDistractors.length < 4) return [];
 
-    const shuffledTargets = shuffle(valid);
+    const shuffledTargets = shuffle(validTargets);
     const questions = [];
     const usedWordIds = new Set();
 
@@ -155,7 +156,7 @@
       const seenKeys = new Set([targetKey]);
       const distractors = [];
 
-      for (const cand of shuffle(valid)) {
+      for (const cand of shuffle(validDistractors)) {
         if (distractors.length >= 3) break;
         const candKey = isWordOpt
           ? cand.clean_word.trim().toLowerCase()
@@ -194,15 +195,30 @@
 
     try {
       const level = (state.ctx && state.ctx.level) || 'ALL';
-      let res = await window.API.getWords({ level, random: true, limit: 250 });
-      let words = Array.isArray(res) ? res : (res && res.words) || [];
-      if (words.length < 10 && level !== 'ALL') {
+      const wordFilter = (state.ctx && state.ctx.wordFilter) || 'all';
+      const statusParam = wordFilter !== 'all' ? wordFilter : undefined;
+
+      let res = await window.API.getWords({ level, status: statusParam, random: true, limit: 250 });
+      let targetWords = Array.isArray(res) ? res : (res && res.words) || [];
+      if (wordFilter === 'all' && targetWords.length < 10 && level !== 'ALL') {
         const fallback = await window.API.getWords({ level: 'ALL', random: true, limit: 250 });
-        words = Array.isArray(fallback) ? fallback : (fallback && fallback.words) || [];
+        targetWords = Array.isArray(fallback) ? fallback : (fallback && fallback.words) || [];
       }
+
+      let distractorWords = targetWords;
+      const validTargetCount = targetWords.filter(w => w && w.clean_word && w.ipa && w.ipa.trim() !== '').length;
+      if (validTargetCount > 0 && validTargetCount < 4) {
+        const distRes = await window.API.getWords({ level, random: true, limit: 250 });
+        distractorWords = Array.isArray(distRes) ? distRes : (distRes && distRes.words) || [];
+        if (distractorWords.length < 4 && level !== 'ALL') {
+          const allDistRes = await window.API.getWords({ level: 'ALL', random: true, limit: 250 });
+          distractorWords = Array.isArray(allDistRes) ? allDistRes : (allDistRes && allDistRes.words) || [];
+        }
+      }
+
       if (!state.mounted) return;
-      state.pool = words;
-      state.questions = buildQuestions(words, state.subMode);
+      state.pool = targetWords;
+      state.questions = buildQuestions(targetWords, distractorWords, state.subMode);
       state.startTime = Date.now();
     } catch (err) {
       state.questions = [];
@@ -323,15 +339,25 @@
     }
 
     if (state.questions.length === 0) {
+      const wordFilter = (state.ctx && state.ctx.wordFilter) || 'all';
+      const filterLabel = wordFilter === 'weak' ? 'Cần ôn' : wordFilter === 'unmastered' ? 'Chưa thuộc' : '';
+      const emptyMsg = wordFilter !== 'all'
+        ? `Không có từ nào thuộc nhóm "${filterLabel}" ở cấp độ này để luyện IPA.`
+        : 'Không đủ từ vựng có phiên âm IPA để tạo bài luyện tập.';
       state.container.innerHTML = `
         <div class="ipa-mod-wrap">
           <div class="ipa-mod-header"><div class="ipa-mod-tabs">${tabsHtml}</div></div>
           <div class="ipa-mod-card">
-            <div class="ipa-mod-empty">Không đủ từ vựng có phiên âm IPA để tạo bài luyện tập.</div>
+            <div class="ipa-mod-empty">
+              <div>${emptyMsg}</div>
+              ${wordFilter !== 'all' ? '<button class="ipa-mod-btn ipa-mod-btn-primary" id="ipa-reset-filter" style="margin-top:14px;">Chuyển về Tất cả</button>' : ''}
+            </div>
           </div>
         </div>
       `;
       bindTabEvents();
+      const resetBtn = document.getElementById('ipa-reset-filter');
+      if (resetBtn) resetBtn.addEventListener('click', () => state.ctx?.resetWordFilter?.());
       return;
     }
 

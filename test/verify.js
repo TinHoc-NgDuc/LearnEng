@@ -174,6 +174,26 @@ async function verifyDatabaseAndApi() {
       assert.strictEqual(masterRes.status, 200);
       assert.strictEqual(masterRes.body.progress.status, 'mastered');
 
+      // POST /api/progress: markMastered false on second word -> weak & unmastered
+      const secondWordId = allWords.body.words[1].id;
+      const reviewRes = await requestJson(baseUrl, 'POST', '/api/progress', {
+        wordId: secondWordId,
+        markMastered: false
+      });
+      assert.strictEqual(reviewRes.status, 200);
+      assert.strictEqual(reviewRes.body.progress.status, 'learning');
+
+      const unmasteredRes = await requestJson(baseUrl, 'GET', '/api/words?status=unmastered');
+      assert.strictEqual(unmasteredRes.status, 200);
+      assert.strictEqual(unmasteredRes.body.total, EXPECTED_TOTAL - 1);
+      assert(!unmasteredRes.body.words.some((w) => w.id === firstWordId), 'Mastered word leaked into unmastered');
+      assert(unmasteredRes.body.words.some((w) => w.id === secondWordId), 'Learning word missing from unmastered');
+
+      const weakRes = await requestJson(baseUrl, 'GET', '/api/words?status=weak');
+      assert.strictEqual(weakRes.status, 200);
+      assert.strictEqual(weakRes.body.total, 1);
+      assert.strictEqual(weakRes.body.words[0].id, secondWordId);
+
       // POST /api/scores
       const scoreRes = await requestJson(baseUrl, 'POST', '/api/scores', {
         gameMode: 'quiz',

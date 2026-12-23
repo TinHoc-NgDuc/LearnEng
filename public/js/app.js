@@ -13,6 +13,7 @@
   const state = {
     currentTab: 'dashboard',
     level: 'ALL',
+    wordFilter: 'all',
     statusFilter: '',
     searchQuery: '',
     activeModuleInstance: null,
@@ -26,6 +27,7 @@
 
   function cacheDom() {
     els.levelFilter = document.getElementById('level-filter');
+    els.wordPoolFilter = document.getElementById('word-pool-filter');
     els.accentSelector = document.getElementById('accent-selector');
     els.themeToggle = document.getElementById('theme-toggle');
     els.navTabs = document.getElementById('nav-tabs');
@@ -137,6 +139,9 @@
     state.activeModuleInstance = mod;
     mod.mount(els.moduleContainer, {
       level: state.level,
+      wordFilter: state.wordFilter,
+      setWordFilter,
+      resetWordFilter: () => setWordFilter('all'),
       onProgressUpdated: handleProgressUpdated,
     });
   }
@@ -179,6 +184,23 @@
       loadWordsTable();
     } else {
       // Unmount previous module before re-mounting with new level context
+      unmountActiveModule();
+      mountModule(state.currentTab);
+    }
+  }
+
+  function setWordFilter(filter, options = {}) {
+    const resolved = filter === 'unmastered' || filter === 'weak' ? filter : 'all';
+    if (resolved === state.wordFilter) return;
+    state.wordFilter = resolved;
+
+    if (els.wordPoolFilter) {
+      els.wordPoolFilter.querySelectorAll('.seg-btn').forEach((btn) => {
+        btn.classList.toggle('active', btn.dataset.wordFilter === resolved);
+      });
+    }
+
+    if (!options.silent && state.currentTab !== 'dashboard') {
       unmountActiveModule();
       mountModule(state.currentTab);
     }
@@ -417,6 +439,13 @@
       const btn = e.target.closest('.seg-btn[data-level]');
       if (btn) setLevel(btn.dataset.level);
     });
+
+    if (els.wordPoolFilter) {
+      els.wordPoolFilter.addEventListener('click', (e) => {
+        const btn = e.target.closest('.seg-btn[data-word-filter]');
+        if (btn) setWordFilter(btn.dataset.wordFilter);
+      });
+    }
 
     els.accentSelector.addEventListener('click', (e) => {
       const btn = e.target.closest('.seg-btn[data-accent]');

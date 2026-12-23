@@ -348,9 +348,10 @@
     }
   }
 
-  function buildQuestions(words, count = 10) {
-    const targets = shuffle(words).slice(0, Math.min(count, words.length));
+  function buildQuestions(targetWords, distractorWords = targetWords, count = 10) {
+    const targets = shuffle(targetWords).slice(0, Math.min(count, targetWords.length));
     const types = ['word_to_meaning', 'meaning_to_word', 'cloze', 'ipa_to_word'];
+    const distractorPool = distractorWords && distractorWords.length >= 4 ? distractorWords : targetWords;
 
     return targets.map((word, idx) => {
       let qType = types[idx % types.length];
@@ -366,7 +367,7 @@
         const correctVal = getVal(word);
         const seen = new Set([correctVal.toLowerCase()]);
         const opts = [correctVal];
-        const candidates = shuffle(words);
+        const candidates = shuffle(distractorPool);
         for (const c of candidates) {
           if (opts.length >= 4) break;
           const val = getVal(c);
@@ -425,13 +426,31 @@
 
   async function fetchQuestionSet() {
     const level = (state.ctx && state.ctx.level) || 'ALL';
-    const res = await global.API.getWords({ level, random: true, limit: 80 });
-    const words = (res && res.words) || [];
-    if (words.length < 4) {
+    const wordFilter = (state.ctx && state.ctx.wordFilter) || 'all';
+    const statusParam = wordFilter !== 'all' ? wordFilter : undefined;
+
+    const res = await global.API.getWords({ level, status: statusParam, random: true, limit: 80 });
+    let targetWords = (res && res.words) || [];
+
+    if (wordFilter === 'all' && targetWords.length < 4 && level !== 'ALL') {
       const fallback = await global.API.getWords({ level: 'ALL', random: true, limit: 80 });
-      return buildQuestions((fallback && fallback.words) || [], 10);
+      targetWords = (fallback && fallback.words) || [];
     }
-    return buildQuestions(words, 10);
+
+    if (targetWords.length === 0) return [];
+
+    let distractorWords = targetWords;
+    if (targetWords.length < 4) {
+      const distRes = await global.API.getWords({ level, random: true, limit: 80 });
+      distractorWords = (distRes && distRes.words) || [];
+      if (distractorWords.length < 4 && level !== 'ALL') {
+        const allDistRes = await global.API.getWords({ level: 'ALL', random: true, limit: 80 });
+        distractorWords = (allDistRes && allDistRes.words) || [];
+      }
+      if (distractorWords.length < 4) return [];
+    }
+
+    return buildQuestions(targetWords, distractorWords, 10);
   }
 
   function renderHub() {

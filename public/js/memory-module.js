@@ -174,7 +174,7 @@
     if (state.fcFilter === 'unmastered') {
       state.fcList = state.allWords.filter(w => w.status !== 'mastered');
     } else if (state.fcFilter === 'weak') {
-      state.fcList = state.allWords.filter(w => (w.wrong_count || 0) > 0 || (w.status === 'learning' && (w.streak || 0) === 0));
+      state.fcList = state.allWords.filter(w => w.status !== 'mastered' && ((w.wrong_count || 0) > 0 || (w.status === 'learning' && (w.streak || 0) === 0)));
     } else {
       state.fcList = state.allWords.slice();
     }
@@ -260,9 +260,11 @@
 
     try {
       const level = (state.ctx && state.ctx.level) || 'ALL';
-      let res = await window.API.getWords({ level, random: true, limit: 150 });
+      const wordFilter = (state.ctx && state.ctx.wordFilter) || 'all';
+      const statusParam = wordFilter !== 'all' ? wordFilter : undefined;
+      let res = await window.API.getWords({ level, status: statusParam, random: true, limit: 150 });
       let pool = Array.isArray(res) ? res : (res && res.words) || [];
-      if (pool.length < state.conPairs && level !== 'ALL') {
+      if (wordFilter === 'all' && pool.length < state.conPairs && level !== 'ALL') {
         res = await window.API.getWords({ level: 'ALL', random: true, limit: 150 });
         pool = Array.isArray(res) ? res : (res && res.words) || [];
       }
@@ -283,15 +285,17 @@
       }
 
       const deck = [];
-      for (const w of selected) {
-        deck.push({ pairId: w.id, kind: 'word', text: w.clean_word, sub: w.pos, word: w });
-        deck.push({
-          pairId: w.id,
-          kind: 'target',
-          text: state.conType === 'ipa' ? w.ipa : w.meaning,
-          sub: '',
-          word: w
-        });
+      if (selected.length >= 2) {
+        for (const w of selected) {
+          deck.push({ pairId: w.id, kind: 'word', text: w.clean_word, sub: w.pos, word: w });
+          deck.push({
+            pairId: w.id,
+            kind: 'target',
+            text: state.conType === 'ipa' ? w.ipa : w.meaning,
+            sub: '',
+            word: w
+          });
+        }
       }
       state.conCards = shuffle(deck);
       state.conTimer = setInterval(() => {
@@ -446,6 +450,17 @@
   }
 
   function renderConcentrationBody() {
+    if (state.conCards.length === 0) {
+      const wordFilter = (state.ctx && state.ctx.wordFilter) || 'all';
+      const filterLabel = wordFilter === 'weak' ? 'Cần ôn' : wordFilter === 'unmastered' ? 'Chưa thuộc' : '';
+      return `
+        <div class="con-card-wrap" style="text-align:center;padding:36px;">
+          <div>${wordFilter !== 'all' ? `Cần ít nhất 2 từ trong nhóm "${filterLabel}" để chơi Ghép cặp.` : 'Không đủ từ vựng để tạo bàn ghép cặp.'}</div>
+          ${wordFilter !== 'all' ? '<button class="mem-btn mem-btn-primary" id="con-reset-filter" style="margin-top:14px;background:var(--primary,#6366f1);color:#fff;border-color:var(--primary,#6366f1);">Chuyển về Tất cả</button>' : ''}
+        </div>
+      `;
+    }
+
     const totalPairs = state.conCards.length / 2;
     const tilesHtml = state.conCards.map((c, idx) => {
       const isMatched = state.conMatched.has(c.pairId);
@@ -501,6 +516,9 @@
     state.container.querySelectorAll('[data-fcfilter]').forEach(btn => {
       btn.addEventListener('click', () => {
         state.fcFilter = btn.dataset.fcfilter;
+        if (state.ctx && typeof state.ctx.setWordFilter === 'function') {
+          state.ctx.setWordFilter(state.fcFilter, { silent: true });
+        }
         applyFlashcardFilter();
         render();
       });
@@ -547,6 +565,8 @@
     });
     const conRestart = document.getElementById('con-restart-btn');
     if (conRestart) conRestart.addEventListener('click', initConcentration);
+    const conResetFilter = document.getElementById('con-reset-filter');
+    if (conResetFilter) conResetFilter.addEventListener('click', () => state.ctx?.resetWordFilter?.());
 
     state.container.querySelectorAll('.con-tile[data-cidx]').forEach(tile => {
       tile.addEventListener('click', () => handleConTileClick(Number(tile.dataset.cidx)));
@@ -559,6 +579,8 @@
       cleanupTimersAndKeys();
       state.container = container;
       state.ctx = ctx || { level: 'ALL' };
+      const wf = state.ctx.wordFilter;
+      state.fcFilter = (wf === 'unmastered' || wf === 'weak') ? wf : 'all';
       state.mounted = true;
       if (state.subMode === 'flashcard') initFlashcard();
       else initConcentration();

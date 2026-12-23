@@ -350,13 +350,15 @@
 
   async function fetchSingleAlphaWords(minLen, maxLen) {
     const level = (state.ctx && state.ctx.level) || 'ALL';
-    let res = await window.API.getWords({ level, onlySingleAlpha: true, random: true, limit: 250 });
+    const wordFilter = (state.ctx && state.ctx.wordFilter) || 'all';
+    const statusParam = wordFilter !== 'all' ? wordFilter : undefined;
+    let res = await window.API.getWords({ level, status: statusParam, onlySingleAlpha: true, random: true, limit: 250 });
     let list = Array.isArray(res) ? res : (res && res.words) || [];
     let filtered = list.filter(w => {
       const len = (w.clean_word || '').length;
       return /^[a-zA-Z]+$/.test(w.clean_word || '') && len >= minLen && len <= maxLen;
     });
-    if (filtered.length < 6 && level !== 'ALL') {
+    if (wordFilter === 'all' && filtered.length < 6 && level !== 'ALL') {
       res = await window.API.getWords({ level: 'ALL', onlySingleAlpha: true, random: true, limit: 250 });
       list = Array.isArray(res) ? res : (res && res.words) || [];
       filtered = list.filter(w => {
@@ -692,7 +694,8 @@
     try {
       let pool = await fetchSingleAlphaWords(3, 9);
       let data = generateCrossword(pool);
-      if (!data && (state.ctx?.level || 'ALL') !== 'ALL') {
+      const wordFilter = (state.ctx && state.ctx.wordFilter) || 'all';
+      if (!data && wordFilter === 'all' && (state.ctx?.level || 'ALL') !== 'ALL') {
         const res = await window.API.getWords({ level: 'ALL', onlySingleAlpha: true, random: true, limit: 250 });
         pool = (Array.isArray(res) ? res : (res && res.words) || []);
         data = generateCrossword(pool);
@@ -835,7 +838,13 @@
 
   function renderWordleBody() {
     const w = state.wdl;
-    if (!w) return `<div class="puz-card">Không tìm thấy từ phù hợp (4-8 chữ cái).</div>`;
+    if (!w) {
+      const wf = (state.ctx && state.ctx.wordFilter) || 'all';
+      return `<div class="puz-card" style="text-align:center;padding:28px;">
+        <div>Không tìm thấy từ phù hợp (4-8 chữ cái) trong bộ lọc hiện tại.</div>
+        ${wf !== 'all' ? '<button class="puz-btn puz-btn-primary puz-reset-filter-btn" style="margin-top:12px;">Chuyển về Tất cả</button>' : ''}
+      </div>`;
+    }
 
     const len = w.secret.length;
     let rowsHtml = '';
@@ -929,7 +938,16 @@
 
   function renderCrosswordBody() {
     const cw = state.cw;
-    if (!cw) return `<div class="puz-card">Không thể tạo ô chữ giao nhau với bộ từ hiện tại. <button class="puz-btn" id="cw-new-btn">Thử lại</button></div>`;
+    if (!cw) {
+      const wf = (state.ctx && state.ctx.wordFilter) || 'all';
+      return `<div class="puz-card" style="text-align:center;padding:28px;">
+        <div>Không thể tạo ô chữ giao nhau với bộ từ hiện tại${wf !== 'all' ? ' (cần nhiều từ hơn trong nhóm đã lọc)' : ''}.</div>
+        <div style="margin-top:12px;display:flex;gap:8px;justify-content:center;flex-wrap:wrap;">
+          <button class="puz-btn" id="cw-new-btn">Thử lại</button>
+          ${wf !== 'all' ? '<button class="puz-btn puz-btn-primary puz-reset-filter-btn">Chuyển về Tất cả</button>' : ''}
+        </div>
+      </div>`;
+    }
 
     const activeEntry = getActiveEntry(cw);
     const activeCells = new Set();
@@ -1059,6 +1077,9 @@
     if (cwCheck) cwCheck.addEventListener('click', checkCrossword);
     const cwNew = document.getElementById('cw-new-btn');
     if (cwNew) cwNew.addEventListener('click', initCrossword);
+    state.container.querySelectorAll('.puz-reset-filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => state.ctx?.resetWordFilter?.());
+    });
 
     state.container.querySelectorAll('.cw-clue-item').forEach(li => {
       li.addEventListener('click', () => {
